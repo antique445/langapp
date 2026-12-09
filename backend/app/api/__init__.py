@@ -1,0 +1,1 @@
+"""HTTP endpointy (FastAPI routery)."""
