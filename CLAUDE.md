@@ -31,6 +31,34 @@ Profesionálna viacjazyčná aplikácia na učenie jazykov. Hlavný dôraz je na
 - Tento súbor priebežne aktualizuj, keď sa rozhodneme o niečom dôležitom.
 
 ## Rozhodnutia
-- Aplikácia je zatiaľ hlavne na osobné použitie; rozpočet je malý, preferujeme bezplatné alebo lacné služby.
-- Autor ovláda Python a SQL a je ochotný učiť sa nové technológie: backend preto prednostne v Pythone.
-- Technologický stack a štruktúra priečinkov sa ešte vyberajú (návrh čaká na schválenie).
+
+### Kontext
+- Aplikácia je zatiaľ na osobné použitie (1 až 2 používatelia); rozpočet je malý, preferujeme bezplatné alebo lacné služby.
+- Autor ovláda Python a SQL, JavaScript mierne; je ochotný učiť sa nové technológie.
+- Vývoj prebieha na Windowse, bez Dockeru.
+- Úroveň japončiny autora: úplný začiatočník. Obsah začína od kany.
+
+### Technológie
+- Frontend: SvelteKit + TypeScript.
+- Backend: Python, FastAPI, Pydantic.
+- Databáza: SQLAlchemy + Alembic (migrácie). Lokálne SQLite, online PostgreSQL (bezplatný Supabase alebo Neon).
+- Prihlasovanie: jednoduché vlastné, bez verejnej registrácie. Účty zakladá správca, heslá sú hashované, prihlásenie cez session cookie.
+- Opakovanie s rozostupmi: algoritmus FSRS (Python knižnica `fsrs`).
+- Hovorenie a výslovnosť: Azure Speech, Pronunciation Assessment (ja-JP), bezplatná úroveň F0.
+- Syntéza reči: Azure neurónové hlasy; audio sa generuje vopred a ukladá.
+- Písanie znakov: dáta o poradí ťahov z KanjiVG.
+- Obsah: otvorené zdroje (JMdict, KANJIDIC, KanjiVG, Tatoeba) s uvedením licencie, doplnené obsahom generovaným Claudom.
+- Hosting: frontend na Cloudflare Pages, backend na Render (free); pri potrebe lacný VPS.
+- Offline režim a PWA nie sú súčasťou prvej verzie.
+
+### Štruktúra priečinkov
+```
+langapp/
+├── backend/            # FastAPI: app/{api,core,models,services,languages}, migrations/, tests/
+├── frontend/           # SvelteKit: src/{lib,routes,i18n}
+├── languages/
+│   └── ja/             # language.yaml, kana/, kanji/, vocab/, grammar/, lessons/, texts/, audio/
+└── docs/
+```
+- Jadro aplikácie číta obsah jazyka z `languages/<kód>/` cez spoločné rozhranie; nový jazyk = nový priečinok.
+- Texty rozhrania sú v `frontend/src/i18n/` (zatiaľ `sk.json`).
