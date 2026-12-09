@@ -1,0 +1,104 @@
+from datetime import timedelta
+
+import pytest
+
+from app.core.config import get_settings
+from app.core.db import utcnow
+from app.languages import LanguageRegistry
+from app.models import ReviewCard
+
+
+@pytest.fixture
+def logged_in(client, user):
+    client.post("/api/auth/login", json={"username": "lukas", "password": "tajne-heslo"})
+    return client
+
+
+def make_all_due(db):
+    for card in db.query(ReviewCard):
+        card.due = utcnow() - timedelta(minutes=1)
+    db.commit()
+
+
+def test_learning_requires_login(client):
+    assert client.get("/api/languages/ja/decks").status_code == 401
+    assert client.get("/api/reviews/due?language=ja").status_code == 401
+
+
+def test_hiragana_content_is_valid():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["hiragana"]
+    basic = [item for group in deck.groups if group.id != "yoon" for item in group.items]
+    assert len(basic) == 71  # 46 základných + 25 s ゛/゜
+    assert all(item.strokes for item in basic)
+    assert language.items["hiragana:a"].item.text == "あ"
+    assert language.items["hiragana:no"].item.reading == "no"  # YAML nesmie urobiť z "no" False
+    assert language.items["hiragana:kya"].item.text == "きゃ"
+
+
+def test_list_decks(logged_in):
+    decks = logged_in.get("/api/languages/ja/decks").json()
+    assert decks[0]["id"] == "hiragana"
+    first = decks[0]["groups"][0]
+    assert first["preview"] == "あ い う え お"
+    assert first["learned"] is False
+
+
+def test_group_detail_has_strokes(logged_in):
+    group = logged_in.get("/api/languages/ja/decks/hiragana/groups/a").json()
+    assert [item["text"] for item in group["items"]] == ["あ", "い", "う", "え", "お"]
+    assert len(group["items"][0]["strokes"]) == 3
+    assert logged_in.get("/api/languages/ja/decks/hiragana/groups/xx").status_code == 404
+
+
+def test_learn_group_creates_cards_once(logged_in, db):
+    url = "/api/languages/ja/decks/hiragana/groups/a/learn"
+    assert logged_in.post(url).json() == {"created": 15}  # 5 znakov × 3 zručnosti
+    assert logged_in.post(url).json() == {"created": 0}
+
+    decks = logged_in.get("/api/languages/ja/decks").json()
+    assert decks[0]["groups"][0]["learned"] is True
+
+    # Hneď po lekcii nie je nič na opakovanie, ale karty existujú.
+    summary = logged_in.get("/api/reviews/summary?language=ja").json()
+    assert summary["due"] == 0
+    assert summary["total"] == 15
+    assert summary["next_due"] is not None
+
+
+def test_review_flow(logged_in, db):
+    logged_in.post("/api/languages/ja/decks/hiragana/groups/ka/learn")
+    make_all_due(db)
+
+    due = logged_in.get("/api/reviews/due?language=ja&limit=100").json()
+    assert len(due) == 15
+    card = due[0]
+    assert len(card["distractors"]) == 3
+    readings = {d["reading"] for d in card["distractors"]}
+    assert card["item"]["reading"] not in readings
+
+    result = logged_in.post(f"/api/reviews/{card['card_id']}", json={"rating": 3})
+    assert result.status_code == 200
+    assert logged_in.get("/api/reviews/summary?language=ja").json()["due"] == 14
+
+
+def test_yoon_has_no_writing_cards(logged_in):
+    created = logged_in.post("/api/languages/ja/decks/hiragana/groups/yoon/learn").json()
+    assert created == {"created": 33 * 2}
+
+
+def test_cannot_review_someone_elses_card(logged_in, db):
+    from app.services import auth
+
+    other = auth.create_user(db, "jana", "ine-heslo-123")
+    card = ReviewCard(user_id=other.id, language="ja", item_key="hiragana:a", skill="reading")
+    db.add(card)
+    db.commit()
+    response = logged_in.post(f"/api/reviews/{card.id}", json={"rating": 3})
+    assert response.status_code == 404
+
+
+def test_invalid_rating(logged_in, db):
+    logged_in.post("/api/languages/ja/decks/hiragana/groups/a/learn")
+    card_id = db.query(ReviewCard).first().id
+    assert logged_in.post(f"/api/reviews/{card_id}", json={"rating": 5}).status_code == 422

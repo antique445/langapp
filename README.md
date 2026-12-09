@@ -67,6 +67,12 @@ npm run dev                                   # http://localhost:5173
 Frontend počas vývoja posiela volania `/api` na backend na porte 8000, takže musia bežať oba.
 Po otvorení stránky sa prihlásiš účtom založeným vyššie.
 
+## Výslovnosť
+
+Zatiaľ sa používa syntéza reči v prehliadači. Japonský hlas majú vstavaný Chrome a Edge.
+Ak aplikácia hlási, že hlas chýba, pridaj ho vo Windows: Nastavenia → Čas a jazyk → Reč →
+Pridať hlasy → Japončina.
+
 ## Databáza
 
 - Lokálne sa používa SQLite súbor `backend/linguara.db` (nie je v gite).

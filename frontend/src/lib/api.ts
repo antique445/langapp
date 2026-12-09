@@ -18,6 +18,7 @@ export interface Language {
 	native_name: string;
 	level_system: string;
 	levels: Level[];
+	speech_locale: string | null;
 }
 
 export interface User {
@@ -56,4 +57,79 @@ export const api = {
 	login: (username: string, password: string) =>
 		request<User>('POST', '/auth/login', { username, password }),
 	logout: () => request<void>('POST', '/auth/logout')
+};
+
+// --- Obsah a opakovanie ------------------------------------------------------
+
+export type Skill = 'reading' | 'writing' | 'listening' | 'speaking';
+
+export interface Example {
+	text: string;
+	reading: string;
+	meaning: string;
+}
+
+export interface Item {
+	key: string;
+	text: string;
+	reading: string;
+	note: string | null;
+	examples: Example[];
+	skills: Skill[];
+	strokes: string[];
+}
+
+export interface Group {
+	id: string;
+	title: string;
+	note: string | null;
+	items: Item[];
+}
+
+export interface GroupSummary {
+	id: string;
+	title: string;
+	preview: string;
+	item_count: number;
+	learned: boolean;
+}
+
+export interface DeckSummary {
+	id: string;
+	title: string;
+	description: string;
+	level: string | null;
+	groups: GroupSummary[];
+}
+
+export interface ReviewSummary {
+	due: number;
+	total: number;
+	next_due: string | null;
+}
+
+export interface DueCard {
+	card_id: number;
+	skill: Skill;
+	item: Item;
+	distractors: Item[];
+}
+
+/** Hodnotenie pre FSRS: 1 znovu, 2 ťažké, 3 dobré, 4 ľahké. */
+export type Rating = 1 | 2 | 3 | 4;
+
+export const learningApi = {
+	decks: (lang: string) => request<DeckSummary[]>('GET', `/languages/${lang}/decks`),
+	group: (lang: string, deck: string, group: string) =>
+		request<Group>('GET', `/languages/${lang}/decks/${deck}/groups/${group}`),
+	learn: (lang: string, deck: string, group: string) =>
+		request<{ created: number }>('POST', `/languages/${lang}/decks/${deck}/groups/${group}/learn`),
+	summary: (lang: string) => request<ReviewSummary>('GET', `/reviews/summary?language=${lang}`),
+	due: (lang: string, limit = 20) =>
+		request<DueCard[]>('GET', `/reviews/due?language=${lang}&limit=${limit}`),
+	review: (cardId: number, rating: Rating, durationMs?: number) =>
+		request<{ due: string }>('POST', `/reviews/${cardId}`, {
+			rating,
+			duration_ms: durationMs
+		})
 };
