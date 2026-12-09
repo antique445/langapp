@@ -1,0 +1,59 @@
+# Automatické kontroly pri každom pull requeste a pushi do main.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      # Repozitár používa SHA-256 objekty, ktoré actions/checkout zatiaľ nepodporuje,
+      # preto ho naklonujeme ručne.
+      - name: Checkout (SHA-256)
+        working-directory: .
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}"
+          git fetch --depth 1 origin "${{ github.ref }}"
+          git checkout --detach FETCH_HEAD
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run pytest
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      # Repozitár používa SHA-256 objekty, ktoré actions/checkout zatiaľ nepodporuje,
+      # preto ho naklonujeme ručne.
+      - name: Checkout (SHA-256)
+        working-directory: .
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          git init --object-format=sha256 .
+          git remote add origin "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}"
+          git fetch --depth 1 origin "${{ github.ref }}"
+          git checkout --detach FETCH_HEAD
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build

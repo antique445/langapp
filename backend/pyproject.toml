@@ -1,0 +1,29 @@
+[project]
+name = "linguara-backend"
+version = "0.1.0"
+description = "Linguara – backend (FastAPI)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.166.0",
+    "pydantic-settings>=2.16.4",
+    "pyyaml>=6.0.4",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

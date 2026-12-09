@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.db
+*.sqlite3
+
+# Prostredie
+.env
+.env.*
+!.env.example
+
+# Editory a systém
+.idea/
+.DS_Store
+Thumbs.db

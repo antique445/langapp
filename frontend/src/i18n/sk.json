@@ -1,0 +1,10 @@
+{
+	"app.name": "Linguara",
+	"app.tagline": "Nauč sa jazyk naozaj: čítať, písať, počúvať aj hovoriť.",
+	"home.languages": "Jazyky",
+	"home.loading": "Načítavam…",
+	"home.levels": "Úrovne: {levels}",
+	"api.status": "Stav servera",
+	"api.ok": "beží",
+	"api.down": "nedostupný"
+}

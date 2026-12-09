@@ -1,0 +1,16 @@
+# Metadáta jazyka. Jadro aplikácie číta iba tento súbor a obsah v tomto priečinku.
+code: ja
+name: Japončina
+native_name: 日本語
+speech_locale: ja-JP
+level_system: JLPT
+levels:
+  - { id: N5, name: JLPT N5 }
+  - { id: N4, name: JLPT N4 }
+  - { id: N3, name: JLPT N3 }
+  - { id: N2, name: JLPT N2 }
+  - { id: N1, name: JLPT N1 }
+scripts:
+  - { id: hiragana, name: Hiragana }
+  - { id: katakana, name: Katakana }
+  - { id: kanji, name: Kanji }
