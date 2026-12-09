@@ -42,8 +42,9 @@ Profesionálna viacjazyčná aplikácia na učenie jazykov. Hlavný dôraz je na
 - Frontend: SvelteKit + TypeScript.
 - Backend: Python, FastAPI, Pydantic.
 - Databáza: SQLAlchemy + Alembic (migrácie). Lokálne SQLite, online PostgreSQL (bezplatný Supabase alebo Neon).
-- Prihlasovanie: jednoduché vlastné, bez verejnej registrácie. Účty zakladá správca, heslá sú hashované, prihlásenie cez session cookie.
-- Opakovanie s rozostupmi: algoritmus FSRS (Python knižnica `fsrs`).
+- Prihlasovanie: jednoduché vlastné, bez verejnej registrácie. Účty zakladá správca (`python -m app.cli create-user`), heslá sú hashované Argon2 (pwdlib), prihlásenie cez HttpOnly session cookie; v databáze je len hash tokenu.
+- Opakovanie s rozostupmi: algoritmus FSRS (Python knižnica `fsrs`). Karta = položka obsahu (jazyk + kľúč, napr. `ja` + `hiragana:a`) v jednej zo štyroch zručností; obsah zostáva v súboroch, databáza drží len pokrok používateľa.
+- Časy sa v databáze ukladajú vždy v UTC s časovou zónou.
 - Hovorenie a výslovnosť: Azure Speech, Pronunciation Assessment (ja-JP), bezplatná úroveň F0.
 - Syntéza reči: Azure neurónové hlasy; audio sa generuje vopred a ukladá.
 - Písanie znakov: dáta o poradí ťahov z KanjiVG.

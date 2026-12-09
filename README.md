@@ -26,12 +26,32 @@ winget install --id Git.Git             # ak ešte nemáš Git
 
 Potom zatvor a znova otvor terminál, aby sa načítali nové príkazy.
 
+> **PowerShell a `npm`:** ak PowerShell hlási, že `npm.ps1` nemôže spustiť, lebo je
+> vypnuté spúšťanie skriptov, povoľ ich raz pre svoj účet:
+>
+> ```powershell
+> Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+> ```
+>
+> Alternatíva bez zmeny nastavení: písať `npm.cmd` namiesto `npm` (napr. `npm.cmd install`),
+> alebo použiť klasický príkazový riadok (`cmd`).
+
 ### 2. Backend (terminál č. 1)
 
 ```powershell
 cd backend
 uv sync                                       # vytvorí .venv a nainštaluje závislosti
+uv run alembic upgrade head                   # vytvorí/aktualizuje databázu (backend/linguara.db)
 uv run uvicorn app.main:app --reload          # http://localhost:8000
+```
+
+`alembic upgrade head` spusti aj po každom stiahnutí zmien, ktoré pridávajú migrácie.
+
+**Založenie účtu** (verejná registrácia nie je, účty zakladá správca):
+
+```powershell
+uv run python -m app.cli create-user lukas --name "Lukáš"   # opýta sa na heslo (aspoň 8 znakov)
+uv run python -m app.cli set-password lukas                 # zmena zabudnutého hesla
 ```
 
 Dokumentácia API je na http://localhost:8000/docs.
@@ -45,6 +65,14 @@ npm run dev                                   # http://localhost:5173
 ```
 
 Frontend počas vývoja posiela volania `/api` na backend na porte 8000, takže musia bežať oba.
+Po otvorení stránky sa prihlásiš účtom založeným vyššie.
+
+## Databáza
+
+- Lokálne sa používa SQLite súbor `backend/linguara.db` (nie je v gite).
+- Online stačí nastaviť `LINGUARA_DATABASE_URL` na PostgreSQL (Supabase/Neon).
+- Po zmene modelov v `backend/app/models/` vytvor migráciu:
+  `uv run alembic revision --autogenerate -m "popis zmeny"` a skontroluj vygenerovaný súbor.
 
 ## Kontroly
 
