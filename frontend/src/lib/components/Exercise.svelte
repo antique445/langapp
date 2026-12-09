@@ -1,8 +1,14 @@
 <!--
-	Jedno cvičenie pre položku v danej zručnosti:
+	Jedno cvičenie pre položku v danej zručnosti.
+
+	Znaky (bez významu):
 	- reading:   vidíš znak, vyberáš výslovnosť,
 	- listening: počuješ zvuk, vyberáš znak,
 	- writing:   vidíš výslovnosť, píšeš znak naslepo.
+	Slovíčka (majú význam):
+	- reading:   vidíš slovo, vyberáš význam,
+	- listening: počuješ slovo, vyberáš význam,
+	- writing:   vidíš význam, píšeš slovo kanou znak po znaku.
 	Po odpovedi ukáže spätnú väzbu; `onresult` dostane výsledok a `onnext` sa zavolá tlačidlom.
 -->
 <script lang="ts">
@@ -13,8 +19,7 @@
 	import { speak } from '#lib/speech.ts';
 	import Choice from './Choice.svelte';
 	import SpeakButton from './SpeakButton.svelte';
-	import StrokeAnimation from './StrokeAnimation.svelte';
-	import WritingPad from './WritingPad.svelte';
+	import WordWriting from './WordWriting.svelte';
 
 	let {
 		skill,
@@ -37,15 +42,13 @@
 
 	let answered = $state(false);
 	let correct = $state(false);
-	let showAnimation = $state(false);
 
-	const options = $derived(
-		skill === 'reading'
-			? buildOptions(item, pool, 'reading')
-			: skill === 'listening'
-				? buildOptions(item, pool, 'text')
-				: []
+	const isWord = $derived(item.meaning !== null);
+	const answerField = $derived(
+		isWord ? 'meaning' : skill === 'reading' ? 'reading' : skill === 'listening' ? 'text' : null
 	);
+	const options = $derived(answerField ? buildOptions(item, pool, answerField) : []);
+	const correctOption = $derived(answerField ? (item[answerField] ?? '') : '');
 
 	onMount(() => {
 		if (skill === 'listening') speak(item.text, locale);
@@ -55,43 +58,62 @@
 		answered = true;
 		correct = isCorrect;
 		onresult({ correct: isCorrect, mistakes });
-		// Po odpovedi vždy zaznie správna výslovnosť – spája zvuk so znakom.
+		// Po odpovedi vždy zaznie správna výslovnosť – spája zvuk so zápisom.
 		if (skill !== 'listening') speak(item.text, locale);
+	}
+
+	/** Pri písaní slova sa chyby prepočítajú na znak, aby dlhé slová neboli prísnejšie. */
+	function finishWriting(mistakes: number) {
+		const perChar = Math.round(mistakes / Math.max(1, item.char_strokes.length));
+		finish(perChar <= 2, perChar);
 	}
 </script>
 
 <section class="exercise">
 	{#if skill === 'reading'}
-		<p class="prompt">{t('exercise.reading')}</p>
-		<p class="character" {lang}>{item.text}</p>
-		<Choice {options} correct={item.reading} onanswer={(ok: boolean) => finish(ok)} />
+		<p class="prompt">{isWord ? t('exercise.meaning') : t('exercise.reading')}</p>
+		<p class="character" class:word={isWord} {lang}>{item.text}</p>
+		<Choice {options} correct={correctOption} onanswer={(ok: boolean) => finish(ok)} />
 	{:else if skill === 'listening'}
-		<p class="prompt">{t('exercise.listening')}</p>
+		<p class="prompt">{isWord ? t('exercise.listeningMeaning') : t('exercise.listening')}</p>
 		<p><SpeakButton text={item.text} {locale} label={t('exercise.play')} /></p>
-		<Choice {options} correct={item.text} {lang} large onanswer={(ok: boolean) => finish(ok)} />
-	{:else if skill === 'writing'}
-		<p class="prompt">{t('exercise.writing', { reading: item.reading })}</p>
-		<p><SpeakButton text={item.text} {locale} /></p>
-		<WritingPad
-			strokes={item.strokes}
-			ondone={(mistakes: number) => finish(mistakes <= 2, mistakes)}
+		<Choice
+			{options}
+			correct={correctOption}
+			lang={isWord ? undefined : lang}
+			large={!isWord}
+			onanswer={(ok: boolean) => finish(ok)}
 		/>
-		{#if !answered}
-			<button type="button" class="link" onclick={() => (showAnimation = !showAnimation)}>
-				{t('exercise.showAnimation')}
-			</button>
-			{#if showAnimation}
-				<StrokeAnimation strokes={item.strokes} size={120} />
-			{/if}
-		{/if}
+	{:else if skill === 'writing'}
+		<p class="prompt">
+			{isWord
+				? t('exercise.writeWord', { meaning: item.meaning ?? '' })
+				: t('exercise.writing', { reading: item.reading })}
+		</p>
+		<p><SpeakButton text={item.text} {locale} /></p>
+		<WordWriting
+			text={item.text}
+			charStrokes={item.char_strokes}
+			{lang}
+			ondone={(mistakes: number) => finishWriting(mistakes)}
+		/>
 	{/if}
 
 	{#if answered}
 		<div class="feedback" class:ok={correct}>
 			<p>
-				{correct
-					? t('exercise.correct')
-					: t('exercise.wrong', { text: item.text, reading: item.reading })}
+				{#if correct}
+					{t('exercise.correct')}
+					{#if isWord}<span {lang}>{item.text}</span> ({item.reading}) = {item.meaning}{/if}
+				{:else if isWord}
+					{t('exercise.wrongWord', {
+						text: item.text,
+						reading: item.reading,
+						meaning: item.meaning ?? ''
+					})}
+				{:else}
+					{t('exercise.wrong', { text: item.text, reading: item.reading })}
+				{/if}
 			</p>
 			<button type="button" class="primary" onclick={onnext}>{t('exercise.continue')}</button>
 		</div>
@@ -117,6 +139,10 @@
 		margin: 0;
 	}
 
+	.character.word {
+		font-size: 2.5rem;
+	}
+
 	.feedback {
 		margin-top: 0.5rem;
 		padding: 0.75rem 1rem;
@@ -133,15 +159,6 @@
 
 	.feedback p {
 		margin: 0 0 0.5rem;
-	}
-
-	.link {
-		background: none;
-		border: none;
-		color: #0969da;
-		cursor: pointer;
-		font: inherit;
-		padding: 0;
 	}
 
 	.primary {

@@ -6,10 +6,13 @@ const item = (text: string, reading: string, skills: Item['skills'] = ['reading'
 	key: `x:${reading}`,
 	text,
 	reading,
+	meaning: null,
+	kanji: null,
 	note: null,
 	examples: [],
 	skills,
-	strokes: []
+	strokes: [],
+	char_strokes: []
 });
 
 describe('buildOptions', () => {
@@ -30,6 +33,18 @@ describe('buildOptions', () => {
 
 	it('pri malej skupine vráti menej možností', () => {
 		expect(buildOptions(pool[0], pool.slice(0, 2), 'text')).toHaveLength(2);
+	});
+});
+
+describe('buildOptions pre slovíčka', () => {
+	it('ponúka významy', () => {
+		const words = ['pes', 'mačka', 'ryba', 'vták'].map((meaning, i) => ({
+			...item(`w${i}`, `r${i}`),
+			meaning
+		}));
+		const options = buildOptions(words[1], words, 'meaning');
+		expect(options).toContain('mačka');
+		expect(options).toHaveLength(4);
 	});
 });
 

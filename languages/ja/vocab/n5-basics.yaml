@@ -1,0 +1,477 @@
+# Prvé slovíčka JLPT N5, zapísané kanou (kanji je uvedené pre neskoršie lekcie).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-basics
+title: Slovíčka N5 – základy
+description: Prvých 90 slov a fráz zoradených podľa tém. Slová sa čítajú, počúvajú a píšu kanou.
+level: N5
+skills: [reading, listening, writing]
+groups:
+  - id: greetings
+    title: "Pozdravy a základné frázy"
+    note: "Frázy sa učia ako celok: rozumieť a počuť. Písať ich budeš, keď poznáš kanu naspamäť."
+    items:
+      - key: vocab:ohayo-gozaimasu
+        text: "おはよう ございます"
+        reading: "ohayō gozaimasu"
+        meaning: "dobré ráno"
+        skills: [reading, listening]
+      - key: vocab:konnichiwa
+        text: "こんにちは"
+        reading: "konnichiwa"
+        meaning: "dobrý deň"
+        skills: [reading, listening]
+      - key: vocab:konbanwa
+        text: "こんばんは"
+        reading: "konbanwa"
+        meaning: "dobrý večer"
+        skills: [reading, listening]
+      - key: vocab:sayonara
+        text: "さようなら"
+        reading: "sayōnara"
+        meaning: "dovidenia"
+        skills: [reading, listening]
+      - key: vocab:arigato
+        text: "ありがとう"
+        reading: "arigatō"
+        meaning: "ďakujem"
+        skills: [reading, listening]
+      - key: vocab:sumimasen
+        text: "すみません"
+        reading: "sumimasen"
+        meaning: "prepáčte; prosím vás"
+        skills: [reading, listening]
+      - key: vocab:hai
+        text: "はい"
+        reading: "hai"
+        meaning: "áno"
+        skills: [reading, listening]
+      - key: vocab:iie
+        text: "いいえ"
+        reading: "iie"
+        meaning: "nie"
+        skills: [reading, listening]
+      - key: vocab:oyasuminasai
+        text: "おやすみなさい"
+        reading: "oyasuminasai"
+        meaning: "dobrú noc"
+        skills: [reading, listening]
+      - key: vocab:yoroshiku-onegaishimasu
+        text: "よろしく おねがいします"
+        reading: "yoroshiku onegaishimasu"
+        meaning: "teší ma (pri zoznámení)"
+        skills: [reading, listening]
+  - id: people
+    title: "Ľudia a rodina"
+    items:
+      - key: vocab:watashi
+        text: "わたし"
+        reading: "watashi"
+        meaning: "ja"
+        kanji: "私"
+      - key: vocab:hito
+        text: "ひと"
+        reading: "hito"
+        meaning: "človek"
+        kanji: "人"
+      - key: vocab:tomodachi
+        text: "ともだち"
+        reading: "tomodachi"
+        meaning: "kamarát"
+        kanji: "友達"
+      - key: vocab:sensei
+        text: "せんせい"
+        reading: "sensei"
+        meaning: "učiteľ"
+        kanji: "先生"
+      - key: vocab:gakusei
+        text: "がくせい"
+        reading: "gakusei"
+        meaning: "študent"
+        kanji: "学生"
+      - key: vocab:chichi
+        text: "ちち"
+        reading: "chichi"
+        meaning: "(môj) otec"
+        kanji: "父"
+      - key: vocab:haha
+        text: "はは"
+        reading: "haha"
+        meaning: "(moja) mama"
+        kanji: "母"
+      - key: vocab:kodomo
+        text: "こども"
+        reading: "kodomo"
+        meaning: "dieťa"
+        kanji: "子供"
+      - key: vocab:otoko
+        text: "おとこ"
+        reading: "otoko"
+        meaning: "muž"
+        kanji: "男"
+      - key: vocab:onna
+        text: "おんな"
+        reading: "onna"
+        meaning: "žena"
+        kanji: "女"
+  - id: numbers
+    title: "Čísla 1–10"
+    note: "Čísla 4, 7 a 9 majú dve čítania (よん/し, なな/しち, きゅう/く). Tu sú tie najbežnejšie."
+    items:
+      - key: vocab:ichi
+        text: "いち"
+        reading: "ichi"
+        meaning: "jeden (1)"
+        kanji: "一"
+      - key: vocab:ni
+        text: "に"
+        reading: "ni"
+        meaning: "dva (2)"
+        kanji: "二"
+      - key: vocab:san
+        text: "さん"
+        reading: "san"
+        meaning: "tri (3)"
+        kanji: "三"
+      - key: vocab:yon
+        text: "よん"
+        reading: "yon"
+        meaning: "štyri (4)"
+        kanji: "四"
+      - key: vocab:go
+        text: "ご"
+        reading: "go"
+        meaning: "päť (5)"
+        kanji: "五"
+      - key: vocab:roku
+        text: "ろく"
+        reading: "roku"
+        meaning: "šesť (6)"
+        kanji: "六"
+      - key: vocab:nana
+        text: "なな"
+        reading: "nana"
+        meaning: "sedem (7)"
+        kanji: "七"
+      - key: vocab:hachi
+        text: "はち"
+        reading: "hachi"
+        meaning: "osem (8)"
+        kanji: "八"
+      - key: vocab:kyu
+        text: "きゅう"
+        reading: "kyū"
+        meaning: "deväť (9)"
+        kanji: "九"
+      - key: vocab:ju
+        text: "じゅう"
+        reading: "jū"
+        meaning: "desať (10)"
+        kanji: "十"
+  - id: food
+    title: "Jedlo a pitie"
+    items:
+      - key: vocab:mizu
+        text: "みず"
+        reading: "mizu"
+        meaning: "voda"
+        kanji: "水"
+      - key: vocab:ocha
+        text: "おちゃ"
+        reading: "ocha"
+        meaning: "(zelený) čaj"
+        kanji: "お茶"
+      - key: vocab:gohan
+        text: "ごはん"
+        reading: "gohan"
+        meaning: "varená ryža; jedlo"
+        kanji: "ご飯"
+      - key: vocab:pan
+        text: "パン"
+        reading: "pan"
+        meaning: "chlieb"
+      - key: vocab:sakana
+        text: "さかな"
+        reading: "sakana"
+        meaning: "ryba"
+        kanji: "魚"
+      - key: vocab:niku
+        text: "にく"
+        reading: "niku"
+        meaning: "mäso"
+        kanji: "肉"
+      - key: vocab:tamago
+        text: "たまご"
+        reading: "tamago"
+        meaning: "vajce"
+        kanji: "卵"
+      - key: vocab:kudamono
+        text: "くだもの"
+        reading: "kudamono"
+        meaning: "ovocie"
+        kanji: "果物"
+      - key: vocab:kohi
+        text: "コーヒー"
+        reading: "kōhī"
+        meaning: "káva"
+      - key: vocab:biru
+        text: "ビール"
+        reading: "bīru"
+        meaning: "pivo"
+  - id: things
+    title: "Doma a veci"
+    items:
+      - key: vocab:ie
+        text: "いえ"
+        reading: "ie"
+        meaning: "dom"
+        kanji: "家"
+      - key: vocab:heya
+        text: "へや"
+        reading: "heya"
+        meaning: "izba"
+        kanji: "部屋"
+      - key: vocab:tsukue
+        text: "つくえ"
+        reading: "tsukue"
+        meaning: "písací stôl"
+        kanji: "机"
+      - key: vocab:isu
+        text: "いす"
+        reading: "isu"
+        meaning: "stolička"
+      - key: vocab:hon
+        text: "ほん"
+        reading: "hon"
+        meaning: "kniha"
+        kanji: "本"
+      - key: vocab:kaban
+        text: "かばん"
+        reading: "kaban"
+        meaning: "taška"
+      - key: vocab:kuruma
+        text: "くるま"
+        reading: "kuruma"
+        meaning: "auto"
+        kanji: "車"
+      - key: vocab:denwa
+        text: "でんわ"
+        reading: "denwa"
+        meaning: "telefón"
+        kanji: "電話"
+      - key: vocab:terebi
+        text: "テレビ"
+        reading: "terebi"
+        meaning: "televízor"
+      - key: vocab:tokei
+        text: "とけい"
+        reading: "tokei"
+        meaning: "hodinky; hodiny"
+        kanji: "時計"
+  - id: time
+    title: "Čas"
+    items:
+      - key: vocab:kyo
+        text: "きょう"
+        reading: "kyō"
+        meaning: "dnes"
+        kanji: "今日"
+      - key: vocab:ashita
+        text: "あした"
+        reading: "ashita"
+        meaning: "zajtra"
+        kanji: "明日"
+      - key: vocab:kino
+        text: "きのう"
+        reading: "kinō"
+        meaning: "včera"
+        kanji: "昨日"
+      - key: vocab:ima
+        text: "いま"
+        reading: "ima"
+        meaning: "teraz"
+        kanji: "今"
+      - key: vocab:asa
+        text: "あさ"
+        reading: "asa"
+        meaning: "ráno"
+        kanji: "朝"
+      - key: vocab:hiru
+        text: "ひる"
+        reading: "hiru"
+        meaning: "poludnie; cez deň"
+        kanji: "昼"
+      - key: vocab:yoru
+        text: "よる"
+        reading: "yoru"
+        meaning: "večer; noc"
+        kanji: "夜"
+      - key: vocab:mainichi
+        text: "まいにち"
+        reading: "mainichi"
+        meaning: "každý deň"
+        kanji: "毎日"
+      - key: vocab:jikan
+        text: "じかん"
+        reading: "jikan"
+        meaning: "čas (trvanie)"
+        kanji: "時間"
+      - key: vocab:kotoshi
+        text: "ことし"
+        reading: "kotoshi"
+        meaning: "tento rok"
+        kanji: "今年"
+  - id: adjectives
+    title: "Prídavné mená"
+    items:
+      - key: vocab:okii
+        text: "おおきい"
+        reading: "ōkii"
+        meaning: "veľký"
+        kanji: "大きい"
+      - key: vocab:chiisai
+        text: "ちいさい"
+        reading: "chiisai"
+        meaning: "malý"
+        kanji: "小さい"
+      - key: vocab:atarashii
+        text: "あたらしい"
+        reading: "atarashii"
+        meaning: "nový"
+        kanji: "新しい"
+      - key: vocab:furui
+        text: "ふるい"
+        reading: "furui"
+        meaning: "starý (vec)"
+        kanji: "古い"
+      - key: vocab:takai
+        text: "たかい"
+        reading: "takai"
+        meaning: "drahý; vysoký"
+        kanji: "高い"
+      - key: vocab:yasui
+        text: "やすい"
+        reading: "yasui"
+        meaning: "lacný"
+        kanji: "安い"
+      - key: vocab:ii
+        text: "いい"
+        reading: "ii"
+        meaning: "dobrý"
+      - key: vocab:warui
+        text: "わるい"
+        reading: "warui"
+        meaning: "zlý"
+        kanji: "悪い"
+      - key: vocab:atsui
+        text: "あつい"
+        reading: "atsui"
+        meaning: "horúco (počasie)"
+        kanji: "暑い"
+      - key: vocab:samui
+        text: "さむい"
+        reading: "samui"
+        meaning: "zima (počasie)"
+        kanji: "寒い"
+  - id: verbs
+    title: "Slovesá"
+    note: "Slovesá sú v slovníkovom tvare. Zdvorilé tvary (たべます…) prídu s gramatikou."
+    items:
+      - key: vocab:taberu
+        text: "たべる"
+        reading: "taberu"
+        meaning: "jesť"
+        kanji: "食べる"
+      - key: vocab:nomu
+        text: "のむ"
+        reading: "nomu"
+        meaning: "piť"
+        kanji: "飲む"
+      - key: vocab:miru
+        text: "みる"
+        reading: "miru"
+        meaning: "pozerať; vidieť"
+        kanji: "見る"
+      - key: vocab:kiku
+        text: "きく"
+        reading: "kiku"
+        meaning: "počúvať; počuť"
+        kanji: "聞く"
+      - key: vocab:yomu
+        text: "よむ"
+        reading: "yomu"
+        meaning: "čítať"
+        kanji: "読む"
+      - key: vocab:kaku
+        text: "かく"
+        reading: "kaku"
+        meaning: "písať"
+        kanji: "書く"
+      - key: vocab:iku
+        text: "いく"
+        reading: "iku"
+        meaning: "ísť"
+        kanji: "行く"
+      - key: vocab:kuru
+        text: "くる"
+        reading: "kuru"
+        meaning: "prísť"
+        kanji: "来る"
+      - key: vocab:suru
+        text: "する"
+        reading: "suru"
+        meaning: "robiť"
+      - key: vocab:hanasu
+        text: "はなす"
+        reading: "hanasu"
+        meaning: "hovoriť"
+        kanji: "話す"
+  - id: places
+    title: "Miesta"
+    items:
+      - key: vocab:gakko
+        text: "がっこう"
+        reading: "gakkō"
+        meaning: "škola"
+        kanji: "学校"
+      - key: vocab:eki
+        text: "えき"
+        reading: "eki"
+        meaning: "stanica"
+        kanji: "駅"
+      - key: vocab:mise
+        text: "みせ"
+        reading: "mise"
+        meaning: "obchod"
+        kanji: "店"
+      - key: vocab:byoin
+        text: "びょういん"
+        reading: "byōin"
+        meaning: "nemocnica"
+        kanji: "病院"
+      - key: vocab:ginko
+        text: "ぎんこう"
+        reading: "ginkō"
+        meaning: "banka"
+        kanji: "銀行"
+      - key: vocab:toire
+        text: "トイレ"
+        reading: "toire"
+        meaning: "toaleta"
+      - key: vocab:resutoran
+        text: "レストラン"
+        reading: "resutoran"
+        meaning: "reštaurácia"
+      - key: vocab:koen
+        text: "こうえん"
+        reading: "kōen"
+        meaning: "park"
+        kanji: "公園"
+      - key: vocab:nihon
+        text: "にほん"
+        reading: "nihon"
+        meaning: "Japonsko"
+        kanji: "日本"
+      - key: vocab:uchi
+        text: "うち"
+        reading: "uchi"
+        meaning: "domov"

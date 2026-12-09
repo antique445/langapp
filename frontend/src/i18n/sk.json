@@ -25,7 +25,7 @@
 	"home.next": "ďalšia lekcia",
 	"home.start": "Začať",
 	"home.repeatLesson": "Zopakovať lekciu",
-	"lesson.intro": "Nové znaky",
+	"lesson.intro": "Nové učivo",
 	"lesson.of": "{n} z {total}",
 	"lesson.examples": "Príklady",
 	"lesson.tryWriting": "Skús napísať podľa predlohy",
@@ -34,7 +34,7 @@
 	"lesson.startPractice": "Precvičiť",
 	"lesson.practice": "Precvičovanie",
 	"lesson.done": "Lekcia hotová",
-	"lesson.doneText": "Znaky sú zaradené do opakovania. Prvé opakovanie príde o pár minút, ďalšie v čoraz dlhších rozostupoch.",
+	"lesson.doneText": "Všetko z lekcie je zaradené do opakovania. Prvé opakovanie príde o pár minút, ďalšie v čoraz dlhších rozostupoch.",
 	"lesson.home": "Späť na prehľad",
 	"lesson.saving": "Ukladám…",
 	"exercise.reading": "Ako sa číta tento znak?",
@@ -60,5 +60,11 @@
 	"strokes.replay": "Prehrať ťahy znova",
 	"speech.play": "Prehrať výslovnosť",
 	"speech.noVoice": "Prehliadač nemá japonský hlas. Použi Chrome alebo Edge, prípadne pridaj japonský hlas vo Windows: Nastavenia → Čas a jazyk → Reč.",
-	"error.load": "Nepodarilo sa načítať údaje."
+	"error.load": "Nepodarilo sa načítať údaje.",
+	"exercise.meaning": "Čo znamená toto slovo?",
+	"exercise.listeningMeaning": "Čo počuješ? Vyber význam.",
+	"exercise.writeWord": "Napíš kanou: „{meaning}“",
+	"exercise.wrongWord": "Nesprávne. {text} ({reading}) = {meaning}.",
+	"lesson.kanji": "V kanji: {kanji}",
+	"writing.char": "Znak {n} z {total}"
 }

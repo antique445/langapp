@@ -52,6 +52,13 @@ class DeckSummary(BaseModel):
     groups: list[GroupSummary]
 
 
+def _preview(group: Group) -> str:
+    """Krátka ukážka obsahu lekcie: znaky oddelené medzerou, slová čiarkou."""
+    if all(len(item.text) == 1 for item in group.items):
+        return " ".join(item.text for item in group.items[:5])
+    return "、".join(item.text for item in group.items[:3]) + "…"
+
+
 @router.get("/languages/{code}/decks", response_model=list[DeckSummary])
 def list_decks(code: str, request: Request, db: DbSession, user: CurrentUser) -> list[DeckSummary]:
     language = _language(request, code)
@@ -66,7 +73,7 @@ def list_decks(code: str, request: Request, db: DbSession, user: CurrentUser) ->
                 GroupSummary(
                     id=group.id,
                     title=group.title,
-                    preview=" ".join(item.text for item in group.items[:5]),
+                    preview=_preview(group),
                     item_count=len(group.items),
                     learned=all(item.key in learned for item in group.items),
                 )

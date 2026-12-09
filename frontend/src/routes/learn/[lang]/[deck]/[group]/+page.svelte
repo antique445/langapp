@@ -92,13 +92,19 @@
 
 		{#key item.key}
 			<article class="item">
-				<div class="head">
+				<div class="head" class:word={item.meaning !== null}>
 					<span class="character" {lang}>{item.text}</span>
 					<div>
 						<p class="reading">{item.reading}</p>
+						{#if item.meaning}
+							<p class="meaning">{item.meaning}</p>
+						{/if}
 						<SpeakButton text={item.text} {locale} />
 					</div>
 				</div>
+				{#if item.kanji}
+					<p class="muted">{t('lesson.kanji', { kanji: item.kanji })}</p>
+				{/if}
 				{#if item.note}
 					<p class="note">{item.note}</p>
 				{/if}
@@ -198,6 +204,28 @@
 	.reading {
 		font-size: 2rem;
 		margin: 0 0 0.25rem;
+	}
+
+	/* Slová sú dlhšie ako jeden znak: menšie písmo, výslovnosť a význam pod slovom. */
+	.head.word {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.5rem;
+	}
+
+	.head.word .character {
+		font-size: 3rem;
+	}
+
+	.head.word .reading {
+		font-size: 1.25rem;
+		color: #57606a;
+	}
+
+	.meaning {
+		font-size: 1.5rem;
+		font-weight: 600;
+		margin: 0 0 0.5rem;
 	}
 
 	h2 {

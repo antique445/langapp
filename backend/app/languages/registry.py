@@ -6,7 +6,7 @@ from pathlib import Path
 import yaml
 from pydantic import BaseModel, Field
 
-from .content import Deck, Group, Item, load_deck
+from .content import Deck, Group, Item, attach_char_strokes, load_deck
 
 
 class Script(BaseModel):
@@ -54,8 +54,11 @@ class Language:
         self.info = info
         self.decks: dict[str, Deck] = {}
         self.items: dict[str, ItemRef] = {}
+        # Ťahy všetkých znakov zo všetkých balíčkov jazyka (napr. kana pre slovíčka).
+        strokes: dict[str, list[str]] = {}
         for relative in info.decks:
-            deck = load_deck(folder / relative)
+            deck, deck_strokes = load_deck(folder / relative)
+            strokes.update(deck_strokes)
             self.decks[deck.id] = deck
             for group in deck.groups:
                 for item in group.items:
@@ -64,6 +67,8 @@ class Language:
                             f"{info.code}: kľúč '{item.key}' je vo viacerých balíčkoch"
                         )
                     self.items[item.key] = ItemRef(deck, group, item)
+        for deck in self.decks.values():
+            attach_char_strokes(deck, strokes)
 
 
 class LanguageRegistry:
