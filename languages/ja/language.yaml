@@ -14,3 +14,6 @@ scripts:
   - { id: hiragana, name: Hiragana }
   - { id: katakana, name: Katakana }
   - { id: kanji, name: Kanji }
+# Balíčky obsahu (cesty relatívne k tomuto priečinku), v poradí, v akom sa učia.
+decks:
+  - kana/hiragana.yaml

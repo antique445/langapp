@@ -1,0 +1,559 @@
+# Hiragana – základné japonské slabičné písmo.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+# Poradie ťahov je v hiragana.strokes.json (KanjiVG, CC BY-SA 3.0), viď ATTRIBUTION.md.
+id: hiragana
+title: Hiragana
+description: Základné písmo japončiny. Ním sa píšu gramatické koncovky, častice a slová bez kanji.
+level: N5
+strokes: hiragana.strokes.json
+# Zručnosti, ktoré sa pri položkách precvičujú (ak položka neurčí inak).
+skills: [reading, listening, writing]
+groups:
+  - id: a
+    title: "Samohlásky"
+    items:
+      - key: hiragana:a
+        text: あ
+        reading: "a"
+        examples:
+          - { text: あめ, reading: "ame", meaning: "dážď" }
+      - key: hiragana:i
+        text: い
+        reading: "i"
+        examples:
+          - { text: いぬ, reading: "inu", meaning: "pes" }
+      - key: hiragana:u
+        text: う
+        reading: "u"
+        examples:
+          - { text: うみ, reading: "umi", meaning: "more" }
+      - key: hiragana:e
+        text: え
+        reading: "e"
+        examples:
+          - { text: えき, reading: "eki", meaning: "stanica" }
+      - key: hiragana:o
+        text: お
+        reading: "o"
+        examples:
+          - { text: おかね, reading: "okane", meaning: "peniaze" }
+  - id: ka
+    title: "Riadok K"
+    items:
+      - key: hiragana:ka
+        text: か
+        reading: "ka"
+        examples:
+          - { text: かさ, reading: "kasa", meaning: "dáždnik" }
+      - key: hiragana:ki
+        text: き
+        reading: "ki"
+        examples:
+          - { text: き, reading: "ki", meaning: "strom" }
+      - key: hiragana:ku
+        text: く
+        reading: "ku"
+        examples:
+          - { text: くち, reading: "kuchi", meaning: "ústa" }
+      - key: hiragana:ke
+        text: け
+        reading: "ke"
+        examples:
+          - { text: いけ, reading: "ike", meaning: "rybník" }
+      - key: hiragana:ko
+        text: こ
+        reading: "ko"
+        examples:
+          - { text: こども, reading: "kodomo", meaning: "dieťa" }
+  - id: sa
+    title: "Riadok S"
+    items:
+      - key: hiragana:sa
+        text: さ
+        reading: "sa"
+        examples:
+          - { text: さかな, reading: "sakana", meaning: "ryba" }
+      - key: hiragana:shi
+        text: し
+        reading: "shi"
+        note: "Vyslovuje sa ako slovenské „ši“."
+        examples:
+          - { text: しお, reading: "shio", meaning: "soľ" }
+      - key: hiragana:su
+        text: す
+        reading: "su"
+        examples:
+          - { text: すし, reading: "sushi", meaning: "suši" }
+      - key: hiragana:se
+        text: せ
+        reading: "se"
+        examples:
+          - { text: せかい, reading: "sekai", meaning: "svet" }
+      - key: hiragana:so
+        text: そ
+        reading: "so"
+        examples:
+          - { text: そら, reading: "sora", meaning: "obloha" }
+  - id: ta
+    title: "Riadok T"
+    items:
+      - key: hiragana:ta
+        text: た
+        reading: "ta"
+        examples:
+          - { text: たまご, reading: "tamago", meaning: "vajce" }
+      - key: hiragana:chi
+        text: ち
+        reading: "chi"
+        note: "Vyslovuje sa ako slovenské „či“."
+        examples:
+          - { text: ちず, reading: "chizu", meaning: "mapa" }
+      - key: hiragana:tsu
+        text: つ
+        reading: "tsu"
+        note: "Vyslovuje sa ako „cu“."
+        examples:
+          - { text: つき, reading: "tsuki", meaning: "mesiac" }
+      - key: hiragana:te
+        text: て
+        reading: "te"
+        examples:
+          - { text: て, reading: "te", meaning: "ruka" }
+      - key: hiragana:to
+        text: と
+        reading: "to"
+        examples:
+          - { text: とり, reading: "tori", meaning: "vták" }
+  - id: na
+    title: "Riadok N"
+    items:
+      - key: hiragana:na
+        text: な
+        reading: "na"
+        examples:
+          - { text: なつ, reading: "natsu", meaning: "leto" }
+      - key: hiragana:ni
+        text: に
+        reading: "ni"
+        examples:
+          - { text: にく, reading: "niku", meaning: "mäso" }
+      - key: hiragana:nu
+        text: ぬ
+        reading: "nu"
+        examples:
+          - { text: いぬ, reading: "inu", meaning: "pes" }
+      - key: hiragana:ne
+        text: ね
+        reading: "ne"
+        examples:
+          - { text: ねこ, reading: "neko", meaning: "mačka" }
+      - key: hiragana:no
+        text: の
+        reading: "no"
+        examples:
+          - { text: のみもの, reading: "nomimono", meaning: "nápoj" }
+  - id: ha
+    title: "Riadok H"
+    items:
+      - key: hiragana:ha
+        text: は
+        reading: "ha"
+        note: "Ako častica sa číta „wa“ (わたしは = watashi wa)."
+        examples:
+          - { text: はな, reading: "hana", meaning: "kvet" }
+      - key: hiragana:hi
+        text: ひ
+        reading: "hi"
+        examples:
+          - { text: ひと, reading: "hito", meaning: "človek" }
+      - key: hiragana:fu
+        text: ふ
+        reading: "fu"
+        note: "Mäkké „f“, vzduch ide pomedzi pery, nie cez zuby."
+        examples:
+          - { text: ふね, reading: "fune", meaning: "loď" }
+      - key: hiragana:he
+        text: へ
+        reading: "he"
+        note: "Ako častica (smer) sa číta „e“."
+        examples:
+          - { text: へや, reading: "heya", meaning: "izba" }
+      - key: hiragana:ho
+        text: ほ
+        reading: "ho"
+        examples:
+          - { text: ほし, reading: "hoshi", meaning: "hviezda" }
+  - id: ma
+    title: "Riadok M"
+    items:
+      - key: hiragana:ma
+        text: ま
+        reading: "ma"
+        examples:
+          - { text: まど, reading: "mado", meaning: "okno" }
+      - key: hiragana:mi
+        text: み
+        reading: "mi"
+        examples:
+          - { text: みみ, reading: "mimi", meaning: "ucho" }
+      - key: hiragana:mu
+        text: む
+        reading: "mu"
+        examples:
+          - { text: むし, reading: "mushi", meaning: "hmyz" }
+      - key: hiragana:me
+        text: め
+        reading: "me"
+        examples:
+          - { text: め, reading: "me", meaning: "oko" }
+      - key: hiragana:mo
+        text: も
+        reading: "mo"
+        examples:
+          - { text: もり, reading: "mori", meaning: "les" }
+  - id: ya
+    title: "Riadok Y"
+    items:
+      - key: hiragana:ya
+        text: や
+        reading: "ya"
+        examples:
+          - { text: やま, reading: "yama", meaning: "hora" }
+      - key: hiragana:yu
+        text: ゆ
+        reading: "yu"
+        examples:
+          - { text: ゆき, reading: "yuki", meaning: "sneh" }
+      - key: hiragana:yo
+        text: よ
+        reading: "yo"
+        examples:
+          - { text: よる, reading: "yoru", meaning: "noc" }
+  - id: ra
+    title: "Riadok R"
+    items:
+      - key: hiragana:ra
+        text: ら
+        reading: "ra"
+        note: "Japonské „r“ je jeden krátky ťuk jazykom, niečo medzi r a l."
+        examples:
+          - { text: さくら, reading: "sakura", meaning: "sakura (čerešňa)" }
+      - key: hiragana:ri
+        text: り
+        reading: "ri"
+        examples:
+          - { text: りんご, reading: "ringo", meaning: "jablko" }
+      - key: hiragana:ru
+        text: る
+        reading: "ru"
+        examples:
+          - { text: よる, reading: "yoru", meaning: "noc" }
+      - key: hiragana:re
+        text: れ
+        reading: "re"
+        examples:
+          - { text: れきし, reading: "rekishi", meaning: "história" }
+      - key: hiragana:ro
+        text: ろ
+        reading: "ro"
+        examples:
+          - { text: いろ, reading: "iro", meaning: "farba" }
+  - id: wa
+    title: "Riadok W a N"
+    items:
+      - key: hiragana:wa
+        text: わ
+        reading: "wa"
+        examples:
+          - { text: わたし, reading: "watashi", meaning: "ja" }
+      - key: hiragana:wo
+        text: を
+        reading: "wo"
+        note: "Používa sa takmer len ako častica predmetu; vyslovuje sa „o“."
+        examples:
+          - { text: ほんをよむ, reading: "hon o yomu", meaning: "čítať knihu" }
+      - key: hiragana:n
+        text: ん
+        reading: "n"
+        note: "Jediná samostatná spoluhláska; pred b, p, m znie ako „m“."
+        examples:
+          - { text: ほん, reading: "hon", meaning: "kniha" }
+  - id: ga
+    title: "Riadok G (゛)"
+    items:
+      - key: hiragana:ga
+        text: が
+        reading: "ga"
+        examples:
+          - { text: がっこう, reading: "gakkō", meaning: "škola" }
+      - key: hiragana:gi
+        text: ぎ
+        reading: "gi"
+        examples:
+          - { text: かぎ, reading: "kagi", meaning: "kľúč" }
+      - key: hiragana:gu
+        text: ぐ
+        reading: "gu"
+        examples:
+          - { text: かぐ, reading: "kagu", meaning: "nábytok" }
+      - key: hiragana:ge
+        text: げ
+        reading: "ge"
+        examples:
+          - { text: げんき, reading: "genki", meaning: "zdravý, v pohode" }
+      - key: hiragana:go
+        text: ご
+        reading: "go"
+        examples:
+          - { text: ごはん, reading: "gohan", meaning: "ryža, jedlo" }
+  - id: za
+    title: "Riadok Z (゛)"
+    items:
+      - key: hiragana:za
+        text: ざ
+        reading: "za"
+        examples:
+          - { text: ざっし, reading: "zasshi", meaning: "časopis" }
+      - key: hiragana:ji
+        text: じ
+        reading: "ji"
+        note: "Vyslovuje sa ako „dži“."
+        examples:
+          - { text: じしょ, reading: "jisho", meaning: "slovník" }
+      - key: hiragana:zu
+        text: ず
+        reading: "zu"
+        examples:
+          - { text: ちず, reading: "chizu", meaning: "mapa" }
+      - key: hiragana:ze
+        text: ぜ
+        reading: "ze"
+        examples:
+          - { text: かぜ, reading: "kaze", meaning: "vietor" }
+      - key: hiragana:zo
+        text: ぞ
+        reading: "zo"
+        examples:
+          - { text: ぞう, reading: "zō", meaning: "slon" }
+  - id: da
+    title: "Riadok D (゛)"
+    items:
+      - key: hiragana:da
+        text: だ
+        reading: "da"
+        examples:
+          - { text: だれ, reading: "dare", meaning: "kto" }
+      - key: hiragana:di
+        text: ぢ
+        reading: "ji"
+        note: "Znie rovnako ako じ; používa sa zriedka."
+        examples:
+          - { text: はなぢ, reading: "hanaji", meaning: "krvácanie z nosa" }
+      - key: hiragana:du
+        text: づ
+        reading: "zu"
+        note: "Znie rovnako ako ず; používa sa zriedka."
+        examples:
+          - { text: つづく, reading: "tsuzuku", meaning: "pokračovať" }
+      - key: hiragana:de
+        text: で
+        reading: "de"
+        examples:
+          - { text: でんわ, reading: "denwa", meaning: "telefón" }
+      - key: hiragana:do
+        text: ど
+        reading: "do"
+        examples:
+          - { text: どこ, reading: "doko", meaning: "kde" }
+  - id: ba
+    title: "Riadok B (゛)"
+    items:
+      - key: hiragana:ba
+        text: ば
+        reading: "ba"
+        examples:
+          - { text: ばんごう, reading: "bangō", meaning: "číslo" }
+      - key: hiragana:bi
+        text: び
+        reading: "bi"
+        examples:
+          - { text: えび, reading: "ebi", meaning: "kreveta" }
+      - key: hiragana:bu
+        text: ぶ
+        reading: "bu"
+        examples:
+          - { text: ぶた, reading: "buta", meaning: "prasa" }
+      - key: hiragana:be
+        text: べ
+        reading: "be"
+        examples:
+          - { text: たべもの, reading: "tabemono", meaning: "jedlo" }
+      - key: hiragana:bo
+        text: ぼ
+        reading: "bo"
+        examples:
+          - { text: ぼうし, reading: "bōshi", meaning: "čiapka" }
+  - id: pa
+    title: "Riadok P (゜)"
+    items:
+      - key: hiragana:pa
+        text: ぱ
+        reading: "pa"
+        examples:
+          - { text: かんぱい, reading: "kanpai", meaning: "na zdravie" }
+      - key: hiragana:pi
+        text: ぴ
+        reading: "pi"
+        examples:
+          - { text: えんぴつ, reading: "enpitsu", meaning: "ceruzka" }
+      - key: hiragana:pu
+        text: ぷ
+        reading: "pu"
+        examples:
+          - { text: きっぷ, reading: "kippu", meaning: "lístok" }
+      - key: hiragana:pe
+        text: ぺ
+        reading: "pe"
+        examples:
+          - { text: ぺこぺこ, reading: "pekopeko", meaning: "hladný" }
+      - key: hiragana:po
+        text: ぽ
+        reading: "po"
+        examples:
+          - { text: さんぽ, reading: "sanpo", meaning: "prechádzka" }
+  - id: yoon
+    title: "Spojené slabiky (ゃ ゅ ょ)"
+    note: "Malé ゃ, ゅ, ょ sa spájajú s predchádzajúcou slabikou na i do jednej slabiky: き + ゃ = きゃ (kja)."
+    items:
+      - key: hiragana:kya
+        text: きゃ
+        reading: "kya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:kyu
+        text: きゅ
+        reading: "kyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:kyo
+        text: きょ
+        reading: "kyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:sha
+        text: しゃ
+        reading: "sha"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:shu
+        text: しゅ
+        reading: "shu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:sho
+        text: しょ
+        reading: "sho"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:cha
+        text: ちゃ
+        reading: "cha"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:chu
+        text: ちゅ
+        reading: "chu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:cho
+        text: ちょ
+        reading: "cho"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:nya
+        text: にゃ
+        reading: "nya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:nyu
+        text: にゅ
+        reading: "nyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:nyo
+        text: にょ
+        reading: "nyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:hya
+        text: ひゃ
+        reading: "hya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:hyu
+        text: ひゅ
+        reading: "hyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:hyo
+        text: ひょ
+        reading: "hyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:mya
+        text: みゃ
+        reading: "mya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:myu
+        text: みゅ
+        reading: "myu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:myo
+        text: みょ
+        reading: "myo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:rya
+        text: りゃ
+        reading: "rya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:ryu
+        text: りゅ
+        reading: "ryu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:ryo
+        text: りょ
+        reading: "ryo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:gya
+        text: ぎゃ
+        reading: "gya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:gyu
+        text: ぎゅ
+        reading: "gyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:gyo
+        text: ぎょ
+        reading: "gyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:ja
+        text: じゃ
+        reading: "ja"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:ju
+        text: じゅ
+        reading: "ju"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:jo
+        text: じょ
+        reading: "jo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:bya
+        text: びゃ
+        reading: "bya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:byu
+        text: びゅ
+        reading: "byu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:byo
+        text: びょ
+        reading: "byo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:pya
+        text: ぴゃ
+        reading: "pya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:pyu
+        text: ぴゅ
+        reading: "pyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: hiragana:pyo
+        text: ぴょ
+        reading: "pyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky

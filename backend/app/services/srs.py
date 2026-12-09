@@ -15,6 +15,9 @@ _scheduler = Scheduler()
 
 
 def _to_fsrs(card: ReviewCard) -> Card:
+    # Nová, ešte neuložená karta nemá vyplnené predvolené hodnoty z databázy.
+    if card.state is None:
+        return Card(card_id=card.id, due=card.due)
     return Card(
         card_id=card.id,
         state=State(card.state),

@@ -46,7 +46,7 @@ Profesionálna viacjazyčná aplikácia na učenie jazykov. Hlavný dôraz je na
 - Opakovanie s rozostupmi: algoritmus FSRS (Python knižnica `fsrs`). Karta = položka obsahu (jazyk + kľúč, napr. `ja` + `hiragana:a`) v jednej zo štyroch zručností; obsah zostáva v súboroch, databáza drží len pokrok používateľa.
 - Časy sa v databáze ukladajú vždy v UTC s časovou zónou.
 - Hovorenie a výslovnosť: Azure Speech, Pronunciation Assessment (ja-JP), bezplatná úroveň F0.
-- Syntéza reči: Azure neurónové hlasy; audio sa generuje vopred a ukladá.
+- Syntéza reči: Azure neurónové hlasy; audio sa generuje vopred a ukladá. Dočasne (kým nie je Azure účet) sa používa syntéza reči v prehliadači (Web Speech API).
 - Písanie znakov: dáta o poradí ťahov z KanjiVG.
 - Obsah: otvorené zdroje (JMdict, KANJIDIC, KanjiVG, Tatoeba) s uvedením licencie, doplnené obsahom generovaným Claudom.
 - Hosting: frontend na Cloudflare Pages, backend na Render (free); pri potrebe lacný VPS.
@@ -63,3 +63,12 @@ langapp/
 ```
 - Jadro aplikácie číta obsah jazyka z `languages/<kód>/` cez spoločné rozhranie; nový jazyk = nový priečinok.
 - Texty rozhrania sú v `frontend/src/i18n/` (zatiaľ `sk.json`).
+
+### Formát obsahu
+- `language.yaml` vymenúva balíčky (`decks`) v poradí učenia, napr. `kana/hiragana.yaml`.
+- Balíček = skupiny (lekcie) s položkami. Položka: `key` (trvalý, viaže sa naň pokrok, nemeniť), `text`, `reading`, voliteľne `note`, `examples`, `skills`, ťahy.
+- Hodnoty, ktoré YAML môže pokladať za bool/číslo (napr. `no`, `on`), sa píšu v úvodzovkách.
+- Poradie ťahov sa generuje z KanjiVG skriptom `backend/scripts/kanjivg_strokes.py`; zdroje a licencie sú v `languages/<kód>/ATTRIBUTION.md`.
+- Lekcia: predstavenie položiek → cvičenia (čítanie, počúvanie, písanie) → položky sa zaradia do FSRS (prvé hodnotenie „dobre“).
+- Hodnotenie pri opakovaní je automatické: správne = dobre, zle = znovu; pri písaní 0 chýb = dobre, 1–2 = ťažké, viac = znovu.
+- Ťah pri písaní sa kontroluje porovnaním s KanjiVG (tvar, poloha, smer), viď `frontend/src/lib/strokes.ts`.

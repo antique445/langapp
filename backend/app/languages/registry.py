@@ -1,9 +1,12 @@
-"""Načítanie metadát jazykov zo súborov languages/<kód>/language.yaml."""
+"""Načítanie jazykov zo súborov languages/<kód>/language.yaml a ich balíčkov."""
 
+from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
 from pydantic import BaseModel, Field
+
+from .content import Deck, Group, Item, load_deck
 
 
 class Script(BaseModel):
@@ -32,13 +35,42 @@ class LanguageInfo(BaseModel):
     speech_locale: str | None = Field(
         default=None, description="Locale pre rozpoznávanie a syntézu reči, napr. 'ja-JP'."
     )
+    decks: list[str] = Field(default=[], exclude=True, description="Cesty k balíčkom obsahu.")
+
+
+@dataclass(frozen=True)
+class ItemRef:
+    """Položka spolu s miestom, kde v obsahu je."""
+
+    deck: Deck
+    group: Group
+    item: Item
+
+
+class Language:
+    """Jeden jazyk: metadáta, balíčky a rýchle vyhľadanie položky podľa kľúča."""
+
+    def __init__(self, info: LanguageInfo, folder: Path) -> None:
+        self.info = info
+        self.decks: dict[str, Deck] = {}
+        self.items: dict[str, ItemRef] = {}
+        for relative in info.decks:
+            deck = load_deck(folder / relative)
+            self.decks[deck.id] = deck
+            for group in deck.groups:
+                for item in group.items:
+                    if item.key in self.items:
+                        raise ValueError(
+                            f"{info.code}: kľúč '{item.key}' je vo viacerých balíčkoch"
+                        )
+                    self.items[item.key] = ItemRef(deck, group, item)
 
 
 class LanguageRegistry:
     """Zoznam dostupných jazykov načítaný z priečinka s obsahom."""
 
     def __init__(self, languages_dir: Path) -> None:
-        self._languages: dict[str, LanguageInfo] = {}
+        self._languages: dict[str, Language] = {}
         for manifest in sorted(languages_dir.glob("*/language.yaml")):
             data = yaml.safe_load(manifest.read_text(encoding="utf-8"))
             info = LanguageInfo.model_validate(data)
@@ -47,10 +79,14 @@ class LanguageRegistry:
                 raise ValueError(
                     f"{manifest}: kód '{info.code}' nezodpovedá priečinku '{manifest.parent.name}'"
                 )
-            self._languages[info.code] = info
+            self._languages[info.code] = Language(info, manifest.parent)
 
     def all(self) -> list[LanguageInfo]:
-        return list(self._languages.values())
+        return [language.info for language in self._languages.values()]
 
     def get(self, code: str) -> LanguageInfo | None:
+        language = self._languages.get(code)
+        return language.info if language else None
+
+    def language(self, code: str) -> Language | None:
         return self._languages.get(code)

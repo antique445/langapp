@@ -1,0 +1,9 @@
+# Všetky textové súbory majú v repozitári konce riadkov LF (aj na Windowse).
+# Bez toho Git na Windowse prevádza na CRLF a Prettier/ESLint hlásia zmeny.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.mp3 binary
+*.ogg binary
+*.wav binary
