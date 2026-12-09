@@ -17,3 +17,4 @@ scripts:
 # Balíčky obsahu (cesty relatívne k tomuto priečinku), v poradí, v akom sa učia.
 decks:
   - kana/hiragana.yaml
+  - kana/katakana.yaml

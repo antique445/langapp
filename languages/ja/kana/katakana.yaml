@@ -1,0 +1,641 @@
+# Katakana – druhé japonské slabičné písmo, najmä pre prevzaté slová.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+# Poradie ťahov je v katakana.strokes.json (KanjiVG, CC BY-SA 3.0), viď ATTRIBUTION.md.
+id: katakana
+title: Katakana
+description: Písmo pre slová prevzaté z cudzích jazykov, cudzie mená a zvukomalebné slová.
+level: N5
+strokes: katakana.strokes.json
+# Zručnosti, ktoré sa pri položkách precvičujú (ak položka neurčí inak).
+skills: [reading, listening, writing]
+groups:
+  - id: a
+    title: "Samohlásky"
+    note: "Katakanou sa píšu najmä slová prevzaté z cudzích jazykov, cudzie mená a zvukomalebné slová. Znak ー predlžuje predchádzajúcu samohlásku: ケーキ = kēki."
+    items:
+      - key: katakana:a
+        text: ア
+        reading: "a"
+        examples:
+          - { text: アイス, reading: "aisu", meaning: "zmrzlina" }
+      - key: katakana:i
+        text: イ
+        reading: "i"
+        examples:
+          - { text: イギリス, reading: "igirisu", meaning: "Británia" }
+      - key: katakana:u
+        text: ウ
+        reading: "u"
+        examples:
+          - { text: ウイスキー, reading: "uisukī", meaning: "whisky" }
+      - key: katakana:e
+        text: エ
+        reading: "e"
+        examples:
+          - { text: エアコン, reading: "eakon", meaning: "klimatizácia" }
+      - key: katakana:o
+        text: オ
+        reading: "o"
+        examples:
+          - { text: オレンジ, reading: "orenji", meaning: "pomaranč" }
+  - id: ka
+    title: "Riadok K"
+    items:
+      - key: katakana:ka
+        text: カ
+        reading: "ka"
+        examples:
+          - { text: カメラ, reading: "kamera", meaning: "fotoaparát" }
+      - key: katakana:ki
+        text: キ
+        reading: "ki"
+        examples:
+          - { text: キロ, reading: "kiro", meaning: "kilo(gram)" }
+      - key: katakana:ku
+        text: ク
+        reading: "ku"
+        examples:
+          - { text: クラス, reading: "kurasu", meaning: "trieda" }
+      - key: katakana:ke
+        text: ケ
+        reading: "ke"
+        examples:
+          - { text: ケーキ, reading: "kēki", meaning: "torta" }
+      - key: katakana:ko
+        text: コ
+        reading: "ko"
+        examples:
+          - { text: コーヒー, reading: "kōhī", meaning: "káva" }
+  - id: sa
+    title: "Riadok S"
+    items:
+      - key: katakana:sa
+        text: サ
+        reading: "sa"
+        examples:
+          - { text: サラダ, reading: "sarada", meaning: "šalát" }
+      - key: katakana:shi
+        text: シ
+        reading: "shi"
+        note: "Pozor na シ (ši) a ツ (cu): pri シ sú čiarky vľavo a posledný ťah ide zdola nahor; pri ツ sú čiarky hore a posledný ťah ide zhora nadol."
+        examples:
+          - { text: タクシー, reading: "takushī", meaning: "taxík" }
+      - key: katakana:su
+        text: ス
+        reading: "su"
+        examples:
+          - { text: スープ, reading: "sūpu", meaning: "polievka" }
+      - key: katakana:se
+        text: セ
+        reading: "se"
+        examples:
+          - { text: セーター, reading: "sētā", meaning: "sveter" }
+      - key: katakana:so
+        text: ソ
+        reading: "so"
+        note: "Pozor na ソ (so) a ン (n): pri ソ je krátky ťah skoro zvislý a dlhý ťah ide zhora nadol."
+        examples:
+          - { text: ソース, reading: "sōsu", meaning: "omáčka" }
+  - id: ta
+    title: "Riadok T"
+    note: "Malé ッ zdvojuje nasledujúcu spoluhlásku (krátka pauza pred ňou): ロボット = robotto."
+    items:
+      - key: katakana:ta
+        text: タ
+        reading: "ta"
+        examples:
+          - { text: トマト, reading: "tomato", meaning: "paradajka" }
+      - key: katakana:chi
+        text: チ
+        reading: "chi"
+        note: "Vyslovuje sa ako slovenské „či“."
+        examples:
+          - { text: チーズ, reading: "chīzu", meaning: "syr" }
+      - key: katakana:tsu
+        text: ツ
+        reading: "tsu"
+        note: "Pozor na ツ (cu) a シ (ši): pri ツ sú čiarky hore a posledný ťah ide zhora nadol. Vyslovuje sa „cu“."
+        examples:
+          - { text: ツアー, reading: "tsuā", meaning: "zájazd" }
+      - key: katakana:te
+        text: テ
+        reading: "te"
+        examples:
+          - { text: テレビ, reading: "terebi", meaning: "televízor" }
+      - key: katakana:to
+        text: ト
+        reading: "to"
+        examples:
+          - { text: ロボット, reading: "robotto", meaning: "robot" }
+  - id: na
+    title: "Riadok N"
+    items:
+      - key: katakana:na
+        text: ナ
+        reading: "na"
+        examples:
+          - { text: ナイフ, reading: "naifu", meaning: "nôž" }
+      - key: katakana:ni
+        text: ニ
+        reading: "ni"
+        examples:
+          - { text: テニス, reading: "tenisu", meaning: "tenis" }
+      - key: katakana:nu
+        text: ヌ
+        reading: "nu"
+        examples:
+          - { text: カヌー, reading: "kanū", meaning: "kanoe" }
+      - key: katakana:ne
+        text: ネ
+        reading: "ne"
+        examples:
+          - { text: ネクタイ, reading: "nekutai", meaning: "kravata" }
+      - key: katakana:no
+        text: ノ
+        reading: "no"
+        examples:
+          - { text: ノート, reading: "nōto", meaning: "zošit" }
+  - id: ha
+    title: "Riadok H"
+    items:
+      - key: katakana:ha
+        text: ハ
+        reading: "ha"
+        examples:
+          - { text: ハンバーガー, reading: "hanbāgā", meaning: "hamburger" }
+      - key: katakana:hi
+        text: ヒ
+        reading: "hi"
+        examples:
+          - { text: コーヒー, reading: "kōhī", meaning: "káva" }
+      - key: katakana:fu
+        text: フ
+        reading: "fu"
+        note: "Mäkké „f“, vzduch ide pomedzi pery, nie cez zuby."
+        examples:
+          - { text: フランス, reading: "furansu", meaning: "Francúzsko" }
+      - key: katakana:he
+        text: ヘ
+        reading: "he"
+        examples:
+          - { text: ヘリコプター, reading: "herikoputā", meaning: "vrtuľník" }
+      - key: katakana:ho
+        text: ホ
+        reading: "ho"
+        examples:
+          - { text: ホテル, reading: "hoteru", meaning: "hotel" }
+  - id: ma
+    title: "Riadok M"
+    items:
+      - key: katakana:ma
+        text: マ
+        reading: "ma"
+        examples:
+          - { text: マスク, reading: "masuku", meaning: "rúško" }
+      - key: katakana:mi
+        text: ミ
+        reading: "mi"
+        examples:
+          - { text: ミルク, reading: "miruku", meaning: "mlieko" }
+      - key: katakana:mu
+        text: ム
+        reading: "mu"
+        examples:
+          - { text: ゲーム, reading: "gēmu", meaning: "hra" }
+      - key: katakana:me
+        text: メ
+        reading: "me"
+        examples:
+          - { text: メール, reading: "mēru", meaning: "e-mail" }
+      - key: katakana:mo
+        text: モ
+        reading: "mo"
+        examples:
+          - { text: メモ, reading: "memo", meaning: "poznámka" }
+  - id: ya
+    title: "Riadok Y"
+    items:
+      - key: katakana:ya
+        text: ヤ
+        reading: "ya"
+        examples:
+          - { text: タイヤ, reading: "taiya", meaning: "pneumatika" }
+      - key: katakana:yu
+        text: ユ
+        reading: "yu"
+        examples:
+          - { text: ユーモア, reading: "yūmoa", meaning: "humor" }
+      - key: katakana:yo
+        text: ヨ
+        reading: "yo"
+        examples:
+          - { text: ヨーグルト, reading: "yōguruto", meaning: "jogurt" }
+  - id: ra
+    title: "Riadok R"
+    items:
+      - key: katakana:ra
+        text: ラ
+        reading: "ra"
+        note: "Japonské „r“ je jeden krátky ťuk jazykom, niečo medzi r a l."
+        examples:
+          - { text: ラジオ, reading: "rajio", meaning: "rádio" }
+      - key: katakana:ri
+        text: リ
+        reading: "ri"
+        examples:
+          - { text: リモコン, reading: "rimokon", meaning: "diaľkový ovládač" }
+      - key: katakana:ru
+        text: ル
+        reading: "ru"
+        examples:
+          - { text: ルール, reading: "rūru", meaning: "pravidlo" }
+      - key: katakana:re
+        text: レ
+        reading: "re"
+        examples:
+          - { text: レストラン, reading: "resutoran", meaning: "reštaurácia" }
+      - key: katakana:ro
+        text: ロ
+        reading: "ro"
+        examples:
+          - { text: ロボット, reading: "robotto", meaning: "robot" }
+  - id: wa
+    title: "Riadok W a N"
+    items:
+      - key: katakana:wa
+        text: ワ
+        reading: "wa"
+        examples:
+          - { text: ワイン, reading: "wain", meaning: "víno" }
+      - key: katakana:wo
+        text: ヲ
+        reading: "wo"
+        note: "V modernej japončine sa takmer nepoužíva (častica sa píše hiraganou を). Vyslovuje sa „o“."
+      - key: katakana:n
+        text: ン
+        reading: "n"
+        note: "Pozor na ン (n) a ソ (so): pri ン je krátky ťah skoro vodorovný a dlhý ťah ide zdola nahor."
+        examples:
+          - { text: パン, reading: "pan", meaning: "chlieb" }
+  - id: ga
+    title: "Riadok G (゛)"
+    items:
+      - key: katakana:ga
+        text: ガ
+        reading: "ga"
+        examples:
+          - { text: ガム, reading: "gamu", meaning: "žuvačka" }
+      - key: katakana:gi
+        text: ギ
+        reading: "gi"
+        examples:
+          - { text: ギター, reading: "gitā", meaning: "gitara" }
+      - key: katakana:gu
+        text: グ
+        reading: "gu"
+        examples:
+          - { text: グラス, reading: "gurasu", meaning: "pohár" }
+      - key: katakana:ge
+        text: ゲ
+        reading: "ge"
+        examples:
+          - { text: ゲーム, reading: "gēmu", meaning: "hra" }
+      - key: katakana:go
+        text: ゴ
+        reading: "go"
+        examples:
+          - { text: ゴルフ, reading: "gorufu", meaning: "golf" }
+  - id: za
+    title: "Riadok Z (゛)"
+    items:
+      - key: katakana:za
+        text: ザ
+        reading: "za"
+        examples:
+          - { text: デザイン, reading: "dezain", meaning: "dizajn" }
+      - key: katakana:ji
+        text: ジ
+        reading: "ji"
+        note: "Vyslovuje sa ako „dži“."
+        examples:
+          - { text: ラジオ, reading: "rajio", meaning: "rádio" }
+      - key: katakana:zu
+        text: ズ
+        reading: "zu"
+        examples:
+          - { text: チーズ, reading: "chīzu", meaning: "syr" }
+      - key: katakana:ze
+        text: ゼ
+        reading: "ze"
+        examples:
+          - { text: ゼロ, reading: "zero", meaning: "nula" }
+      - key: katakana:zo
+        text: ゾ
+        reading: "zo"
+        examples:
+          - { text: ゾーン, reading: "zōn", meaning: "zóna" }
+  - id: da
+    title: "Riadok D (゛)"
+    items:
+      - key: katakana:da
+        text: ダ
+        reading: "da"
+        examples:
+          - { text: ダンス, reading: "dansu", meaning: "tanec" }
+      - key: katakana:di
+        text: ヂ
+        reading: "ji"
+        note: "Znie rovnako ako ジ; používa sa veľmi zriedka."
+      - key: katakana:du
+        text: ヅ
+        reading: "zu"
+        note: "Znie rovnako ako ズ; používa sa veľmi zriedka."
+      - key: katakana:de
+        text: デ
+        reading: "de"
+        examples:
+          - { text: デパート, reading: "depāto", meaning: "obchodný dom" }
+      - key: katakana:do
+        text: ド
+        reading: "do"
+        examples:
+          - { text: ドア, reading: "doa", meaning: "dvere" }
+  - id: ba
+    title: "Riadok B (゛)"
+    items:
+      - key: katakana:ba
+        text: バ
+        reading: "ba"
+        examples:
+          - { text: バス, reading: "basu", meaning: "autobus" }
+      - key: katakana:bi
+        text: ビ
+        reading: "bi"
+        examples:
+          - { text: ビール, reading: "bīru", meaning: "pivo" }
+      - key: katakana:bu
+        text: ブ
+        reading: "bu"
+        examples:
+          - { text: ブログ, reading: "burogu", meaning: "blog" }
+      - key: katakana:be
+        text: ベ
+        reading: "be"
+        examples:
+          - { text: ベッド, reading: "beddo", meaning: "posteľ" }
+      - key: katakana:bo
+        text: ボ
+        reading: "bo"
+        examples:
+          - { text: ボール, reading: "bōru", meaning: "lopta" }
+  - id: pa
+    title: "Riadok P (゜)"
+    items:
+      - key: katakana:pa
+        text: パ
+        reading: "pa"
+        examples:
+          - { text: パン, reading: "pan", meaning: "chlieb" }
+      - key: katakana:pi
+        text: ピ
+        reading: "pi"
+        examples:
+          - { text: ピアノ, reading: "piano", meaning: "klavír" }
+      - key: katakana:pu
+        text: プ
+        reading: "pu"
+        examples:
+          - { text: プール, reading: "pūru", meaning: "bazén" }
+      - key: katakana:pe
+        text: ペ
+        reading: "pe"
+        examples:
+          - { text: ペン, reading: "pen", meaning: "pero" }
+      - key: katakana:po
+        text: ポ
+        reading: "po"
+        examples:
+          - { text: ポスト, reading: "posuto", meaning: "poštová schránka" }
+  - id: yoon
+    title: "Spojené slabiky (ャ ュ ョ)"
+    note: "Rovnako ako v hiragane: malé ャ, ュ, ョ sa spájajú so slabikou na i: キ + ャ = キャ (kja)."
+    items:
+      - key: katakana:kya
+        text: キャ
+        reading: "kya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:kyu
+        text: キュ
+        reading: "kyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:kyo
+        text: キョ
+        reading: "kyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:sha
+        text: シャ
+        reading: "sha"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:shu
+        text: シュ
+        reading: "shu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:sho
+        text: ショ
+        reading: "sho"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:cha
+        text: チャ
+        reading: "cha"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:chu
+        text: チュ
+        reading: "chu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:cho
+        text: チョ
+        reading: "cho"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:nya
+        text: ニャ
+        reading: "nya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:nyu
+        text: ニュ
+        reading: "nyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:nyo
+        text: ニョ
+        reading: "nyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:hya
+        text: ヒャ
+        reading: "hya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:hyu
+        text: ヒュ
+        reading: "hyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:hyo
+        text: ヒョ
+        reading: "hyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:mya
+        text: ミャ
+        reading: "mya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:myu
+        text: ミュ
+        reading: "myu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:myo
+        text: ミョ
+        reading: "myo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:rya
+        text: リャ
+        reading: "rya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:ryu
+        text: リュ
+        reading: "ryu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:ryo
+        text: リョ
+        reading: "ryo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:gya
+        text: ギャ
+        reading: "gya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:gyu
+        text: ギュ
+        reading: "gyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:gyo
+        text: ギョ
+        reading: "gyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:ja
+        text: ジャ
+        reading: "ja"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:ju
+        text: ジュ
+        reading: "ju"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:jo
+        text: ジョ
+        reading: "jo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:bya
+        text: ビャ
+        reading: "bya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:byu
+        text: ビュ
+        reading: "byu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:byo
+        text: ビョ
+        reading: "byo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:pya
+        text: ピャ
+        reading: "pya"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:pyu
+        text: ピュ
+        reading: "pyu"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+      - key: katakana:pyo
+        text: ピョ
+        reading: "pyo"
+        skills: [reading, listening]  # písanie = dva už známe znaky
+  - id: extended
+    title: "Rozšírené kombinácie (ファ, ティ…)"
+    note: "Len v katakane: zápis cudzích zvukov, ktoré japončina pôvodne nemá, pomocou malých samohlások ァ ィ ゥ ェ ォ."
+    items:
+      - key: katakana:x-fa
+        text: ファ
+        reading: "fa"
+        examples:
+          - { text: ファイル, reading: "fairu", meaning: "súbor" }
+        skills: [reading, listening]
+      - key: katakana:x-fi
+        text: フィ
+        reading: "fi"
+        examples:
+          - { text: フィルム, reading: "firumu", meaning: "film (do fotoaparátu)" }
+        skills: [reading, listening]
+      - key: katakana:x-fe
+        text: フェ
+        reading: "fe"
+        examples:
+          - { text: カフェ, reading: "kafe", meaning: "kaviareň" }
+        skills: [reading, listening]
+      - key: katakana:x-fo
+        text: フォ
+        reading: "fo"
+        examples:
+          - { text: フォーク, reading: "fōku", meaning: "vidlička" }
+        skills: [reading, listening]
+      - key: katakana:x-ti
+        text: ティ
+        reading: "ti"
+        examples:
+          - { text: パーティー, reading: "pātī", meaning: "večierok" }
+        skills: [reading, listening]
+      - key: katakana:x-di
+        text: ディ
+        reading: "di"
+        examples:
+          - { text: ディスク, reading: "disuku", meaning: "disk" }
+        skills: [reading, listening]
+      - key: katakana:x-tu
+        text: トゥ
+        reading: "tu"
+        skills: [reading, listening]
+      - key: katakana:x-du
+        text: ドゥ
+        reading: "du"
+        skills: [reading, listening]
+      - key: katakana:x-wi
+        text: ウィ
+        reading: "wi"
+        examples:
+          - { text: ウィンドウ, reading: "windō", meaning: "okno (v počítači)" }
+        skills: [reading, listening]
+      - key: katakana:x-we
+        text: ウェ
+        reading: "we"
+        examples:
+          - { text: ウェブ, reading: "webu", meaning: "web" }
+        skills: [reading, listening]
+      - key: katakana:x-wo
+        text: ウォ
+        reading: "wo"
+        skills: [reading, listening]
+      - key: katakana:x-she
+        text: シェ
+        reading: "she"
+        examples:
+          - { text: シェフ, reading: "shefu", meaning: "šéfkuchár" }
+        skills: [reading, listening]
+      - key: katakana:x-je
+        text: ジェ
+        reading: "je"
+        examples:
+          - { text: ジェット, reading: "jetto", meaning: "tryskové lietadlo" }
+        skills: [reading, listening]
+      - key: katakana:x-che
+        text: チェ
+        reading: "che"
+        examples:
+          - { text: チェック, reading: "chekku", meaning: "kontrola" }
+        skills: [reading, listening]
+      - key: katakana:x-vu
+        text: ヴ
+        reading: "vu"
+        note: "Zápis zvuku „v“; v bežnej výslovnosti často znie ako „b“."
+        skills: [reading, listening]

@@ -102,3 +102,23 @@ def test_invalid_rating(logged_in, db):
     logged_in.post("/api/languages/ja/decks/hiragana/groups/a/learn")
     card_id = db.query(ReviewCard).first().id
     assert logged_in.post(f"/api/reviews/{card_id}", json={"rating": 5}).status_code == 422
+
+
+def test_katakana_content_is_valid():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert list(language.decks) == ["hiragana", "katakana"]
+    deck = language.decks["katakana"]
+    writable = [item for group in deck.groups for item in group.items if "writing" in item.skills]
+    assert len(writable) == 71  # 46 základných + 25 s ゛/゜
+    assert all(item.strokes for item in writable)
+    assert language.items["katakana:tsu"].item.text == "ツ"
+    assert language.items["katakana:x-fa"].item.text == "ファ"
+    # Kľúče hiragany a katakany sa nesmú prekrývať.
+    assert language.items["hiragana:a"].deck.id == "hiragana"
+    assert language.items["katakana:a"].deck.id == "katakana"
+
+
+def test_both_decks_are_listed(logged_in):
+    decks = logged_in.get("/api/languages/ja/decks").json()
+    assert [deck["id"] for deck in decks] == ["hiragana", "katakana"]
+    assert decks[1]["groups"][0]["preview"] == "ア イ ウ エ オ"
