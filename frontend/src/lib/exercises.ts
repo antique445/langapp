@@ -11,12 +11,12 @@ import { shuffle } from './random.ts';
 export function buildOptions(
 	item: Item,
 	pool: Item[],
-	field: 'reading' | 'text',
+	field: 'reading' | 'text' | 'meaning',
 	count = 4
 ): string[] {
-	const correct = item[field];
-	const others = [...new Set(pool.map((other) => other[field]))].filter(
-		(value) => value !== correct
+	const correct = item[field] ?? '';
+	const others = [...new Set(pool.map((other) => other[field] ?? ''))].filter(
+		(value) => value !== '' && value !== correct
 	);
 	return shuffle([correct, ...shuffle(others).slice(0, count - 1)]);
 }
