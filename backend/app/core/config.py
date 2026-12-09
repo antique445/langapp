@@ -1,16 +1,18 @@
 """Nastavenia aplikácie načítané z premenných prostredia alebo zo súboru .env.
 
 Každú hodnotu sa dá prepísať premennou s predponou LINGUARA_,
-napr. LINGUARA_CORS_ORIGINS='["http://localhost:5173"]'.
+napr. LINGUARA_DATABASE_URL=postgresql+psycopg://...
 """
 
 from functools import lru_cache
 from pathlib import Path
+from typing import Literal
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 # Koreň repozitára: backend/app/core/config.py -> o tri úrovne vyššie.
 REPO_ROOT = Path(__file__).resolve().parents[3]
+BACKEND_DIR = REPO_ROOT / "backend"
 
 
 class Settings(BaseSettings):
@@ -21,6 +23,16 @@ class Settings(BaseSettings):
     languages_dir: Path = REPO_ROOT / "languages"
     # Adresy, z ktorých môže frontend volať API (vývojový server SvelteKitu).
     cors_origins: list[str] = ["http://localhost:5173"]
+
+    # Lokálne SQLite súbor v priečinku backend/, online PostgreSQL.
+    database_url: str = f"sqlite:///{(BACKEND_DIR / 'linguara.db').as_posix()}"
+
+    # Prihlásenie cez session cookie.
+    session_cookie_name: str = "linguara_session"
+    session_days: int = 30
+    # Online (frontend a backend na rôznych doménach) treba secure=True a samesite="none".
+    session_cookie_secure: bool = False
+    session_cookie_samesite: Literal["lax", "strict", "none"] = "lax"
 
 
 @lru_cache
