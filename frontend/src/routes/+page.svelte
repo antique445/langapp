@@ -51,7 +51,12 @@
 			</h1>
 
 			<div class="review">
-				<h2>{t('home.review')}</h2>
+				<h2>
+					{t('home.review')}
+					<a class="progress-link" href={resolve('/progress/[lang]', { lang: language.code })}>
+						{t('nav.progress')} →
+					</a>
+				</h2>
 				{#if summary.due > 0}
 					<p>{t('home.reviewDue', { count: summary.due })}</p>
 					<a class="primary" href={resolve('/review/[lang]', { lang: language.code })}>
@@ -127,6 +132,16 @@
 	.review h2 {
 		margin: 0 0 0.25rem;
 		font-size: 1.1rem;
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+	}
+
+	.progress-link {
+		font-size: 0.875rem;
+		font-weight: 400;
+		color: #0969da;
+		text-decoration: none;
 	}
 
 	.review p {

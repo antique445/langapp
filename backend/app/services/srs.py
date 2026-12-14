@@ -34,10 +34,13 @@ def review(
     rating: Rating,
     now: datetime | None = None,
     duration_ms: int | None = None,
-) -> ReviewLog:
+    record: bool = True,
+) -> ReviewLog | None:
     """Zapíše opakovanie: aktualizuje kartu a vráti nový záznam do histórie.
 
     Záznam sa pridá ku karte; uloženie (commit) je na volajúcom.
+    S `record=False` sa len naplánuje ďalší termín bez záznamu do histórie
+    (prvé zaradenie po lekcii nie je skutočné opakovanie a skreslilo by štatistiky).
     """
     now = now or utcnow()
     updated, _ = _scheduler.review_card(_to_fsrs(card), rating, review_datetime=now)
@@ -49,6 +52,8 @@ def review(
     card.due = updated.due
     card.last_review = updated.last_review
 
+    if not record:
+        return None
     log = ReviewLog(rating=rating.value, reviewed_at=now, duration_ms=duration_ms)
     card.logs.append(log)
     return log
