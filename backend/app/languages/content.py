@@ -24,8 +24,10 @@ class Example(BaseModel):
 # Druh obsahu balíčka určuje typ cvičení:
 # - characters: znaky (čítanie = výslovnosť, písanie = znak),
 # - words: slovíčka (čítanie a počúvanie = význam, písanie = slovo znak po znaku),
-# - sentences: vety (čítanie a počúvanie = význam, písanie = skladanie vety z dielikov).
-Kind = Literal["characters", "words", "sentences"]
+# - sentences: vety (čítanie a počúvanie = význam, písanie = skladanie vety z dielikov),
+# - kanji: znaky s významom (čítanie = význam, počúvanie = slovo z príkladu → znak,
+#   písanie = znak podľa významu).
+Kind = Literal["characters", "words", "sentences", "kanji"]
 
 
 class Item(BaseModel):
@@ -36,6 +38,10 @@ class Item(BaseModel):
     reading: str = Field(description="Výslovnosť v latinke, napr. 'a'.")
     meaning: str | None = Field(default=None, description="Význam v jazyku rozhrania (slovíčka).")
     kanji: str | None = Field(default=None, description="Bežný zápis s kanji, ak existuje.")
+    onyomi: list[str] = Field(default=[], description="Kanji: čínske čítania (katakanou).")
+    kunyomi: list[str] = Field(
+        default=[], description="Kanji: japonské čítania (hiraganou, okurigana v zátvorke)."
+    )
     note: str | None = None
     examples: list[Example] = []
     skills: list[Skill] = Field(

@@ -100,13 +100,15 @@ def distractors(language: Language, item: Item, count: int = 3) -> list[Item]:
     """Iné položky z toho istého balíčka ako nesprávne možnosti pri výbere odpovede.
 
     Vyberá len položky s inou výslovnosťou aj zápisom (じ a ぢ znejú rovnako).
+    Pri kanji vynechá znaky z príkladového slova (pri počúvaní by boli tiež správne).
     """
     ref = language.items[item.key]
+    heard = item.examples[0].text if item.kind == "kanji" and item.examples else ""
     pool = [
         other
         for group in ref.deck.groups
         for other in group.items
-        if other.reading != item.reading and other.text != item.text
+        if other.reading != item.reading and other.text != item.text and other.text not in heard
     ]
     # Prednostne z tej istej skupiny (podobné znaky sa ľahšie mýlia), potom ostatné.
     same_group = [other for other in pool if other in ref.group.items]

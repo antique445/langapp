@@ -69,7 +69,8 @@ langapp/
 - Balíček = skupiny (lekcie) s položkami. Položka: `key` (trvalý, viaže sa naň pokrok, nemeniť), `text`, `reading`, voliteľne `meaning` (slovíčka), `kanji`, `note`, `examples`, `skills`, ťahy.
 - Slovíčka sa zatiaľ zapisujú kanou (`text`), kanji je v poli `kanji` na neskoršie lekcie. Frázy sa iba čítajú a počúvajú.
 - Písanie položky ide znak po znaku; ťahy znakov sa berú zo všetkých balíčkov jazyka (malé ゃ, っ, ー sú v `extra_strokes` balíčkov kany).
-- Balíček má `kind`: `characters` (znaky), `words` (slovíčka) alebo `sentences` (vety); podľa neho sa volia cvičenia.
+- Balíček má `kind`: `characters` (znaky), `words` (slovíčka), `sentences` (vety) alebo `kanji`; podľa neho sa volia cvičenia.
+- Kanji (`kanji/`): položka má `meaning`, `onyomi` (katakanou), `kunyomi` (hiraganou, okurigana v zátvorke), `reading` v latinke a príklady. Cvičenia: čítanie = kanji → význam, počúvanie = zaznie prvý príklad (山 → やま) → vyber kanji (znaky z počutého slova nie sú medzi nesprávnymi možnosťami), písanie = význam a čítania → kanji.
 - Cvičenia so slovíčkami: čítanie = slovo → význam, počúvanie = zvuk → význam, písanie = význam → slovo kanou.
 - Gramatika (`grammar/`): lekcia má `pattern` a `explanation` (odseky oddelené prázdnym riadkom), položky sú vety. V `text` vety oddeľujú medzery dieliky; zobrazuje sa bez medzier. Písanie vety = skladanie z dielikov (tvorba viet).
 - Vety v gramatike používajú len slová, ktoré už boli v slovíčkach; nové slová sa uvedú vo vysvetlení.

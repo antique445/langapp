@@ -21,6 +21,16 @@ export function buildOptions(
 	return shuffle([correct, ...shuffle(others).slice(0, count - 1)]);
 }
 
+/**
+ * Možnosti pri počúvaní kanji: zaznie príkladové slovo (先生), takže iné znaky
+ * z neho (生) by boli tiež správne a medzi nesprávne možnosti nepatria.
+ */
+export function listeningPool(item: Item, pool: Item[]): Item[] {
+	if (item.kind !== 'kanji') return pool;
+	const heard = item.examples[0]?.text ?? '';
+	return pool.filter((other) => other.key === item.key || !heard.includes(other.text));
+}
+
 /** Hodnotenie pre FSRS podľa výsledku cvičenia. */
 export function ratingFor(skill: Skill, correct: boolean, mistakes = 0): Rating {
 	if (skill === 'writing') {
