@@ -20,3 +20,5 @@ decks:
   - kana/katakana.yaml
   - vocab/n5-basics.yaml
   - grammar/n5-basics.yaml
+  - vocab/n5-everyday.yaml
+  - grammar/n5-verbs.yaml

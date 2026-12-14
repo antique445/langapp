@@ -1,0 +1,264 @@
+# Slovíčka JLPT N5, 2. časť: slová pre bežný deň (pripravujú na gramatiku ～ます, を, に, で).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-everyday
+title: Slovíčka N5 – bežný deň
+description: Ukazovacie a opytovacie slová, slovesá, jedlo počas dňa, doprava a dni v týždni.
+level: N5
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "questions"
+    title: "Ukazovacie a opytovacie slová"
+    note: "こ = pri mne, そ = pri tebe, あ = ďaleko od oboch, ど = otázka. Platí to pre これ/それ/あれ/どれ aj ここ/そこ/あそこ/どこ."
+    items:
+      - key: vocab:kore
+        text: "これ"
+        reading: "kore"
+        meaning: "toto (pri mne)"
+      - key: vocab:sore
+        text: "それ"
+        reading: "sore"
+        meaning: "to (pri tebe)"
+      - key: vocab:are
+        text: "あれ"
+        reading: "are"
+        meaning: "tamto (ďaleko)"
+      - key: vocab:koko
+        text: "ここ"
+        reading: "koko"
+        meaning: "tu"
+      - key: vocab:soko
+        text: "そこ"
+        reading: "soko"
+        meaning: "tam (pri tebe)"
+      - key: vocab:asoko
+        text: "あそこ"
+        reading: "asoko"
+        meaning: "tamto miesto"
+      - key: vocab:doko
+        text: "どこ"
+        reading: "doko"
+        meaning: "kde"
+      - key: vocab:nani
+        text: "なに"
+        reading: "nani"
+        meaning: "čo"
+        kanji: "何"
+      - key: vocab:dare
+        text: "だれ"
+        reading: "dare"
+        meaning: "kto"
+        kanji: "誰"
+      - key: vocab:itsu
+        text: "いつ"
+        reading: "itsu"
+        meaning: "kedy"
+  - id: "verbs"
+    title: "Slovesá – každý deň"
+    items:
+      - key: vocab:okiru
+        text: "おきる"
+        reading: "okiru"
+        meaning: "vstávať"
+        kanji: "起きる"
+      - key: vocab:neru
+        text: "ねる"
+        reading: "neru"
+        meaning: "spať; ísť spať"
+        kanji: "寝る"
+      - key: vocab:kau
+        text: "かう"
+        reading: "kau"
+        meaning: "kúpiť"
+        kanji: "買う"
+      - key: vocab:matsu
+        text: "まつ"
+        reading: "matsu"
+        meaning: "čakať"
+        kanji: "待つ"
+      - key: vocab:au
+        text: "あう"
+        reading: "au"
+        meaning: "stretnúť sa"
+        kanji: "会う"
+      - key: vocab:kaeru
+        text: "かえる"
+        reading: "kaeru"
+        meaning: "vrátiť sa (domov)"
+        kanji: "帰る"
+      - key: vocab:hataraku
+        text: "はたらく"
+        reading: "hataraku"
+        meaning: "pracovať"
+        kanji: "働く"
+      - key: vocab:benkyo-suru
+        text: "べんきょうする"
+        reading: "benkyō suru"
+        meaning: "učiť sa"
+        kanji: "勉強する"
+      - key: vocab:tsukuru
+        text: "つくる"
+        reading: "tsukuru"
+        meaning: "robiť; vyrábať; variť"
+        kanji: "作る"
+      - key: vocab:noru
+        text: "のる"
+        reading: "noru"
+        meaning: "nastúpiť; ísť (autobusom…)"
+        kanji: "乗る"
+  - id: "food"
+    title: "Jedlo počas dňa"
+    items:
+      - key: vocab:yasai
+        text: "やさい"
+        reading: "yasai"
+        meaning: "zelenina"
+        kanji: "野菜"
+      - key: vocab:ringo
+        text: "りんご"
+        reading: "ringo"
+        meaning: "jablko"
+      - key: vocab:gyunyu
+        text: "ぎゅうにゅう"
+        reading: "gyūnyū"
+        meaning: "mlieko"
+        kanji: "牛乳"
+      - key: vocab:okashi
+        text: "おかし"
+        reading: "okashi"
+        meaning: "sladkosti"
+        kanji: "お菓子"
+      - key: vocab:jusu
+        text: "ジュース"
+        reading: "jūsu"
+        meaning: "džús"
+      - key: vocab:osake
+        text: "おさけ"
+        reading: "osake"
+        meaning: "alkohol; saké"
+        kanji: "お酒"
+      - key: vocab:asagohan
+        text: "あさごはん"
+        reading: "asagohan"
+        meaning: "raňajky"
+        kanji: "朝ご飯"
+      - key: vocab:hirugohan
+        text: "ひるごはん"
+        reading: "hirugohan"
+        meaning: "obed"
+        kanji: "昼ご飯"
+      - key: vocab:bangohan
+        text: "ばんごはん"
+        reading: "bangohan"
+        meaning: "večera"
+        kanji: "晩ご飯"
+      - key: vocab:ryori
+        text: "りょうり"
+        reading: "ryōri"
+        meaning: "jedlo; varenie"
+        kanji: "料理"
+  - id: "transport"
+    title: "Doprava a mesto"
+    items:
+      - key: vocab:densha
+        text: "でんしゃ"
+        reading: "densha"
+        meaning: "vlak"
+        kanji: "電車"
+      - key: vocab:basu
+        text: "バス"
+        reading: "basu"
+        meaning: "autobus"
+      - key: vocab:hikoki
+        text: "ひこうき"
+        reading: "hikōki"
+        meaning: "lietadlo"
+        kanji: "飛行機"
+      - key: vocab:jitensha
+        text: "じてんしゃ"
+        reading: "jitensha"
+        meaning: "bicykel"
+        kanji: "自転車"
+      - key: vocab:michi
+        text: "みち"
+        reading: "michi"
+        meaning: "cesta; ulica"
+        kanji: "道"
+      - key: vocab:machi
+        text: "まち"
+        reading: "machi"
+        meaning: "mesto"
+        kanji: "町"
+      - key: vocab:kaisha
+        text: "かいしゃ"
+        reading: "kaisha"
+        meaning: "firma"
+        kanji: "会社"
+      - key: vocab:toshokan
+        text: "としょかん"
+        reading: "toshokan"
+        meaning: "knižnica"
+        kanji: "図書館"
+      - key: vocab:supa
+        text: "スーパー"
+        reading: "sūpā"
+        meaning: "supermarket"
+      - key: vocab:chikatetsu
+        text: "ちかてつ"
+        reading: "chikatetsu"
+        meaning: "metro"
+        kanji: "地下鉄"
+  - id: "days"
+    title: "Dni v týždni"
+    note: "Všetky dni končia na ようび (曜日) = deň v týždni."
+    items:
+      - key: vocab:getsuyobi
+        text: "げつようび"
+        reading: "getsuyōbi"
+        meaning: "pondelok"
+        kanji: "月曜日"
+      - key: vocab:kayobi
+        text: "かようび"
+        reading: "kayōbi"
+        meaning: "utorok"
+        kanji: "火曜日"
+      - key: vocab:suiyobi
+        text: "すいようび"
+        reading: "suiyōbi"
+        meaning: "streda"
+        kanji: "水曜日"
+      - key: vocab:mokuyobi
+        text: "もくようび"
+        reading: "mokuyōbi"
+        meaning: "štvrtok"
+        kanji: "木曜日"
+      - key: vocab:kinyobi
+        text: "きんようび"
+        reading: "kin'yōbi"
+        meaning: "piatok"
+        kanji: "金曜日"
+      - key: vocab:doyobi
+        text: "どようび"
+        reading: "doyōbi"
+        meaning: "sobota"
+        kanji: "土曜日"
+      - key: vocab:nichiyobi
+        text: "にちようび"
+        reading: "nichiyōbi"
+        meaning: "nedeľa"
+        kanji: "日曜日"
+      - key: vocab:shumatsu
+        text: "しゅうまつ"
+        reading: "shūmatsu"
+        meaning: "víkend"
+        kanji: "週末"
+      - key: vocab:raishu
+        text: "らいしゅう"
+        reading: "raishū"
+        meaning: "budúci týždeň"
+        kanji: "来週"
+      - key: vocab:senshu
+        text: "せんしゅう"
+        reading: "senshū"
+        meaning: "minulý týždeň"
+        kanji: "先週"
