@@ -150,3 +150,38 @@ export const learningApi = {
 			duration_ms: durationMs
 		})
 };
+
+// --- Pokrok -----------------------------------------------------------------
+
+export interface DeckProgress {
+	id: string;
+	title: string;
+	learned: number;
+	total: number;
+}
+
+export interface DayStats {
+	/** Miestny dátum vo formáte YYYY-MM-DD. */
+	date: string;
+	reviews: number;
+	correct: number;
+}
+
+export interface Progress {
+	learned_items: number;
+	total_items: number;
+	due_now: number;
+	reviews_30d: number;
+	success_rate_30d: number | null;
+	decks: DeckProgress[];
+	daily: DayStats[];
+}
+
+export const progressApi = {
+	/** Posun časovej zóny posielame, aby sa opakovania zaradili do miestnych dní. */
+	get: (lang: string) =>
+		request<Progress>(
+			'GET',
+			`/progress?language=${lang}&tz_offset=${new Date().getTimezoneOffset()}`
+		)
+};

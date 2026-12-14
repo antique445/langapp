@@ -81,5 +81,21 @@
 	"exercise.kanjiWriting": "Napíš kanji: „{meaning}“",
 	"exercise.wrongShort": "Nesprávne.",
 	"exercise.kanjiAnswer": "{text} = {meaning} ({reading})",
-	"exercise.heardWord": "Zaznelo: {text} ({reading}) – {meaning}"
+	"exercise.heardWord": "Zaznelo: {text} ({reading}) – {meaning}",
+	"nav.progress": "Pokrok",
+	"progress.title": "Pokrok",
+	"progress.learned": "Naučené položky",
+	"progress.learnedOf": "z {total}",
+	"progress.due": "Na opakovanie teraz",
+	"progress.reviews": "Opakovania za 30 dní",
+	"progress.success": "Úspešnosť za 30 dní",
+	"progress.successNone": "–",
+	"progress.decks": "Balíčky",
+	"progress.daily": "Opakovania za posledných 30 dní",
+	"progress.tooltip": "{date}: {reviews} opakovaní, {correct} správne",
+	"progress.table": "Zobraziť ako tabuľku",
+	"progress.date": "Dátum",
+	"progress.count": "Opakovania",
+	"progress.correct": "Správne",
+	"progress.empty": "Zatiaľ žiadne opakovania. Začni lekciou na úvodnej stránke."
 }

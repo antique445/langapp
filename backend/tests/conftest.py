@@ -1,11 +1,14 @@
+from datetime import timedelta
+
 import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy.pool import StaticPool
 
 import app.models  # noqa: F401  (zaregistruje modely)
 from app.core.config import Settings
-from app.core.db import Base, make_engine, make_sessionmaker
+from app.core.db import Base, make_engine, make_sessionmaker, utcnow
 from app.main import create_app
+from app.models import ReviewCard
 from app.services import auth
 
 
@@ -34,3 +37,16 @@ def client(engine) -> TestClient:
 @pytest.fixture
 def user(db):
     return auth.create_user(db, "Lukas", "tajne-heslo", "Lukáš")
+
+
+@pytest.fixture
+def logged_in(client, user):
+    client.post("/api/auth/login", json={"username": "lukas", "password": "tajne-heslo"})
+    return client
+
+
+def make_all_due(db):
+    """Posunie všetky karty tak, aby boli hneď na rade."""
+    for card in db.query(ReviewCard):
+        card.due = utcnow() - timedelta(minutes=1)
+    db.commit()

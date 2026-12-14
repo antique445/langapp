@@ -1,24 +1,8 @@
-from datetime import timedelta
-
-import pytest
-
 from app.core.config import get_settings
-from app.core.db import utcnow
 from app.languages import LanguageRegistry
 from app.models import ReviewCard
 from app.services import learning
-
-
-@pytest.fixture
-def logged_in(client, user):
-    client.post("/api/auth/login", json={"username": "lukas", "password": "tajne-heslo"})
-    return client
-
-
-def make_all_due(db):
-    for card in db.query(ReviewCard):
-        card.due = utcnow() - timedelta(minutes=1)
-    db.commit()
+from tests.conftest import make_all_due
 
 
 def test_learning_requires_login(client):
