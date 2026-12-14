@@ -1,0 +1,181 @@
+# Gramatika smer N4: tvary slovies ～て, ～ない, ～た, ～たい a slovníkový tvar.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-verb-forms
+title: "Gramatika N4 – tvary slovies"
+description: "Tvar ～て (prosby, priebeh, poradie dejov), ～たい (chcieť), ～ない (zákaz), slovníkový tvar s こと a skúsenosť ～た こと が あります."
+level: N4
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "te-kudasai"
+    title: "Tvar ～て a prosba ～て ください"
+    pattern: "～て ください"
+    explanation: "Tvar ～て je jeden z najdôležitejších tvarov slovesa. S ください vytvára zdvorilú prosbu: まって ください = počkajte, prosím.\n\nAko vytvoriť tvar ～て zo slovníkového tvaru:\n• slovesá na -iru/-eru (たべる, みる, あける): る → て: たべて, みて, あけて,\n• -う, -つ, -る → って: かう → かって, まつ → まって, すわる → すわって,\n• -む, -ぶ, -ぬ → んで: のむ → のんで, あそぶ → あそんで,\n• -く → いて: かく → かいて; -ぐ → いで: およぐ → およいで,\n• -す → して: はなす → はなして,\n• výnimky: いく → いって, する → して, くる → きて."
+    items:
+      - key: grammar:te-kudasai-1
+        text: "まど を あけて ください"
+        reading: "mado o akete kudasai"
+        meaning: "Otvorte, prosím, okno."
+      - key: grammar:te-kudasai-2
+        text: "ドア を しめて ください"
+        reading: "doa o shimete kudasai"
+        meaning: "Zatvorte, prosím, dvere."
+      - key: grammar:te-kudasai-3
+        text: "ここ に すわって ください"
+        reading: "koko ni suwatte kudasai"
+        meaning: "Sadnite si sem, prosím."
+      - key: grammar:te-kudasai-4
+        text: "ここ で まって ください"
+        reading: "koko de matte kudasai"
+        meaning: "Počkajte tu, prosím."
+      - key: grammar:te-kudasai-5
+        text: "にほんご で はなして ください"
+        reading: "nihongo de hanashite kudasai"
+        meaning: "Hovorte, prosím, po japonsky."
+  - id: "te-imasu"
+    title: "Práve robím: ～て います"
+    pattern: "～て います"
+    explanation: "～て います vyjadruje:\n• dej, ktorý práve prebieha: テレビ を みて います = práve pozerám televíziu,\n• trvalý stav: にほん に すんで います = bývam v Japonsku, しって います = viem, poznám.\n\nZápor: ～て いません (しりません je však bežnejšie ako しって いません)."
+    items:
+      - key: grammar:te-imasu-1
+        text: "いま テレビ を みて います"
+        reading: "ima terebi o mite imasu"
+        meaning: "Teraz pozerám televíziu."
+      - key: grammar:te-imasu-2
+        text: "ともだち は こうえん で はしって います"
+        reading: "tomodachi wa kōen de hashitte imasu"
+        meaning: "Kamarát behá v parku."
+      - key: grammar:te-imasu-3
+        text: "はは は りょうり を つくって います"
+        reading: "haha wa ryōri o tsukutte imasu"
+        meaning: "Mama varí."
+      - key: grammar:te-imasu-4
+        text: "わたし は にほん に すんで います"
+        reading: "watashi wa nihon ni sunde imasu"
+        meaning: "Bývam v Japonsku."
+      - key: grammar:te-imasu-5
+        text: "たなかさん を しって います か"
+        reading: "Tanaka-san o shitte imasu ka"
+        meaning: "Poznáš Tanaku?"
+  - id: "te-sequence"
+    title: "Najprv…, potom…: ～て、～"
+    pattern: "A て、 B"
+    explanation: "Tvar ～て spája deje v poradí, v akom idú za sebou: おきて、 シャワー を あびます = vstanem a osprchujem sa.\n\nČas (prítomný alebo minulý) určí až posledné sloveso vety."
+    items:
+      - key: grammar:te-sequence-1
+        text: "あさ おきて、 シャワー を あびます"
+        reading: "asa okite, shawā o abimasu"
+        meaning: "Ráno vstanem a osprchujem sa."
+      - key: grammar:te-sequence-2
+        text: "ごはん を たべて、 がっこう に いきます"
+        reading: "gohan o tabete, gakkō ni ikimasu"
+        meaning: "Najem sa a idem do školy."
+      - key: grammar:te-sequence-3
+        text: "うち に かえって、 ねます"
+        reading: "uchi ni kaette, nemasu"
+        meaning: "Vrátim sa domov a idem spať."
+      - key: grammar:te-sequence-4
+        text: "えいが を みて、 ばんごはん を たべました"
+        reading: "eiga o mite, bangohan o tabemashita"
+        meaning: "Pozreli sme si film a navečerali sme sa."
+  - id: "tai"
+    title: "Chcieť: ～たい です"
+    pattern: "～たい です"
+    explanation: "～たい = chcieť (niečo urobiť). Tvorí sa z tvaru ～ます: ます sa nahradí たい: いきます → いきたい, たべます → たべたい.\n\n～たい sa správa ako -い prídavné meno: zápor ～たくない, minulý čas ～たかった.\n\nPredmet môže byť označený を alebo が: りょうり が たべたい です."
+    items:
+      - key: grammar:tai-1
+        text: "にほん に いきたい です"
+        reading: "nihon ni ikitai desu"
+        meaning: "Chcem ísť do Japonska."
+      - key: grammar:tai-2
+        text: "おいしい りょうり が たべたい です"
+        reading: "oishii ryōri ga tabetai desu"
+        meaning: "Chcem jesť chutné jedlo."
+      - key: grammar:tai-3
+        text: "えいが を みたい です"
+        reading: "eiga o mitai desu"
+        meaning: "Chcem si pozrieť film."
+      - key: grammar:tai-4
+        text: "なに を したい です か"
+        reading: "nani o shitai desu ka"
+        meaning: "Čo chceš robiť?"
+      - key: grammar:tai-5
+        text: "きょう は でかけたくない です"
+        reading: "kyō wa dekaketakunai desu"
+        meaning: "Dnes sa mi nechce ísť von."
+  - id: "nai"
+    title: "Tvar ～ない a zákaz ～ないで ください"
+    pattern: "～ないで ください"
+    explanation: "Tvar ～ない je neformálny zápor (のまない = nepijem). Tvorí sa takto:\n• slovesá na -iru/-eru: る → ない: たべない, あけない,\n• ostatné: -u → -anai: のむ → のまない, かく → かかない, とる → とらない; -う → わない: かう → かわない, つかう → つかわない,\n• výnimky: する → しない, くる → こない, ある → ない.\n\n～ないで ください = nerobte, prosím: わすれないで ください = nezabudnite, prosím."
+    items:
+      - key: grammar:nai-1
+        text: "しゃしん を とらないで ください"
+        reading: "shashin o toranaide kudasai"
+        meaning: "Nefoťte, prosím."
+      - key: grammar:nai-2
+        text: "ここ で およがないで ください"
+        reading: "koko de oyoganaide kudasai"
+        meaning: "Tu, prosím, neplávajte."
+      - key: grammar:nai-3
+        text: "わすれないで ください"
+        reading: "wasurenaide kudasai"
+        meaning: "Nezabudnite, prosím."
+      - key: grammar:nai-4
+        text: "まど を あけないで ください"
+        reading: "mado o akenaide kudasai"
+        meaning: "Neotvárajte, prosím, okno."
+      - key: grammar:nai-5
+        text: "でんわ を つかわないで ください"
+        reading: "denwa o tsukawanaide kudasai"
+        meaning: "Nepoužívajte, prosím, telefón."
+  - id: "koto"
+    title: "Vedieť niečo: ～こと が できます"
+    pattern: "(slovník. tvar) こと が できます"
+    explanation: "Slovníkový tvar slovesa + こと robí zo slovesa podstatné meno: およぐ こと = plávanie.\n\n～こと が できます = vedieť, môcť (niečo robiť): およぐ こと が できます = viem plávať.\n\nしゅみ は ～こと です = mojím koníčkom je ～."
+    items:
+      - key: grammar:koto-1
+        text: "わたし は およぐ こと が できます"
+        reading: "watashi wa oyogu koto ga dekimasu"
+        meaning: "Viem plávať."
+      - key: grammar:koto-2
+        text: "にほんご を はなす こと が できます か"
+        reading: "nihongo o hanasu koto ga dekimasu ka"
+        meaning: "Vieš hovoriť po japonsky?"
+      - key: grammar:koto-3
+        text: "しゅみ は うた を うたう こと です"
+        reading: "shumi wa uta o utau koto desu"
+        meaning: "Mojím koníčkom je spievanie."
+      - key: grammar:koto-4
+        text: "しゅみ は しゃしん を とる こと です"
+        reading: "shumi wa shashin o toru koto desu"
+        meaning: "Mojím koníčkom je fotenie."
+      - key: grammar:koto-5
+        text: "わたし は にほんご を よむ こと が できます"
+        reading: "watashi wa nihongo o yomu koto ga dekimasu"
+        meaning: "Viem čítať po japonsky."
+  - id: "ta-koto"
+    title: "Skúsenosť: ～た こと が あります"
+    pattern: "～た こと が あります"
+    explanation: "Tvar ～た je neformálny minulý čas. Tvorí sa ako ～て, len s た/だ: いって → いった, のんで → のんだ, みて → みた.\n\n～た こと が あります = už som niekedy (urobil): にほん に いった こと が あります = už som bol v Japonsku. Zápor ～た こと が ありません = ešte nikdy som (neurobil)."
+    items:
+      - key: grammar:ta-koto-1
+        text: "にほん に いった こと が あります"
+        reading: "nihon ni itta koto ga arimasu"
+        meaning: "Už som bol/bola v Japonsku."
+      - key: grammar:ta-koto-2
+        text: "にほん の りょうり を たべた こと が あります"
+        reading: "nihon no ryōri o tabeta koto ga arimasu"
+        meaning: "Už som jedol/jedla japonské jedlo."
+      - key: grammar:ta-koto-3
+        text: "ひこうき に のった こと が ありません"
+        reading: "hikōki ni notta koto ga arimasen"
+        meaning: "Ešte som nikdy neletel/neletela lietadlom."
+      - key: grammar:ta-koto-4
+        text: "うみ で およいだ こと が あります"
+        reading: "umi de oyoida koto ga arimasu"
+        meaning: "Už som plával/plávala v mori."
+      - key: grammar:ta-koto-5
+        text: "にほん の えいが を みた こと が あります か"
+        reading: "nihon no eiga o mita koto ga arimasu ka"
+        meaning: "Videl/videla si už japonský film?"

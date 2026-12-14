@@ -1,0 +1,225 @@
+# Slovíčka smer N4: slovesá a slová potrebné na tvary slovies (～て, ～ない, ～たい…).
+# Slovesá sú v slovníkovom tvare; zdvorilý tvar ～ます sa tvorí podľa gramatiky N5.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-verbs
+title: "Slovíčka N4 – slovesá"
+description: "30 nových slovies (pohyb, každodenné činnosti, život) a slová o záľubách."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "verbs-movement"
+    title: "Slovesá: pohyb"
+    items:
+      - key: vocab:aruku
+        text: "あるく"
+        reading: "aruku"
+        meaning: "kráčať, ísť pešo"
+        kanji: "歩く"
+      - key: vocab:hashiru
+        text: "はしる"
+        reading: "hashiru"
+        meaning: "bežať"
+        kanji: "走る"
+      - key: vocab:oyogu
+        text: "およぐ"
+        reading: "oyogu"
+        meaning: "plávať"
+        kanji: "泳ぐ"
+      - key: vocab:asobu
+        text: "あそぶ"
+        reading: "asobu"
+        meaning: "hrať sa; zabávať sa"
+        kanji: "遊ぶ"
+      - key: vocab:dekakeru
+        text: "でかける"
+        reading: "dekakeru"
+        meaning: "ísť von, vyraziť"
+        kanji: "出かける"
+      - key: vocab:hairu
+        text: "はいる"
+        reading: "hairu"
+        meaning: "vojsť; okúpať sa (vo vani)"
+        kanji: "入る"
+      - key: vocab:deru
+        text: "でる"
+        reading: "deru"
+        meaning: "vyjsť, odísť"
+        kanji: "出る"
+      - key: vocab:suwaru
+        text: "すわる"
+        reading: "suwaru"
+        meaning: "sadnúť si"
+        kanji: "座る"
+      - key: vocab:tatsu
+        text: "たつ"
+        reading: "tatsu"
+        meaning: "postaviť sa, stáť"
+        kanji: "立つ"
+      - key: vocab:magaru
+        text: "まがる"
+        reading: "magaru"
+        meaning: "zabočiť"
+        kanji: "曲がる"
+  - id: "verbs-daily"
+    title: "Slovesá: každý deň"
+    items:
+      - key: vocab:arau
+        text: "あらう"
+        reading: "arau"
+        meaning: "umývať"
+        kanji: "洗う"
+      - key: vocab:abiru
+        text: "あびる"
+        reading: "abiru"
+        meaning: "osprchovať sa (シャワー を あびる)"
+        kanji: "浴びる"
+      - key: vocab:tsukau
+        text: "つかう"
+        reading: "tsukau"
+        meaning: "používať"
+        kanji: "使う"
+      - key: vocab:motsu
+        text: "もつ"
+        reading: "motsu"
+        meaning: "držať, mať (pri sebe)"
+        kanji: "持つ"
+      - key: vocab:toru
+        text: "とる"
+        reading: "toru"
+        meaning: "vziať; fotiť (しゃしん を とる)"
+        kanji: "取る / 撮る"
+      - key: vocab:akeru
+        text: "あける"
+        reading: "akeru"
+        meaning: "otvoriť"
+        kanji: "開ける"
+      - key: vocab:shimeru
+        text: "しめる"
+        reading: "shimeru"
+        meaning: "zatvoriť"
+        kanji: "閉める"
+      - key: vocab:wasureru
+        text: "わすれる"
+        reading: "wasureru"
+        meaning: "zabudnúť"
+        kanji: "忘れる"
+      - key: vocab:oshieru
+        text: "おしえる"
+        reading: "oshieru"
+        meaning: "učiť (niekoho); povedať (informáciu)"
+        kanji: "教える"
+      - key: vocab:narau
+        text: "ならう"
+        reading: "narau"
+        meaning: "učiť sa (od niekoho)"
+        kanji: "習う"
+  - id: "verbs-life"
+    title: "Slovesá: život a myslenie"
+    note: "Slovesá ～する vznikajú zo slova + する: りょこう (cestovanie) + する = cestovať."
+    items:
+      - key: vocab:utau
+        text: "うたう"
+        reading: "utau"
+        meaning: "spievať"
+        kanji: "歌う"
+      - key: vocab:sumu
+        text: "すむ"
+        reading: "sumu"
+        meaning: "bývať"
+        kanji: "住む"
+      - key: vocab:shiru
+        text: "しる"
+        reading: "shiru"
+        meaning: "dozvedieť sa (しって います = poznať, vedieť)"
+        kanji: "知る"
+      - key: vocab:omo
+        text: "おもう"
+        reading: "omō"
+        meaning: "myslieť si"
+        kanji: "思う"
+      - key: vocab:wakaru
+        text: "わかる"
+        reading: "wakaru"
+        meaning: "rozumieť"
+        kanji: "分かる"
+      - key: vocab:kekkonsuru
+        text: "けっこんする"
+        reading: "kekkonsuru"
+        meaning: "oženiť sa, vydať sa"
+        kanji: "結婚する"
+      - key: vocab:ryokosuru
+        text: "りょこうする"
+        reading: "ryokōsuru"
+        meaning: "cestovať"
+        kanji: "旅行する"
+      - key: vocab:sanposuru
+        text: "さんぽする"
+        reading: "sanposuru"
+        meaning: "prechádzať sa"
+        kanji: "散歩する"
+      - key: vocab:sojisuru
+        text: "そうじする"
+        reading: "sōjisuru"
+        meaning: "upratovať"
+        kanji: "掃除する"
+      - key: vocab:sentakusuru
+        text: "せんたくする"
+        reading: "sentakusuru"
+        meaning: "prať (bielizeň)"
+        kanji: "洗濯する"
+  - id: "hobbies"
+    title: "Záľuby a veci"
+    items:
+      - key: vocab:shumi
+        text: "しゅみ"
+        reading: "shumi"
+        meaning: "koníček, záľuba"
+        kanji: "趣味"
+      - key: vocab:uta
+        text: "うた"
+        reading: "uta"
+        meaning: "pieseň"
+        kanji: "歌"
+      - key: vocab:eiga
+        text: "えいが"
+        reading: "eiga"
+        meaning: "film"
+        kanji: "映画"
+      - key: vocab:ongaku
+        text: "おんがく"
+        reading: "ongaku"
+        meaning: "hudba"
+        kanji: "音楽"
+      - key: vocab:shashin
+        text: "しゃしん"
+        reading: "shashin"
+        meaning: "fotka"
+        kanji: "写真"
+      - key: vocab:nihongo
+        text: "にほんご"
+        reading: "nihongo"
+        meaning: "japončina"
+        kanji: "日本語"
+      - key: vocab:eigo
+        text: "えいご"
+        reading: "eigo"
+        meaning: "angličtina"
+        kanji: "英語"
+      - key: vocab:supotsu
+        text: "スポーツ"
+        reading: "supōtsu"
+        meaning: "šport"
+      - key: vocab:shawa
+        text: "シャワー"
+        reading: "shawā"
+        meaning: "sprcha"
+      - key: vocab:mado
+        text: "まど"
+        reading: "mado"
+        meaning: "okno"
+        kanji: "窓"
+      - key: vocab:doa
+        text: "ドア"
+        reading: "doa"
+        meaning: "dvere"

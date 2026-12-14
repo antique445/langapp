@@ -27,3 +27,5 @@ decks:
   - texts/n5-first-texts.yaml
   - kanji/n5.yaml
   - vocab/n5-kanji-words.yaml
+  - vocab/n4-verbs.yaml
+  - grammar/n4-verb-forms.yaml
