@@ -170,6 +170,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-texts",
         "kanji-n5",
         "n5-kanji-words",
+        "n4-verbs",
+        "n4-verb-forms",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -265,3 +267,23 @@ def test_kanji_written_words():
         assert len(item.char_strokes) == len(item.text)
     yama = language.items["kword:yama"].item
     assert (yama.text, yama.kana) == ("山", "やま")
+
+
+def test_n4_verbs_and_verb_forms():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    verbs = language.decks["n4-verbs"]
+    assert verbs.level == "N4"
+    assert sum(len(g.items) for g in verbs.groups) == 41
+    forms = language.decks["n4-verb-forms"]
+    assert [g.id for g in forms.groups] == [
+        "te-kudasai",
+        "te-imasu",
+        "te-sequence",
+        "tai",
+        "nai",
+        "koto",
+        "ta-koto",
+    ]
+    item = language.items["grammar:te-sequence-1"].item
+    assert item.text.split() == ["あさ", "おきて、", "シャワー", "を", "あびます"]
+    assert item.reading == "asa okite, shawā o abimasu"
