@@ -2,6 +2,7 @@
 	Lekcia jednej skupiny (napr. riadok か):
 	1. predstavenie každej položky (znak, výslovnosť, poradie ťahov, písanie podľa predlohy),
 	2. precvičovanie (čítanie, počúvanie, písanie naslepo); chybné cvičenia sa vrátia na koniec,
+	   (text sa namiesto toho číta celý naraz a nasledujú otázky na porozumenie),
 	3. uloženie: položky sa zaradia do opakovania s rozostupmi.
 -->
 <script lang="ts">
@@ -12,6 +13,7 @@
 	import PronunciationCheck from '#lib/components/PronunciationCheck.svelte';
 	import SpeakButton from '#lib/components/SpeakButton.svelte';
 	import StrokeAnimation from '#lib/components/StrokeAnimation.svelte';
+	import TextReading from '#lib/components/TextReading.svelte';
 	import WritingPad from '#lib/components/WritingPad.svelte';
 	import { lessonExercises, type Exercise as ExerciseData } from '#lib/exercises.ts';
 	import { t } from '#lib/i18n.ts';
@@ -46,6 +48,8 @@
 	});
 
 	const item = $derived(group?.items[index]);
+	// Text sa číta celý naraz; cvičenia po vetách sa preskočia (vety pôjdu rovno do opakovania).
+	const isText = $derived(item?.kind === 'texts');
 
 	function startPractice() {
 		if (!group) return;
@@ -84,7 +88,9 @@
 		<p class="warning">{t('speech.noVoice')}</p>
 	{/if}
 
-	{#if phase === 'intro'}
+	{#if phase === 'intro' && isText}
+		<TextReading {group} {lang} {locale} onfinish={() => void finish()} />
+	{:else if phase === 'intro'}
 		<p class="muted">
 			{t('lesson.intro')} · {t('lesson.of', { n: index + 1, total: group.items.length })}
 		</p>

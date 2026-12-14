@@ -1,0 +1,257 @@
+# Čítanie N5: krátke texty z doterajších slovíčok a gramatiky.
+# Skupina = jeden text; položky sú jeho vety v poradí (medzery oddeľujú slová, zobrazujú sa bez nich).
+# `glossary` = nové slová v texte, `questions` = otázky na porozumenie (answer musí byť medzi options).
+# Pri rozhovore je v `note` vety meno rečníka.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-texts
+title: "Čítanie N5 – krátke texty"
+description: "Krátke texty a rozhovory z naučených slov a gramatiky, s otázkami na porozumenie."
+level: N5
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "my-day"
+    title: "Môj deň"
+    note: "Krátky text o bežnom dni študenta."
+    glossary:
+      - { text: "と", reading: "to", meaning: "a (pri vymenovaní); s (niekým)" }
+    questions:
+      - question: "Čo má na raňajky?"
+        options: ["chlieb a kávu", "ryžu a čaj", "vajce a mlieko", "ovocie a džús"]
+        answer: "chlieb a kávu"
+      - question: "Kde obeduje?"
+        options: ["v škole", "doma", "v reštaurácii", "v parku"]
+        answer: "v škole"
+      - question: "Čo robí večer?"
+        options: ["číta knihu", "pozerá televíziu", "pracuje", "varí"]
+        answer: "číta knihu"
+    items:
+      - key: text:my-day-1
+        text: "わたし は がくせい です。"
+        reading: "Watashi wa gakusei desu."
+        meaning: "Som študent(ka)."
+      - key: text:my-day-2
+        text: "まいにち がっこう に いきます。"
+        reading: "Mainichi gakkō ni ikimasu."
+        meaning: "Každý deň chodím do školy."
+      - key: text:my-day-3
+        text: "あさごはん は パン と コーヒー です。"
+        reading: "Asagohan wa pan to kōhī desu."
+        meaning: "Na raňajky mám chlieb a kávu."
+      - key: text:my-day-4
+        text: "ひるごはん は がっこう で たべます。"
+        reading: "Hirugohan wa gakkō de tabemasu."
+        meaning: "Obedujem v škole."
+      - key: text:my-day-5
+        text: "よる は うち で ほん を よみます。"
+        reading: "Yoru wa uchi de hon o yomimasu."
+        meaning: "Večer si doma čítam knihu."
+  - id: "my-room"
+    title: "Moja izba"
+    note: "Opis izby: čo kde je."
+    glossary:
+      - { text: "でも", reading: "demo", meaning: "ale" }
+      - { text: "と", reading: "to", meaning: "a (pri vymenovaní)" }
+      - { text: "なまえ", reading: "namae", meaning: "meno" }
+    questions:
+      - question: "Aká je izba?"
+        options: ["malá, ale čistá", "veľká a čistá", "malá a stará", "veľká a tichá"]
+        answer: "malá, ale čistá"
+      - question: "Čo je na stole?"
+        options: ["kniha a hodiny", "televízor", "taška a telefón", "mačka"]
+        answer: "kniha a hodiny"
+      - question: "Kde je mačka?"
+        options: ["pod stoličkou", "na stole", "vedľa postele", "pred domom"]
+        answer: "pod stoličkou"
+    items:
+      - key: text:my-room-1
+        text: "わたし の へや は ちいさい です。"
+        reading: "Watashi no heya wa chiisai desu."
+        meaning: "Moja izba je malá."
+      - key: text:my-room-2
+        text: "でも、 きれい です。"
+        reading: "Demo, kirei desu."
+        meaning: "Ale je čistá."
+      - key: text:my-room-3
+        text: "へや に つくえ と いす が あります。"
+        reading: "Heya ni tsukue to isu ga arimasu."
+        meaning: "V izbe je stôl a stolička."
+      - key: text:my-room-4
+        text: "つくえ の うえ に ほん と とけい が あります。"
+        reading: "Tsukue no ue ni hon to tokei ga arimasu."
+        meaning: "Na stole je kniha a hodiny."
+      - key: text:my-room-5
+        text: "いす の した に ねこ が います。"
+        reading: "Isu no shita ni neko ga imasu."
+        meaning: "Pod stoličkou je mačka."
+      - key: text:my-room-6
+        text: "ねこ の なまえ は タマ です。"
+        reading: "Neko no namae wa Tama desu."
+        meaning: "Mačka sa volá Tama."
+  - id: "weekend"
+    title: "Víkend"
+    note: "Rozprávanie o minulom víkende (minulý čas)."
+    glossary:
+      - { text: "と", reading: "to", meaning: "s (niekým)" }
+      - { text: "でした", reading: "deshita", meaning: "bol(o) – minulý čas od です" }
+      - { text: "たくさん", reading: "takusan", meaning: "veľa" }
+      - { text: "それから", reading: "sorekara", meaning: "potom" }
+      - { text: "とても", reading: "totemo", meaning: "veľmi" }
+    questions:
+      - question: "S kým išiel do parku?"
+        options: ["s kamarátom", "s mamou", "s učiteľom", "sám"]
+        answer: "s kamarátom"
+      - question: "Čo bolo v parku?"
+        options: ["veľa psov", "veľa ľudí", "mačky", "vtáky"]
+        answer: "veľa psov"
+      - question: "Aké bolo jedlo?"
+        options: ["veľmi chutné", "nechutné", "drahé", "studené"]
+        answer: "veľmi chutné"
+    items:
+      - key: text:weekend-1
+        text: "しゅうまつ に ともだち と こうえん に いきました。"
+        reading: "Shūmatsu ni tomodachi to kōen ni ikimashita."
+        meaning: "Cez víkend som išiel/išla s kamarátom do parku."
+      - key: text:weekend-2
+        text: "こうえん は しずか でした。"
+        reading: "Kōen wa shizuka deshita."
+        meaning: "V parku bolo ticho."
+      - key: text:weekend-3
+        text: "いぬ が たくさん いました。"
+        reading: "Inu ga takusan imashita."
+        meaning: "Bolo tam veľa psov."
+      - key: text:weekend-4
+        text: "それから レストラン で ひるごはん を たべました。"
+        reading: "Sorekara resutoran de hirugohan o tabemashita."
+        meaning: "Potom sme obedovali v reštaurácii."
+      - key: text:weekend-5
+        text: "りょうり は とても おいしかった です。"
+        reading: "Ryōri wa totemo oishikatta desu."
+        meaning: "Jedlo bolo veľmi chutné."
+      - key: text:weekend-6
+        text: "たのしかった です。"
+        reading: "Tanoshikatta desu."
+        meaning: "Bolo to príjemné."
+  - id: "shop"
+    title: "V obchode"
+    note: "Rozhovor v obchode s ovocím: zákazník a predavač."
+    glossary:
+      - { text: "じゃ", reading: "ja", meaning: "tak teda" }
+      - { text: "ください", reading: "kudasai", meaning: "prosím (si), dajte mi" }
+      - { text: "さんびゃく", reading: "sanbyaku", meaning: "tristo (ひゃく sa po さん mení na びゃく)" }
+    questions:
+      - question: "Koľko stojí jedno jablko?"
+        options: ["100 jenov", "300 jenov", "1000 jenov", "10 jenov"]
+        answer: "100 jenov"
+      - question: "Koľko jabĺk si zákazník kúpi?"
+        options: ["tri", "jedno", "dve", "desať"]
+        answer: "tri"
+      - question: "Koľko zaplatí?"
+        options: ["300 jenov", "100 jenov", "200 jenov", "3000 jenov"]
+        answer: "300 jenov"
+    items:
+      - key: text:shop-1
+        text: "すみません、 りんご は いくら です か。"
+        reading: "Sumimasen, ringo wa ikura desu ka."
+        meaning: "Prepáčte, koľko stoja jablká?"
+        note: "Zákazník"
+      - key: text:shop-2
+        text: "ひとつ ひゃくえん です。"
+        reading: "Hitotsu hyakuen desu."
+        meaning: "Sto jenov za kus."
+        note: "Predavač"
+      - key: text:shop-3
+        text: "じゃ、 みっつ ください。"
+        reading: "Ja, mittsu kudasai."
+        meaning: "Tak si prosím tri."
+        note: "Zákazník"
+      - key: text:shop-4
+        text: "さんびゃくえん です。"
+        reading: "Sanbyakuen desu."
+        meaning: "To je tristo jenov."
+        note: "Predavač"
+      - key: text:shop-5
+        text: "はい。 ありがとう。"
+        reading: "Hai. Arigatō."
+        meaning: "Nech sa páči. Ďakujem."
+        note: "Zákazník"
+  - id: "my-town"
+    title: "Moje mesto"
+    note: "Opis mesta a toho, čo je pri stanici."
+    glossary:
+      - { text: "でも", reading: "demo", meaning: "ale" }
+      - { text: "と", reading: "to", meaning: "a (pri vymenovaní)" }
+    questions:
+      - question: "Kde je rušno?"
+        options: ["pri stanici", "v knižnici", "v parku", "doma"]
+        answer: "pri stanici"
+      - question: "Čo je vedľa supermarketu?"
+        options: ["knižnica", "banka", "stanica", "nemocnica"]
+        answer: "knižnica"
+      - question: "Čo má autor rád?"
+        options: ["knižnicu", "supermarket", "stanicu", "banku"]
+        answer: "knižnicu"
+    items:
+      - key: text:my-town-1
+        text: "わたし の まち は ちいさい です。"
+        reading: "Watashi no machi wa chiisai desu."
+        meaning: "Moje mesto je malé."
+      - key: text:my-town-2
+        text: "でも、 えき の ちかく は にぎやか です。"
+        reading: "Demo, eki no chikaku wa nigiyaka desu."
+        meaning: "Ale pri stanici je rušno."
+      - key: text:my-town-3
+        text: "えき の まえ に スーパー と ぎんこう が あります。"
+        reading: "Eki no mae ni sūpā to ginkō ga arimasu."
+        meaning: "Pred stanicou je supermarket a banka."
+      - key: text:my-town-4
+        text: "スーパー の となり に としょかん が あります。"
+        reading: "Sūpā no tonari ni toshokan ga arimasu."
+        meaning: "Vedľa supermarketu je knižnica."
+      - key: text:my-town-5
+        text: "としょかん は しずか です。"
+        reading: "Toshokan wa shizuka desu."
+        meaning: "Knižnica je tichá."
+      - key: text:my-town-6
+        text: "わたし は としょかん が すき です。"
+        reading: "Watashi wa toshokan ga suki desu."
+        meaning: "Mám rád/rada knižnicu."
+  - id: "my-friend"
+    title: "Môj kamarát"
+    note: "Text o kamarátovi z Japonska."
+    glossary:
+      - { text: "にほんじん", reading: "nihonjin", meaning: "Japonec, Japonka" }
+      - { text: "えいご", reading: "eigo", meaning: "angličtina" }
+      - { text: "でも", reading: "demo", meaning: "ale" }
+      - { text: "だいすき", reading: "daisuki", meaning: "veľmi obľúbený (mať veľmi rád)" }
+    questions:
+      - question: "Odkiaľ je Tanaka?"
+        options: ["z Japonska", "zo Slovenska", "z Číny", "z Ameriky"]
+        answer: "z Japonska"
+      - question: "V čom je Tanaka šikovný?"
+        options: ["vo varení", "v angličtine", "v kreslení", "v písaní"]
+        answer: "vo varení"
+      - question: "V čom je Tanaka slabý?"
+        options: ["v angličtine", "vo varení", "v japončine", "v čítaní"]
+        answer: "v angličtine"
+    items:
+      - key: text:my-friend-1
+        text: "わたし の ともだち は たなかさん です。"
+        reading: "Watashi no tomodachi wa Tanaka-san desu."
+        meaning: "Môj kamarát je Tanaka."
+      - key: text:my-friend-2
+        text: "たなかさん は にほんじん です。"
+        reading: "Tanaka-san wa nihonjin desu."
+        meaning: "Tanaka je Japonec."
+      - key: text:my-friend-3
+        text: "たなかさん は りょうり が じょうず です。"
+        reading: "Tanaka-san wa ryōri ga jōzu desu."
+        meaning: "Tanaka je šikovný vo varení."
+      - key: text:my-friend-4
+        text: "でも、 えいご は へた です。"
+        reading: "Demo, eigo wa heta desu."
+        meaning: "Ale v angličtine je slabý."
+      - key: text:my-friend-5
+        text: "わたし は たなかさん の りょうり が だいすき です。"
+        reading: "Watashi wa Tanaka-san no ryōri ga daisuki desu."
+        meaning: "Tanakovo jedlo mám veľmi rád/rada."

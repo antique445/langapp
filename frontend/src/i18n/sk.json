@@ -115,5 +115,18 @@
 	"speaking.verdict.retry": "Skús znova",
 	"speaking.error.Omission": "vynechané",
 	"speaking.error.Insertion": "navyše",
-	"speaking.error.Mispronunciation": "zle vyslovené"
+	"speaking.error.Mispronunciation": "zle vyslovené",
+	"text.readAll": "Prečítať celý text",
+	"text.showReading": "Latinka",
+	"text.showMeaning": "Preklad",
+	"text.tapForMeaning": "Klikni pre preklad vety",
+	"text.hint": "Najprv skús text prečítať sám. Na vetu klikni, ak chceš vidieť jej preklad.",
+	"text.glossary": "Nové slová",
+	"text.speaking": "Precvičiť výslovnosť viet",
+	"text.toQuestions": "Otázky k textu",
+	"text.questionsIntro": "Odpovedz na otázky k textu.",
+	"text.showText": "Ukázať text",
+	"text.result": "Správne odpovede: {correct} z {total}",
+	"text.backToText": "Späť na text",
+	"text.finish": "Dokončiť"
 }

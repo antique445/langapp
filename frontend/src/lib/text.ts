@@ -5,7 +5,9 @@ import type { Item } from './api.ts';
  * Vo vetách oddeľujú medzery dieliky na skladanie; japončina sa však píše bez medzier.
  */
 export function displayText(item: Pick<Item, 'kind' | 'text'>): string {
-	return item.kind === 'sentences' ? sentenceTiles(item.text).join('') : item.text;
+	return item.kind === 'sentences' || item.kind === 'texts'
+		? sentenceTiles(item.text).join('')
+		: item.text;
 }
 
 /** Dieliky vety v správnom poradí. */
