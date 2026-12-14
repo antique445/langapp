@@ -6,6 +6,8 @@ title: Katakana
 description: Písmo pre slová prevzaté z cudzích jazykov, cudzie mená a zvukomalebné slová.
 level: N5
 strokes: katakana.strokes.json
+# Malé znaky a ー nie sú samostatné lekcie, ale používajú sa pri písaní slov.
+extra_strokes: "ャュョッァィゥェォー"
 # Zručnosti, ktoré sa pri položkách precvičujú (ak položka neurčí inak).
 skills: [reading, listening, writing]
 groups:

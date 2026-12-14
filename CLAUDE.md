@@ -66,7 +66,10 @@ langapp/
 
 ### Formát obsahu
 - `language.yaml` vymenúva balíčky (`decks`) v poradí učenia, napr. `kana/hiragana.yaml`.
-- Balíček = skupiny (lekcie) s položkami. Položka: `key` (trvalý, viaže sa naň pokrok, nemeniť), `text`, `reading`, voliteľne `note`, `examples`, `skills`, ťahy.
+- Balíček = skupiny (lekcie) s položkami. Položka: `key` (trvalý, viaže sa naň pokrok, nemeniť), `text`, `reading`, voliteľne `meaning` (slovíčka), `kanji`, `note`, `examples`, `skills`, ťahy.
+- Slovíčka sa zatiaľ zapisujú kanou (`text`), kanji je v poli `kanji` na neskoršie lekcie. Frázy sa iba čítajú a počúvajú.
+- Písanie položky ide znak po znaku; ťahy znakov sa berú zo všetkých balíčkov jazyka (malé ゃ, っ, ー sú v `extra_strokes` balíčkov kany).
+- Cvičenia so slovíčkami: čítanie = slovo → význam, počúvanie = zvuk → význam, písanie = význam → slovo kanou.
 - Hodnoty, ktoré YAML môže pokladať za bool/číslo (napr. `no`, `on`), sa píšu v úvodzovkách.
 - Poradie ťahov sa generuje z KanjiVG skriptom `backend/scripts/kanjivg_strokes.py`; zdroje a licencie sú v `languages/<kód>/ATTRIBUTION.md`.
 - Lekcia: predstavenie položiek → cvičenia (čítanie, počúvanie, písanie) → položky sa zaradia do FSRS (prvé hodnotenie „dobre“).

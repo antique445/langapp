@@ -6,6 +6,8 @@ title: Hiragana
 description: Základné písmo japončiny. Ním sa píšu gramatické koncovky, častice a slová bez kanji.
 level: N5
 strokes: hiragana.strokes.json
+# Malé znaky a ー nie sú samostatné lekcie, ale používajú sa pri písaní slov.
+extra_strokes: "ゃゅょっぁぃぅぇぉ"
 # Zručnosti, ktoré sa pri položkách precvičujú (ak položka neurčí inak).
 skills: [reading, listening, writing]
 groups:

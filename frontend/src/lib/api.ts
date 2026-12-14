@@ -73,10 +73,17 @@ export interface Item {
 	key: string;
 	text: string;
 	reading: string;
+	/** Význam (pri slovíčkach); pri znakoch kany chýba. */
+	meaning: string | null;
+	/** Bežný zápis s kanji, ak existuje. */
+	kanji: string | null;
 	note: string | null;
 	examples: Example[];
 	skills: Skill[];
+	/** Ťahy samostatného znaku (pre animáciu). */
 	strokes: string[];
+	/** Ťahy po znakoch na písanie celej položky. */
+	char_strokes: string[][];
 }
 
 export interface Group {

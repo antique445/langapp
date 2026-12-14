@@ -18,3 +18,4 @@ scripts:
 decks:
   - kana/hiragana.yaml
   - kana/katakana.yaml
+  - vocab/n5-basics.yaml

@@ -106,7 +106,7 @@ def test_invalid_rating(logged_in, db):
 
 def test_katakana_content_is_valid():
     language = LanguageRegistry(get_settings().languages_dir).language("ja")
-    assert list(language.decks) == ["hiragana", "katakana"]
+    assert list(language.decks)[:2] == ["hiragana", "katakana"]
     deck = language.decks["katakana"]
     writable = [item for group in deck.groups for item in group.items if "writing" in item.skills]
     assert len(writable) == 71  # 46 základných + 25 s ゛/゜
@@ -120,5 +120,32 @@ def test_katakana_content_is_valid():
 
 def test_both_decks_are_listed(logged_in):
     decks = logged_in.get("/api/languages/ja/decks").json()
-    assert [deck["id"] for deck in decks] == ["hiragana", "katakana"]
+    assert [deck["id"] for deck in decks][:2] == ["hiragana", "katakana"]
     assert decks[1]["groups"][0]["preview"] == "ア イ ウ エ オ"
+
+
+def test_vocabulary_content(logged_in):
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["n5-basics"]
+    assert sum(len(group.items) for group in deck.groups) == 90
+    coffee = language.items["vocab:kohi"].item
+    assert (coffee.text, coffee.meaning) == ("コーヒー", "káva")
+    # Písanie slova: ťahy po znakoch z balíčkov kany, vrátane ー.
+    assert len(coffee.char_strokes) == 4
+    assert all(coffee.char_strokes)
+    # Malé znaky (っ) musia mať ťahy, inak by sa slovo nedalo napísať.
+    assert len(language.items["vocab:gakko"].item.char_strokes) == 4
+    # Frázy sa nepíšu.
+    assert "writing" not in language.items["vocab:arigato"].item.skills
+
+    decks = logged_in.get("/api/languages/ja/decks").json()
+    assert [deck["id"] for deck in decks] == ["hiragana", "katakana", "n5-basics"]
+    assert decks[2]["groups"][1]["preview"] == "わたし、ひと、ともだち…"
+
+
+def test_vocabulary_due_card_has_meaning(logged_in, db):
+    logged_in.post("/api/languages/ja/decks/n5-basics/groups/food/learn")
+    make_all_due(db)
+    card = logged_in.get("/api/reviews/due?language=ja&limit=1").json()[0]
+    assert card["item"]["meaning"]
+    assert all(d["meaning"] for d in card["distractors"])

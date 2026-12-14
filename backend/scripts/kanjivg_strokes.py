@@ -40,6 +40,8 @@ def main(deck_path: str) -> None:
         for item in group["items"]
         if len(item["text"]) == 1
     ]
+    # Znaky, ktoré nie sú samostatnou položkou, ale treba ich vedieť napísať (ゃ, っ, ー…).
+    chars += [char for char in deck.get("extra_strokes", "") if char not in chars]
     result = {}
     for char in chars:
         result[char] = strokes_for(char)
