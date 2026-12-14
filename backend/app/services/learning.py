@@ -53,7 +53,7 @@ def learn_group(db: Session, user: User, language: str, group: Group) -> int:
                 user_id=user.id, language=language, item_key=item.key, skill=skill, due=now
             )
             db.add(card)
-            srs.review(card, Rating.Good, now=now)
+            srs.review(card, Rating.Good, now=now, record=False)
             created += 1
     db.commit()
     return created

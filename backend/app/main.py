@@ -4,7 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import Engine
 
-from app.api import auth, health, languages, learning
+from app.api import auth, health, languages, learning, progress
 from app.core.config import Settings, get_settings
 from app.core.db import make_engine, make_sessionmaker
 from app.languages import LanguageRegistry
@@ -32,6 +32,7 @@ def create_app(settings: Settings | None = None, engine: Engine | None = None) -
     app.include_router(languages.router, prefix="/api")
     app.include_router(auth.router, prefix="/api")
     app.include_router(learning.router, prefix="/api")
+    app.include_router(progress.router, prefix="/api")
     return app
 
 
