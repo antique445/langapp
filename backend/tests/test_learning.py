@@ -6,6 +6,7 @@ from app.core.config import get_settings
 from app.core.db import utcnow
 from app.languages import LanguageRegistry
 from app.models import ReviewCard
+from app.services import learning
 
 
 @pytest.fixture
@@ -178,9 +179,33 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-grammar",
         "n5-everyday",
         "n5-grammar-verbs",
+        "kanji-n5",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
     assert language.items["grammar:wo-1"].item.text.split() == ["みず", "を", "のみます"]
     # Dvakrát に vo vete: dieliky sa musia dať rozlíšiť (rieši frontend), obsah ich má oba.
     assert language.items["grammar:ni-e-4"].item.text.split().count("に") == 2
+
+
+def test_kanji_deck():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["kanji-n5"]
+    items = [item for group in deck.groups for item in group.items]
+    assert len(items) == 104
+    assert all(item.kind == "kanji" and len(item.text) == 1 for item in items)
+    # Každé kanji má význam, aspoň jedno čítanie, ťahy a príklad, v ktorom sa vyskytuje.
+    for item in items:
+        assert item.meaning and (item.onyomi or item.kunyomi), item.key
+        assert item.strokes and item.char_strokes == [item.strokes], item.key
+        assert item.examples and item.text in item.examples[0].text, item.key
+    nichi = language.items["kanji:日"].item
+    assert nichi.onyomi == ["ニチ", "ジツ"] and nichi.kunyomi == ["ひ", "か"]
+    assert nichi.reading == "nichi, jitsu / hi, ka"
+
+
+def test_kanji_distractors_skip_characters_from_heard_word():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    sen = language.items["kanji:先"].item  # počúvanie: 先生
+    for _ in range(30):
+        assert "生" not in [other.text for other in learning.distractors(language, sen)]

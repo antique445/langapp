@@ -73,12 +73,16 @@ export interface Item {
 	key: string;
 	text: string;
 	reading: string;
-	/** Druh obsahu: znaky, slová alebo vety (určuje typ cvičení). */
-	kind: 'characters' | 'words' | 'sentences';
+	/** Druh obsahu: znaky, slová, vety alebo kanji (určuje typ cvičení). */
+	kind: 'characters' | 'words' | 'sentences' | 'kanji';
 	/** Význam (pri slovíčkach a vetách); pri znakoch kany chýba. */
 	meaning: string | null;
 	/** Bežný zápis s kanji, ak existuje. */
 	kanji: string | null;
+	/** Kanji: čínske čítania (katakanou). */
+	onyomi: string[];
+	/** Kanji: japonské čítania (hiraganou, okurigana v zátvorke). */
+	kunyomi: string[];
 	note: string | null;
 	examples: Example[];
 	skills: Skill[];

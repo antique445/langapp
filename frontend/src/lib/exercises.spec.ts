@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { Item } from './api';
-import { buildOptions, lessonExercises, ratingFor } from './exercises';
+import { buildOptions, lessonExercises, listeningPool, ratingFor } from './exercises';
 
 const item = (text: string, reading: string, skills: Item['skills'] = ['reading']): Item => ({
 	key: `x:${reading}`,
@@ -9,6 +9,8 @@ const item = (text: string, reading: string, skills: Item['skills'] = ['reading'
 	kind: 'characters',
 	meaning: null,
 	kanji: null,
+	onyomi: [],
+	kunyomi: [],
 	note: null,
 	examples: [],
 	skills,
@@ -67,5 +69,24 @@ describe('lessonExercises', () => {
 		const items = [item('あ', 'a', ['reading', 'writing']), item('きゃ', 'kya', ['reading'])];
 		const skills = lessonExercises(items).map((e) => e.skill);
 		expect(skills).toEqual(['reading', 'reading', 'writing']);
+	});
+});
+
+describe('listeningPool', () => {
+	const kanji = (text: string, example: string): Item => ({
+		...item(text, text),
+		kind: 'kanji',
+		examples: [{ text: example, reading: '', meaning: '' }]
+	});
+
+	it('pri kanji vynechá znaky, ktoré sú aj v počutom slove', () => {
+		const sen = kanji('先', '先生');
+		const pool = [sen, kanji('生', '学生'), kanji('学', '大学'), kanji('山', '山')];
+		expect(listeningPool(sen, pool).map((other) => other.text)).toEqual(['先', '学', '山']);
+	});
+
+	it('pri ostatných položkách vráti celý zoznam', () => {
+		const pool = [item('あ', 'a'), item('い', 'i')];
+		expect(listeningPool(pool[0], pool)).toBe(pool);
 	});
 });

@@ -12,3 +12,12 @@ export function displayText(item: Pick<Item, 'kind' | 'text'>): string {
 export function sentenceTiles(text: string): string[] {
 	return text.split(/\s+/).filter((tile) => tile !== '');
 }
+
+/**
+ * Čo sa má vysloviť pri položke. Samostatné kanji má viac čítaní,
+ * preto zaznie prvé príkladové slovo (山 → やま).
+ */
+export function spokenText(item: Pick<Item, 'kind' | 'text' | 'examples'>): string {
+	if (item.kind === 'kanji' && item.examples.length) return item.examples[0].text;
+	return displayText(item);
+}

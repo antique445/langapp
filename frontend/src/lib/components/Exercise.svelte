@@ -9,15 +9,19 @@
 	- reading:   vidíš slovo/vetu, vyberáš význam,
 	- listening: počuješ slovo/vetu, vyberáš význam,
 	- writing:   slovo píšeš kanou znak po znaku, vetu skladáš z dielikov.
+	Kanji:
+	- reading:   vidíš kanji, vyberáš význam,
+	- listening: počuješ slovo z príkladu (山 → やま), vyberáš kanji, ktoré obsahuje,
+	- writing:   vidíš význam a čítania, píšeš kanji.
 	Po odpovedi ukáže spätnú väzbu; `onresult` dostane výsledok a `onnext` sa zavolá tlačidlom.
 -->
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import type { Item, Skill } from '#lib/api.ts';
-	import { buildOptions } from '#lib/exercises.ts';
+	import { buildOptions, listeningPool } from '#lib/exercises.ts';
 	import { t } from '#lib/i18n.ts';
 	import { speak } from '#lib/speech.ts';
-	import { displayText } from '#lib/text.ts';
+	import { displayText, spokenText } from '#lib/text.ts';
 	import Choice from './Choice.svelte';
 	import SentenceBuilder from './SentenceBuilder.svelte';
 	import SpeakButton from './SpeakButton.svelte';
@@ -45,17 +49,31 @@
 	let answered = $state(false);
 	let correct = $state(false);
 
-	const isWord = $derived(item.kind !== 'characters');
+	const isKanji = $derived(item.kind === 'kanji');
+	const isWord = $derived(item.kind === 'words' || item.kind === 'sentences');
 	const isSentence = $derived(item.kind === 'sentences');
 	const shown = $derived(displayText(item));
+	const spoken = $derived(spokenText(item));
+	const heard = $derived(isKanji ? item.examples[0] : undefined);
+	const readings = $derived([...item.onyomi, ...item.kunyomi].join('、'));
 	const answerField = $derived(
-		isWord ? 'meaning' : skill === 'reading' ? 'reading' : skill === 'listening' ? 'text' : null
+		isWord || (isKanji && skill === 'reading')
+			? 'meaning'
+			: skill === 'reading'
+				? 'reading'
+				: skill === 'listening'
+					? 'text'
+					: null
 	);
-	const options = $derived(answerField ? buildOptions(item, pool, answerField) : []);
+	const options = $derived(
+		answerField
+			? buildOptions(item, skill === 'listening' ? listeningPool(item, pool) : pool, answerField)
+			: []
+	);
 	const correctOption = $derived(answerField ? (item[answerField] ?? '') : '');
 
 	onMount(() => {
-		if (skill === 'listening') speak(shown, locale);
+		if (skill === 'listening') speak(spoken, locale);
 	});
 
 	function finish(isCorrect: boolean, mistakes = 0) {
@@ -63,7 +81,7 @@
 		correct = isCorrect;
 		onresult({ correct: isCorrect, mistakes });
 		// Po odpovedi vždy zaznie správna výslovnosť – spája zvuk so zápisom.
-		if (skill !== 'listening') speak(shown, locale);
+		if (skill !== 'listening') speak(spoken, locale);
 	}
 
 	/** Pri písaní slova sa chyby prepočítajú na znak, aby dlhé slová neboli prísnejšie. */
@@ -80,13 +98,21 @@
 				? t('exercise.sentenceMeaning')
 				: isWord
 					? t('exercise.meaning')
-					: t('exercise.reading')}
+					: isKanji
+						? t('exercise.kanjiMeaning')
+						: t('exercise.reading')}
 		</p>
 		<p class="character" class:word={isWord} class:sentence={isSentence} {lang}>{shown}</p>
 		<Choice {options} correct={correctOption} onanswer={(ok: boolean) => finish(ok)} />
 	{:else if skill === 'listening'}
-		<p class="prompt">{isWord ? t('exercise.listeningMeaning') : t('exercise.listening')}</p>
-		<p><SpeakButton text={shown} {locale} label={t('exercise.play')} /></p>
+		<p class="prompt">
+			{isWord
+				? t('exercise.listeningMeaning')
+				: isKanji
+					? t('exercise.kanjiListening')
+					: t('exercise.listening')}
+		</p>
+		<p><SpeakButton text={spoken} {locale} label={t('exercise.play')} /></p>
 		<Choice
 			{options}
 			correct={correctOption}
@@ -102,9 +128,12 @@
 			<p class="prompt">
 				{isWord
 					? t('exercise.writeWord', { meaning: item.meaning ?? '' })
-					: t('exercise.writing', { reading: item.reading })}
+					: isKanji
+						? t('exercise.kanjiWriting', { meaning: item.meaning ?? '' })
+						: t('exercise.writing', { reading: item.reading })}
 			</p>
-			<p><SpeakButton text={shown} {locale} /></p>
+			{#if isKanji}<p class="readings" {lang}>{readings}</p>{/if}
+			<p><SpeakButton text={spoken} {locale} /></p>
 			<WordWriting
 				text={item.text}
 				charStrokes={item.char_strokes}
@@ -117,7 +146,14 @@
 	{#if answered}
 		<div class="feedback" class:ok={correct}>
 			<p>
-				{#if correct}
+				{#if isKanji}
+					{correct ? t('exercise.correct') : t('exercise.wrongShort')}
+					{t('exercise.kanjiAnswer', {
+						text: item.text,
+						meaning: item.meaning ?? '',
+						reading: readings
+					})}
+				{:else if correct}
 					{t('exercise.correct')}
 					{#if isWord}<span {lang}>{shown}</span> ({item.reading}) = {item.meaning}{/if}
 				{:else if isWord}
@@ -130,6 +166,15 @@
 					{t('exercise.wrong', { text: item.text, reading: item.reading })}
 				{/if}
 			</p>
+			{#if heard}
+				<p class="muted">
+					{t('exercise.heardWord', {
+						text: heard.text,
+						reading: heard.reading,
+						meaning: heard.meaning
+					})}
+				</p>
+			{/if}
 			<button type="button" class="primary" onclick={onnext}>{t('exercise.continue')}</button>
 		</div>
 	{/if}
@@ -162,6 +207,15 @@
 	.character.sentence {
 		font-size: 1.75rem;
 		overflow-wrap: anywhere;
+	}
+
+	.readings {
+		margin: 0;
+		color: #57606a;
+	}
+
+	.muted {
+		color: #57606a;
 	}
 
 	.feedback {

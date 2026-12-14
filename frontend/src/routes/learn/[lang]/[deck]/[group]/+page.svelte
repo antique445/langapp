@@ -104,20 +104,38 @@
 
 		{#key item.key}
 			<article class="item">
-				<div class="head" class:word={item.kind !== 'characters'}>
+				<div class="head" class:word={item.kind === 'words' || item.kind === 'sentences'}>
 					<span class="character" class:sentence={item.kind === 'sentences'} {lang}>
 						{displayText(item)}
 					</span>
 					<div>
-						<p class="reading">{item.reading}</p>
-						{#if item.meaning}
+						{#if item.kind === 'kanji'}
 							<p class="meaning">{item.meaning}</p>
+							<dl class="readings">
+								{#if item.onyomi.length}
+									<dt>{t('lesson.onyomi')}</dt>
+									<dd {lang}>{item.onyomi.join('、')}</dd>
+								{/if}
+								{#if item.kunyomi.length}
+									<dt>{t('lesson.kunyomi')}</dt>
+									<dd {lang}>{item.kunyomi.join('、')}</dd>
+								{/if}
+							</dl>
+							<p class="muted">{item.reading}</p>
+						{:else}
+							<p class="reading">{item.reading}</p>
+							{#if item.meaning}
+								<p class="meaning">{item.meaning}</p>
+							{/if}
+							<SpeakButton text={displayText(item)} {locale} />
 						{/if}
-						<SpeakButton text={displayText(item)} {locale} />
 					</div>
 				</div>
 				{#if item.kanji}
 					<p class="muted">{t('lesson.kanji', { kanji: item.kanji })}</p>
+				{/if}
+				{#if item.kind === 'kanji' && index === 0}
+					<p class="muted">{t('lesson.readingsHelp')}</p>
 				{/if}
 				{#if item.note}
 					<p class="note">{item.note}</p>
@@ -256,6 +274,25 @@
 	.grammar p {
 		margin: 0.5rem 0;
 		white-space: pre-line; /* zachová riadky so zoznamom (•) vo vysvetlení */
+	}
+
+	.readings {
+		display: grid;
+		grid-template-columns: auto 1fr;
+		gap: 0.15rem 0.6rem;
+		margin: 0.25rem 0;
+	}
+
+	.readings dt {
+		font-size: 0.75rem;
+		font-weight: 600;
+		color: #57606a;
+		align-self: center;
+	}
+
+	.readings dd {
+		margin: 0;
+		font-size: 1.1rem;
 	}
 
 	.meaning {
