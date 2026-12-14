@@ -22,4 +22,6 @@ decks:
   - grammar/n5-basics.yaml
   - vocab/n5-everyday.yaml
   - grammar/n5-verbs.yaml
+  - vocab/n5-describing.yaml
+  - grammar/n5-adjectives.yaml
   - kanji/n5.yaml
