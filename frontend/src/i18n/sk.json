@@ -128,5 +128,8 @@
 	"text.showText": "Ukázať text",
 	"text.result": "Správne odpovede: {correct} z {total}",
 	"text.backToText": "Späť na text",
-	"text.finish": "Dokončiť"
+	"text.finish": "Dokončiť",
+	"exercise.kanjiWordReading": "Ako sa číta toto slovo?",
+	"exercise.kanjiWordListening": "Ktoré slovo počuješ?",
+	"exercise.kanjiWordWriting": "Napíš s kanji: „{meaning}“ ({kana})"
 }

@@ -1,0 +1,490 @@
+# Slovíčka N5 zapísané kanji: známe slová (z balíčkov slovíčok) v bežnom zápise.
+# `text` = zápis s kanji, `kana` = čítanie kanou; `reading` a `meaning` sú prevzaté zo slovíčok.
+# Cvičenia: čítanie = slovo → čítanie kanou, počúvanie = zvuk → zápis, písanie = význam → zápis s kanji.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-kanji-words
+title: "Slovíčka N5 v kanji"
+description: "Slová, ktoré už poznáš z kany, teraz v bežnom zápise s kanji N5."
+level: N5
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "numbers"
+    title: "Čísla"
+    note: "Čísla 1–10 zapísané kanji. Samostatné 四 a 七 sa čítajú よん a なな."
+    items:
+      - key: kword:ichi
+        text: "一"
+        kana: "いち"
+        reading: "ichi"
+        meaning: "jeden (1)"
+      - key: kword:ni
+        text: "二"
+        kana: "に"
+        reading: "ni"
+        meaning: "dva (2)"
+      - key: kword:san
+        text: "三"
+        kana: "さん"
+        reading: "san"
+        meaning: "tri (3)"
+      - key: kword:yon
+        text: "四"
+        kana: "よん"
+        reading: "yon"
+        meaning: "štyri (4)"
+      - key: kword:go
+        text: "五"
+        kana: "ご"
+        reading: "go"
+        meaning: "päť (5)"
+      - key: kword:roku
+        text: "六"
+        kana: "ろく"
+        reading: "roku"
+        meaning: "šesť (6)"
+      - key: kword:nana
+        text: "七"
+        kana: "なな"
+        reading: "nana"
+        meaning: "sedem (7)"
+      - key: kword:hachi
+        text: "八"
+        kana: "はち"
+        reading: "hachi"
+        meaning: "osem (8)"
+      - key: kword:kyu
+        text: "九"
+        kana: "きゅう"
+        reading: "kyū"
+        meaning: "deväť (9)"
+      - key: kword:ju
+        text: "十"
+        kana: "じゅう"
+        reading: "jū"
+        meaning: "desať (10)"
+  - id: "counting-things"
+    title: "Počítanie vecí"
+    items:
+      - key: kword:hitotsu
+        text: "一つ"
+        kana: "ひとつ"
+        reading: "hitotsu"
+        meaning: "jeden (kus)"
+      - key: kword:futatsu
+        text: "二つ"
+        kana: "ふたつ"
+        reading: "futatsu"
+        meaning: "dva (kusy)"
+      - key: kword:mittsu
+        text: "三つ"
+        kana: "みっつ"
+        reading: "mittsu"
+        meaning: "tri (kusy)"
+      - key: kword:yottsu
+        text: "四つ"
+        kana: "よっつ"
+        reading: "yottsu"
+        meaning: "štyri (kusy)"
+      - key: kword:itsutsu
+        text: "五つ"
+        kana: "いつつ"
+        reading: "itsutsu"
+        meaning: "päť (kusov)"
+      - key: kword:muttsu
+        text: "六つ"
+        kana: "むっつ"
+        reading: "muttsu"
+        meaning: "šesť (kusov)"
+      - key: kword:nanatsu
+        text: "七つ"
+        kana: "ななつ"
+        reading: "nanatsu"
+        meaning: "sedem (kusov)"
+      - key: kword:yattsu
+        text: "八つ"
+        kana: "やっつ"
+        reading: "yattsu"
+        meaning: "osem (kusov)"
+      - key: kword:kokonotsu
+        text: "九つ"
+        kana: "ここのつ"
+        reading: "kokonotsu"
+        meaning: "deväť (kusov)"
+  - id: "people"
+    title: "Ľudia"
+    note: "Bežne sa píše 友だち a 子ども: časť slova kanji, časť hiraganou."
+    items:
+      - key: kword:hito
+        text: "人"
+        kana: "ひと"
+        reading: "hito"
+        meaning: "človek"
+      - key: kword:otoko
+        text: "男"
+        kana: "おとこ"
+        reading: "otoko"
+        meaning: "muž"
+      - key: kword:onna
+        text: "女"
+        kana: "おんな"
+        reading: "onna"
+        meaning: "žena"
+      - key: kword:chichi
+        text: "父"
+        kana: "ちち"
+        reading: "chichi"
+        meaning: "(môj) otec"
+      - key: kword:haha
+        text: "母"
+        kana: "はは"
+        reading: "haha"
+        meaning: "(moja) mama"
+      - key: kword:sensei
+        text: "先生"
+        kana: "せんせい"
+        reading: "sensei"
+        meaning: "učiteľ"
+      - key: kword:gakusei
+        text: "学生"
+        kana: "がくせい"
+        reading: "gakusei"
+        meaning: "študent"
+      - key: kword:tomodachi
+        text: "友だち"
+        kana: "ともだち"
+        reading: "tomodachi"
+        meaning: "kamarát"
+      - key: kword:kodomo
+        text: "子ども"
+        kana: "こども"
+        reading: "kodomo"
+        meaning: "dieťa"
+  - id: "counting-people"
+    title: "Ľudia, ceny a čísla"
+    items:
+      - key: kword:hitori
+        text: "一人"
+        kana: "ひとり"
+        reading: "hitori"
+        meaning: "jeden človek; sám"
+      - key: kword:futari
+        text: "二人"
+        kana: "ふたり"
+        reading: "futari"
+        meaning: "dvaja ľudia"
+      - key: kword:sannin
+        text: "三人"
+        kana: "さんにん"
+        reading: "sannin"
+        meaning: "traja ľudia"
+      - key: kword:nannin
+        text: "何人"
+        kana: "なんにん"
+        reading: "nannin"
+        meaning: "koľko ľudí"
+      - key: kword:hyaku
+        text: "百"
+        kana: "ひゃく"
+        reading: "hyaku"
+        meaning: "sto"
+      - key: kword:sen
+        text: "千"
+        kana: "せん"
+        reading: "sen"
+        meaning: "tisíc"
+      - key: kword:man
+        text: "万"
+        kana: "まん"
+        reading: "man"
+        meaning: "desaťtisíc"
+      - key: kword:en
+        text: "円"
+        kana: "えん"
+        reading: "en"
+        meaning: "jen (mena)"
+  - id: "time"
+    title: "Čas"
+    items:
+      - key: kword:ima
+        text: "今"
+        kana: "いま"
+        reading: "ima"
+        meaning: "teraz"
+      - key: kword:kyo
+        text: "今日"
+        kana: "きょう"
+        reading: "kyō"
+        meaning: "dnes"
+      - key: kword:kotoshi
+        text: "今年"
+        kana: "ことし"
+        reading: "kotoshi"
+        meaning: "tento rok"
+      - key: kword:mainichi
+        text: "毎日"
+        kana: "まいにち"
+        reading: "mainichi"
+        meaning: "každý deň"
+      - key: kword:jikan
+        text: "時間"
+        kana: "じかん"
+        reading: "jikan"
+        meaning: "čas (trvanie)"
+      - key: kword:raishu
+        text: "来週"
+        kana: "らいしゅう"
+        reading: "raishū"
+        meaning: "budúci týždeň"
+      - key: kword:senshu
+        text: "先週"
+        kana: "せんしゅう"
+        reading: "senshū"
+        meaning: "minulý týždeň"
+      - key: kword:nani
+        text: "何"
+        kana: "なに"
+        reading: "nani"
+        meaning: "čo"
+  - id: "nature-things"
+    title: "Príroda a veci"
+    items:
+      - key: kword:mizu
+        text: "水"
+        kana: "みず"
+        reading: "mizu"
+        meaning: "voda"
+      - key: kword:sakana
+        text: "魚"
+        kana: "さかな"
+        reading: "sakana"
+        meaning: "ryba"
+      - key: kword:ki
+        text: "木"
+        kana: "き"
+        reading: "ki"
+        meaning: "strom"
+      - key: kword:hana
+        text: "花"
+        kana: "はな"
+        reading: "hana"
+        meaning: "kvet"
+      - key: kword:yama
+        text: "山"
+        kana: "やま"
+        reading: "yama"
+        meaning: "hora"
+      - key: kword:kawa
+        text: "川"
+        kana: "かわ"
+        reading: "kawa"
+        meaning: "rieka"
+      - key: kword:sora
+        text: "空"
+        kana: "そら"
+        reading: "sora"
+        meaning: "obloha"
+      - key: kword:ame
+        text: "雨"
+        kana: "あめ"
+        reading: "ame"
+        meaning: "dážď"
+      - key: kword:hon
+        text: "本"
+        kana: "ほん"
+        reading: "hon"
+        meaning: "kniha"
+      - key: kword:kuruma
+        text: "車"
+        kana: "くるま"
+        reading: "kuruma"
+        meaning: "auto"
+  - id: "places"
+    title: "Miesta a doprava"
+    items:
+      - key: kword:gakko
+        text: "学校"
+        kana: "がっこう"
+        reading: "gakkō"
+        meaning: "škola"
+      - key: kword:eki
+        text: "駅"
+        kana: "えき"
+        reading: "eki"
+        meaning: "stanica"
+      - key: kword:mise
+        text: "店"
+        kana: "みせ"
+        reading: "mise"
+        meaning: "obchod"
+      - key: kword:nihon
+        text: "日本"
+        kana: "にほん"
+        reading: "nihon"
+        meaning: "Japonsko"
+      - key: kword:denwa
+        text: "電話"
+        kana: "でんわ"
+        reading: "denwa"
+        meaning: "telefón"
+      - key: kword:densha
+        text: "電車"
+        kana: "でんしゃ"
+        reading: "densha"
+        meaning: "vlak"
+      - key: kword:michi
+        text: "道"
+        kana: "みち"
+        reading: "michi"
+        meaning: "cesta; ulica"
+      - key: kword:kaisha
+        text: "会社"
+        kana: "かいしゃ"
+        reading: "kaisha"
+        meaning: "firma"
+  - id: "position"
+    title: "Poloha"
+    items:
+      - key: kword:ue
+        text: "上"
+        kana: "うえ"
+        reading: "ue"
+        meaning: "na, hore"
+      - key: kword:shita
+        text: "下"
+        kana: "した"
+        reading: "shita"
+        meaning: "pod, dole"
+      - key: kword:naka
+        text: "中"
+        kana: "なか"
+        reading: "naka"
+        meaning: "v, vnútri"
+      - key: kword:soto
+        text: "外"
+        kana: "そと"
+        reading: "soto"
+        meaning: "vonku"
+      - key: kword:mae
+        text: "前"
+        kana: "まえ"
+        reading: "mae"
+        meaning: "pred, vpredu"
+      - key: kword:ushiro
+        text: "後ろ"
+        kana: "うしろ"
+        reading: "ushiro"
+        meaning: "za, vzadu"
+      - key: kword:migi
+        text: "右"
+        kana: "みぎ"
+        reading: "migi"
+        meaning: "vpravo"
+      - key: kword:hidari
+        text: "左"
+        kana: "ひだり"
+        reading: "hidari"
+        meaning: "vľavo"
+      - key: kword:jozu
+        text: "上手"
+        kana: "じょうず"
+        reading: "jōzu"
+        meaning: "šikovný (v niečom)"
+      - key: kword:heta
+        text: "下手"
+        kana: "へた"
+        reading: "heta"
+        meaning: "nešikovný (v niečom)"
+  - id: "adjectives"
+    title: "Prídavné mená"
+    note: "Koncovka -い sa píše hiraganou (okurigana): 大きい, 新しい."
+    items:
+      - key: kword:okii
+        text: "大きい"
+        kana: "おおきい"
+        reading: "ōkii"
+        meaning: "veľký"
+      - key: kword:chiisai
+        text: "小さい"
+        kana: "ちいさい"
+        reading: "chiisai"
+        meaning: "malý"
+      - key: kword:atarashii
+        text: "新しい"
+        kana: "あたらしい"
+        reading: "atarashii"
+        meaning: "nový"
+      - key: kword:furui
+        text: "古い"
+        kana: "ふるい"
+        reading: "furui"
+        meaning: "starý (vec)"
+      - key: kword:takai
+        text: "高い"
+        kana: "たかい"
+        reading: "takai"
+        meaning: "drahý; vysoký"
+      - key: kword:yasui
+        text: "安い"
+        kana: "やすい"
+        reading: "yasui"
+        meaning: "lacný"
+  - id: "verbs"
+    title: "Slovesá"
+    note: "Pri slovesách je kanji len kmeň, koncovka sa píše hiraganou."
+    items:
+      - key: kword:taberu
+        text: "食べる"
+        kana: "たべる"
+        reading: "taberu"
+        meaning: "jesť"
+      - key: kword:nomu
+        text: "飲む"
+        kana: "のむ"
+        reading: "nomu"
+        meaning: "piť"
+      - key: kword:miru
+        text: "見る"
+        kana: "みる"
+        reading: "miru"
+        meaning: "pozerať; vidieť"
+      - key: kword:kiku
+        text: "聞く"
+        kana: "きく"
+        reading: "kiku"
+        meaning: "počúvať; počuť"
+      - key: kword:yomu
+        text: "読む"
+        kana: "よむ"
+        reading: "yomu"
+        meaning: "čítať"
+      - key: kword:kaku
+        text: "書く"
+        kana: "かく"
+        reading: "kaku"
+        meaning: "písať"
+      - key: kword:iku
+        text: "行く"
+        kana: "いく"
+        reading: "iku"
+        meaning: "ísť"
+      - key: kword:kuru
+        text: "来る"
+        kana: "くる"
+        reading: "kuru"
+        meaning: "prísť"
+      - key: kword:hanasu
+        text: "話す"
+        kana: "はなす"
+        reading: "hanasu"
+        meaning: "hovoriť"
+      - key: kword:kau
+        text: "買う"
+        kana: "かう"
+        reading: "kau"
+        meaning: "kúpiť"
+      - key: kword:au
+        text: "会う"
+        kana: "あう"
+        reading: "au"
+        meaning: "stretnúť sa"

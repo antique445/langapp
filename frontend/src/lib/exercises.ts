@@ -11,7 +11,7 @@ import { shuffle } from './random.ts';
 export function buildOptions(
 	item: Item,
 	pool: Item[],
-	field: 'reading' | 'text' | 'meaning',
+	field: 'reading' | 'text' | 'meaning' | 'kana',
 	count = 4
 ): string[] {
 	const correct = item[field] ?? '';

@@ -79,6 +79,8 @@ export interface Item {
 	meaning: string | null;
 	/** Bežný zápis s kanji, ak existuje. */
 	kanji: string | null;
+	/** Slovo zapísané kanji: jeho čítanie kanou (山 → やま). */
+	kana: string | null;
 	/** Kanji: čínske čítania (katakanou). */
 	onyomi: string[];
 	/** Kanji: japonské čítania (hiraganou, okurigana v zátvorke). */
