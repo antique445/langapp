@@ -185,3 +185,41 @@ export const progressApi = {
 			`/progress?language=${lang}&tz_offset=${new Date().getTimezoneOffset()}`
 		)
 };
+
+// --- Hovorenie ----------------------------------------------------------------
+
+export interface WordScore {
+	word: string;
+	accuracy: number | null;
+	/** None, Omission (vynechané), Insertion (navyše), Mispronunciation (zle vyslovené). */
+	error: string;
+}
+
+/** Výsledok hodnotenia výslovnosti (skóre 0–100). */
+export interface Assessment {
+	recognized: boolean;
+	/** Čo rozpoznávanie reči naozaj počulo. */
+	text: string;
+	score: number | null;
+	accuracy: number | null;
+	fluency: number | null;
+	completeness: number | null;
+	words: WordScore[];
+}
+
+export const speechApi = {
+	status: () => request<{ pronunciation: boolean }>('GET', '/speech/status'),
+	/** Pošle nahrávku (WAV) na ohodnotenie voči položke `key`. */
+	assess: async (language: string, key: string, wav: Blob): Promise<Assessment> => {
+		const query = new URLSearchParams({ language, key });
+		const path = `/speech/assess?${query}`;
+		const response = await fetch(`${BASE_URL}${path}`, {
+			method: 'POST',
+			credentials: 'include',
+			headers: { 'Content-Type': 'audio/wav' },
+			body: wav
+		});
+		if (!response.ok) throw new ApiError(response.status, `API POST ${path}: ${response.status}`);
+		return response.json() as Promise<Assessment>;
+	}
+};

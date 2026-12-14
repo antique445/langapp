@@ -23,6 +23,7 @@
 	import { speak } from '#lib/speech.ts';
 	import { displayText, spokenText } from '#lib/text.ts';
 	import Choice from './Choice.svelte';
+	import PronunciationCheck from './PronunciationCheck.svelte';
 	import SentenceBuilder from './SentenceBuilder.svelte';
 	import SpeakButton from './SpeakButton.svelte';
 	import WordWriting from './WordWriting.svelte';
@@ -175,6 +176,7 @@
 					})}
 				</p>
 			{/if}
+			<PronunciationCheck language={lang} itemKey={item.key} />
 			<button type="button" class="primary" onclick={onnext}>{t('exercise.continue')}</button>
 		</div>
 	{/if}

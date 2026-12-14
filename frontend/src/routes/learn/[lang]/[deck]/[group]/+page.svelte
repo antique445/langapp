@@ -9,6 +9,7 @@
 	import { page } from '$app/state';
 	import { api, learningApi, type Group } from '#lib/api.ts';
 	import Exercise from '#lib/components/Exercise.svelte';
+	import PronunciationCheck from '#lib/components/PronunciationCheck.svelte';
 	import SpeakButton from '#lib/components/SpeakButton.svelte';
 	import StrokeAnimation from '#lib/components/StrokeAnimation.svelte';
 	import WritingPad from '#lib/components/WritingPad.svelte';
@@ -134,6 +135,7 @@
 				{#if item.kanji}
 					<p class="muted">{t('lesson.kanji', { kanji: item.kanji })}</p>
 				{/if}
+				<PronunciationCheck language={lang} itemKey={item.key} />
 				{#if item.kind === 'kanji' && index === 0}
 					<p class="muted">{t('lesson.readingsHelp')}</p>
 				{/if}

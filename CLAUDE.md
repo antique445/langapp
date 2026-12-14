@@ -79,3 +79,4 @@ langapp/
 - Lekcia: predstavenie položiek → cvičenia (čítanie, počúvanie, písanie) → položky sa zaradia do FSRS (prvé hodnotenie „dobre“).
 - Hodnotenie pri opakovaní je automatické: správne = dobre, zle = znovu; pri písaní 0 chýb = dobre, 1–2 = ťažké, viac = znovu.
 - Ťah pri písaní sa kontroluje porovnaním s KanjiVG (tvar, poloha, smer), viď `frontend/src/lib/strokes.ts`.
+- Hovorenie: prehliadač nahrá hlas (MediaRecorder), prevedie ho na WAV 16 kHz mono (`frontend/src/lib/recorder.ts`) a backend ho pošle do Azure REST API pre krátke nahrávky s hlavičkou `Pronunciation-Assessment` (`backend/app/services/pronunciation.py`). Text na porovnanie je `Item.spoken_text()` (pri kanji prvý príklad). Kľúč je len v `backend/.env` (`LINGUARA_AZURE_SPEECH_KEY`, `LINGUARA_AZURE_SPEECH_REGION`); bez neho je hovorenie skryté. Hovorenie zatiaľ nie je karta FSRS, je to spätná väzba v lekcii a po cvičení.
