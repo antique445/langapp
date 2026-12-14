@@ -73,6 +73,25 @@ Zatiaľ sa používa syntéza reči v prehliadači. Japonský hlas majú vstavan
 Ak aplikácia hlási, že hlas chýba, pridaj ho vo Windows: Nastavenia → Čas a jazyk → Reč →
 Pridať hlasy → Japončina.
 
+### Hodnotenie výslovnosti (Azure Speech)
+
+Tlačidlo „🎙 Vyslov to“ sa objaví, keď má backend nastavený Azure Speech kľúč:
+
+1. V [Azure portáli](https://portal.azure.com) vytvor prostriedok **Speech service**
+   s cenovou úrovňou **Free F0** (napr. oblasť West Europe).
+2. V časti *Keys and Endpoint* skopíruj **Key 1** a **Location/Region**.
+3. Do súboru `backend\.env` (nie je v gite) pridaj dva riadky, napríklad:
+
+   ```
+   LINGUARA_AZURE_SPEECH_KEY=sem-vloz-kluc
+   LINGUARA_AZURE_SPEECH_REGION=westeurope
+   ```
+
+4. Reštartuj backend. Pri prvom nahrávaní prehliadač požiada o povolenie mikrofónu.
+
+Kľúč nikomu neposielaj a necommituj. Ak prostriedok používa vlastnú doménu, namiesto oblasti
+sa dá nastaviť celá adresa: `LINGUARA_AZURE_SPEECH_ENDPOINT=https://<názov>.cognitiveservices.azure.com/stt/speech/recognition/conversation/cognitiveservices/v1`.
+
 ## Databáza
 
 - Lokálne sa používa SQLite súbor `backend/linguara.db` (nie je v gite).

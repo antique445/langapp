@@ -54,6 +54,18 @@ class Item(BaseModel):
         description="Ťahy po znakoch na písanie celej položky (doplní sa pri načítaní jazyka).",
     )
 
+    def spoken_text(self) -> str:
+        """Text, ktorý sa vyslovuje (syntéza aj hodnotenie výslovnosti).
+
+        Kanji má viac čítaní, preto sa vyslovuje prvé príkladové slovo;
+        vety sa vyslovujú bez medzier medzi dielikmi.
+        """
+        if self.kind == "kanji" and self.examples:
+            return self.examples[0].text
+        if self.kind == "sentences":
+            return "".join(self.text.split())
+        return self.text
+
 
 class Group(BaseModel):
     """Skupina položiek, ktorá sa učí naraz v jednej lekcii (napr. riadok か)."""
