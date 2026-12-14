@@ -53,7 +53,9 @@ class DeckSummary(BaseModel):
 
 
 def _preview(group: Group) -> str:
-    """Krátka ukážka obsahu lekcie: znaky oddelené medzerou, slová čiarkou."""
+    """Krátka ukážka obsahu lekcie: gramatický vzor, znaky oddelené medzerou, slová čiarkou."""
+    if group.pattern:
+        return group.pattern
     if all(len(item.text) == 1 for item in group.items):
         return " ".join(item.text for item in group.items[:5])
     return "、".join(item.text for item in group.items[:3]) + "…"

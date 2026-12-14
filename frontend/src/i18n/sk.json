@@ -66,5 +66,11 @@
 	"exercise.writeWord": "Napíš kanou: „{meaning}“",
 	"exercise.wrongWord": "Nesprávne. {text} ({reading}) = {meaning}.",
 	"lesson.kanji": "V kanji: {kanji}",
-	"writing.char": "Znak {n} z {total}"
+	"writing.char": "Znak {n} z {total}",
+	"exercise.sentenceMeaning": "Čo znamená táto veta?",
+	"exercise.buildSentence": "Zostav vetu: „{meaning}“",
+	"exercise.check": "Skontrolovať",
+	"exercise.clear": "Vymazať",
+	"lesson.grammar": "Gramatika",
+	"lesson.pattern": "Vzor: {pattern}"
 }

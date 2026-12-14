@@ -5,10 +5,10 @@
 	- reading:   vidíš znak, vyberáš výslovnosť,
 	- listening: počuješ zvuk, vyberáš znak,
 	- writing:   vidíš výslovnosť, píšeš znak naslepo.
-	Slovíčka (majú význam):
-	- reading:   vidíš slovo, vyberáš význam,
-	- listening: počuješ slovo, vyberáš význam,
-	- writing:   vidíš význam, píšeš slovo kanou znak po znaku.
+	Slovíčka a vety (majú význam):
+	- reading:   vidíš slovo/vetu, vyberáš význam,
+	- listening: počuješ slovo/vetu, vyberáš význam,
+	- writing:   slovo píšeš kanou znak po znaku, vetu skladáš z dielikov.
 	Po odpovedi ukáže spätnú väzbu; `onresult` dostane výsledok a `onnext` sa zavolá tlačidlom.
 -->
 <script lang="ts">
@@ -17,7 +17,9 @@
 	import { buildOptions } from '#lib/exercises.ts';
 	import { t } from '#lib/i18n.ts';
 	import { speak } from '#lib/speech.ts';
+	import { displayText } from '#lib/text.ts';
 	import Choice from './Choice.svelte';
+	import SentenceBuilder from './SentenceBuilder.svelte';
 	import SpeakButton from './SpeakButton.svelte';
 	import WordWriting from './WordWriting.svelte';
 
@@ -43,7 +45,9 @@
 	let answered = $state(false);
 	let correct = $state(false);
 
-	const isWord = $derived(item.meaning !== null);
+	const isWord = $derived(item.kind !== 'characters');
+	const isSentence = $derived(item.kind === 'sentences');
+	const shown = $derived(displayText(item));
 	const answerField = $derived(
 		isWord ? 'meaning' : skill === 'reading' ? 'reading' : skill === 'listening' ? 'text' : null
 	);
@@ -51,7 +55,7 @@
 	const correctOption = $derived(answerField ? (item[answerField] ?? '') : '');
 
 	onMount(() => {
-		if (skill === 'listening') speak(item.text, locale);
+		if (skill === 'listening') speak(shown, locale);
 	});
 
 	function finish(isCorrect: boolean, mistakes = 0) {
@@ -59,7 +63,7 @@
 		correct = isCorrect;
 		onresult({ correct: isCorrect, mistakes });
 		// Po odpovedi vždy zaznie správna výslovnosť – spája zvuk so zápisom.
-		if (skill !== 'listening') speak(item.text, locale);
+		if (skill !== 'listening') speak(shown, locale);
 	}
 
 	/** Pri písaní slova sa chyby prepočítajú na znak, aby dlhé slová neboli prísnejšie. */
@@ -71,12 +75,18 @@
 
 <section class="exercise">
 	{#if skill === 'reading'}
-		<p class="prompt">{isWord ? t('exercise.meaning') : t('exercise.reading')}</p>
-		<p class="character" class:word={isWord} {lang}>{item.text}</p>
+		<p class="prompt">
+			{isSentence
+				? t('exercise.sentenceMeaning')
+				: isWord
+					? t('exercise.meaning')
+					: t('exercise.reading')}
+		</p>
+		<p class="character" class:word={isWord} class:sentence={isSentence} {lang}>{shown}</p>
 		<Choice {options} correct={correctOption} onanswer={(ok: boolean) => finish(ok)} />
 	{:else if skill === 'listening'}
 		<p class="prompt">{isWord ? t('exercise.listeningMeaning') : t('exercise.listening')}</p>
-		<p><SpeakButton text={item.text} {locale} label={t('exercise.play')} /></p>
+		<p><SpeakButton text={shown} {locale} label={t('exercise.play')} /></p>
 		<Choice
 			{options}
 			correct={correctOption}
@@ -85,18 +95,23 @@
 			onanswer={(ok: boolean) => finish(ok)}
 		/>
 	{:else if skill === 'writing'}
-		<p class="prompt">
-			{isWord
-				? t('exercise.writeWord', { meaning: item.meaning ?? '' })
-				: t('exercise.writing', { reading: item.reading })}
-		</p>
-		<p><SpeakButton text={item.text} {locale} /></p>
-		<WordWriting
-			text={item.text}
-			charStrokes={item.char_strokes}
-			{lang}
-			ondone={(mistakes: number) => finishWriting(mistakes)}
-		/>
+		{#if isSentence}
+			<p class="prompt">{t('exercise.buildSentence', { meaning: item.meaning ?? '' })}</p>
+			<SentenceBuilder text={item.text} {lang} ondone={(ok: boolean) => finish(ok, ok ? 0 : 3)} />
+		{:else}
+			<p class="prompt">
+				{isWord
+					? t('exercise.writeWord', { meaning: item.meaning ?? '' })
+					: t('exercise.writing', { reading: item.reading })}
+			</p>
+			<p><SpeakButton text={shown} {locale} /></p>
+			<WordWriting
+				text={item.text}
+				charStrokes={item.char_strokes}
+				{lang}
+				ondone={(mistakes: number) => finishWriting(mistakes)}
+			/>
+		{/if}
 	{/if}
 
 	{#if answered}
@@ -104,10 +119,10 @@
 			<p>
 				{#if correct}
 					{t('exercise.correct')}
-					{#if isWord}<span {lang}>{item.text}</span> ({item.reading}) = {item.meaning}{/if}
+					{#if isWord}<span {lang}>{shown}</span> ({item.reading}) = {item.meaning}{/if}
 				{:else if isWord}
 					{t('exercise.wrongWord', {
-						text: item.text,
+						text: shown,
 						reading: item.reading,
 						meaning: item.meaning ?? ''
 					})}
@@ -141,6 +156,12 @@
 
 	.character.word {
 		font-size: 2.5rem;
+	}
+
+	/* Vety sú dlhé: menšie písmo a zalomenie, aby sa zmestili aj na mobil. */
+	.character.sentence {
+		font-size: 1.75rem;
+		overflow-wrap: anywhere;
 	}
 
 	.feedback {

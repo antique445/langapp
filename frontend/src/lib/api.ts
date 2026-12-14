@@ -73,7 +73,9 @@ export interface Item {
 	key: string;
 	text: string;
 	reading: string;
-	/** Význam (pri slovíčkach); pri znakoch kany chýba. */
+	/** Druh obsahu: znaky, slová alebo vety (určuje typ cvičení). */
+	kind: 'characters' | 'words' | 'sentences';
+	/** Význam (pri slovíčkach a vetách); pri znakoch kany chýba. */
 	meaning: string | null;
 	/** Bežný zápis s kanji, ak existuje. */
 	kanji: string | null;
@@ -90,6 +92,10 @@ export interface Group {
 	id: string;
 	title: string;
 	note: string | null;
+	/** Gramatický vzor, napr. „A は B です“. */
+	pattern: string | null;
+	/** Vysvetlenie gramatiky; odseky oddelené prázdnym riadkom. */
+	explanation: string | null;
 	items: Item[];
 }
 

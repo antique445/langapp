@@ -69,7 +69,10 @@ langapp/
 - Balíček = skupiny (lekcie) s položkami. Položka: `key` (trvalý, viaže sa naň pokrok, nemeniť), `text`, `reading`, voliteľne `meaning` (slovíčka), `kanji`, `note`, `examples`, `skills`, ťahy.
 - Slovíčka sa zatiaľ zapisujú kanou (`text`), kanji je v poli `kanji` na neskoršie lekcie. Frázy sa iba čítajú a počúvajú.
 - Písanie položky ide znak po znaku; ťahy znakov sa berú zo všetkých balíčkov jazyka (malé ゃ, っ, ー sú v `extra_strokes` balíčkov kany).
+- Balíček má `kind`: `characters` (znaky), `words` (slovíčka) alebo `sentences` (vety); podľa neho sa volia cvičenia.
 - Cvičenia so slovíčkami: čítanie = slovo → význam, počúvanie = zvuk → význam, písanie = význam → slovo kanou.
+- Gramatika (`grammar/`): lekcia má `pattern` a `explanation` (odseky oddelené prázdnym riadkom), položky sú vety. V `text` vety oddeľujú medzery dieliky; zobrazuje sa bez medzier. Písanie vety = skladanie z dielikov (tvorba viet).
+- Vety v gramatike používajú len slová, ktoré už boli v slovíčkach; nové slová sa uvedú vo vysvetlení.
 - Hodnoty, ktoré YAML môže pokladať za bool/číslo (napr. `no`, `on`), sa píšu v úvodzovkách.
 - Poradie ťahov sa generuje z KanjiVG skriptom `backend/scripts/kanjivg_strokes.py`; zdroje a licencie sú v `languages/<kód>/ATTRIBUTION.md`.
 - Lekcia: predstavenie položiek → cvičenia (čítanie, počúvanie, písanie) → položky sa zaradia do FSRS (prvé hodnotenie „dobre“).

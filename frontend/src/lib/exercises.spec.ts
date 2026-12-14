@@ -6,6 +6,7 @@ const item = (text: string, reading: string, skills: Item['skills'] = ['reading'
 	key: `x:${reading}`,
 	text,
 	reading,
+	kind: 'characters',
 	meaning: null,
 	kanji: null,
 	note: null,

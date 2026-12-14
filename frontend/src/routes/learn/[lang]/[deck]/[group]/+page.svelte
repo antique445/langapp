@@ -15,6 +15,7 @@
 	import { lessonExercises, type Exercise as ExerciseData } from '#lib/exercises.ts';
 	import { t } from '#lib/i18n.ts';
 	import { hasVoice } from '#lib/speech.ts';
+	import { displayText } from '#lib/text.ts';
 
 	const lang = $derived(page.params.lang ?? '');
 	const deck = $derived(page.params.deck ?? '');
@@ -89,17 +90,30 @@
 		{#if group.note && index === 0}
 			<p class="note">{group.note}</p>
 		{/if}
+		{#if group.explanation}
+			<!-- Vysvetlenie gramatiky: na začiatku rozbalené, potom na kliknutie. -->
+			<details class="grammar" open={index === 0}>
+				<summary>
+					{t('lesson.grammar')}{#if group.pattern}: <span {lang}>{group.pattern}</span>{/if}
+				</summary>
+				{#each group.explanation.split(/\n\s*\n/) as paragraph, i (i)}
+					<p>{paragraph}</p>
+				{/each}
+			</details>
+		{/if}
 
 		{#key item.key}
 			<article class="item">
-				<div class="head" class:word={item.meaning !== null}>
-					<span class="character" {lang}>{item.text}</span>
+				<div class="head" class:word={item.kind !== 'characters'}>
+					<span class="character" class:sentence={item.kind === 'sentences'} {lang}>
+						{displayText(item)}
+					</span>
 					<div>
 						<p class="reading">{item.reading}</p>
 						{#if item.meaning}
 							<p class="meaning">{item.meaning}</p>
 						{/if}
-						<SpeakButton text={item.text} {locale} />
+						<SpeakButton text={displayText(item)} {locale} />
 					</div>
 				</div>
 				{#if item.kanji}
@@ -220,6 +234,27 @@
 	.head.word .reading {
 		font-size: 1.25rem;
 		color: #57606a;
+	}
+
+	.head.word .character.sentence {
+		font-size: 2rem;
+	}
+
+	.grammar {
+		background: #fff;
+		border: 1px solid #d0d7de;
+		border-radius: 8px;
+		padding: 0.5rem 1rem;
+		margin-bottom: 1rem;
+	}
+
+	.grammar summary {
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.grammar p {
+		margin: 0.5rem 0;
 	}
 
 	.meaning {

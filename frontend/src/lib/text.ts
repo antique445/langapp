@@ -1,0 +1,14 @@
+import type { Item } from './api.ts';
+
+/**
+ * Text položky na zobrazenie a prečítanie nahlas.
+ * Vo vetách oddeľujú medzery dieliky na skladanie; japončina sa však píše bez medzier.
+ */
+export function displayText(item: Pick<Item, 'kind' | 'text'>): string {
+	return item.kind === 'sentences' ? sentenceTiles(item.text).join('') : item.text;
+}
+
+/** Dieliky vety v správnom poradí. */
+export function sentenceTiles(text: string): string[] {
+	return text.split(/\s+/).filter((tile) => tile !== '');
+}
