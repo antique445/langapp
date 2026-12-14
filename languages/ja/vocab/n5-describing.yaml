@@ -1,0 +1,329 @@
+# Slovíčka JLPT N5, 3. časť: prídavné mená, príroda, poloha a počítanie.
+# Pripravujú na gramatiku prídavných mien, あります/います a počítania.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-describing
+title: Slovíčka N5 – opis a počítanie
+description: Prídavné mená, zvieratá a príroda, poloha vecí, počítanie vecí a ľudí a ceny.
+level: N5
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "i-adjectives"
+    title: "Prídavné mená na -い"
+    note: "Prídavné mená na -い sa končia na い a pred です sa nemenia: おいしい です."
+    items:
+      - key: vocab:atatakai
+        text: "あたたかい"
+        reading: "atatakai"
+        meaning: "teplý (príjemne)"
+        kanji: "暖かい"
+      - key: vocab:suzushii
+        text: "すずしい"
+        reading: "suzushii"
+        meaning: "chladný (príjemne)"
+        kanji: "涼しい"
+      - key: vocab:oishii
+        text: "おいしい"
+        reading: "oishii"
+        meaning: "chutný"
+        kanji: "美味しい"
+      - key: vocab:mazui
+        text: "まずい"
+        reading: "mazui"
+        meaning: "nechutný"
+      - key: vocab:muzukashii
+        text: "むずかしい"
+        reading: "muzukashii"
+        meaning: "ťažký (náročný)"
+        kanji: "難しい"
+      - key: vocab:yasashii
+        text: "やさしい"
+        reading: "yasashii"
+        meaning: "ľahký; milý, láskavý"
+        kanji: "易しい / 優しい"
+      - key: vocab:omoshiroi
+        text: "おもしろい"
+        reading: "omoshiroi"
+        meaning: "zaujímavý; zábavný"
+        kanji: "面白い"
+      - key: vocab:tsumaranai
+        text: "つまらない"
+        reading: "tsumaranai"
+        meaning: "nudný"
+      - key: vocab:isogashii
+        text: "いそがしい"
+        reading: "isogashii"
+        meaning: "zaneprázdnený"
+        kanji: "忙しい"
+      - key: vocab:tanoshii
+        text: "たのしい"
+        reading: "tanoshii"
+        meaning: "príjemný, zábavný"
+        kanji: "楽しい"
+  - id: "na-adjectives"
+    title: "Prídavné mená na -な"
+    note: "Prídavné mená na -な sa pred podstatným menom spájajú cez な: しずか な へや. Pozor: きれい a きらい sa končia na い, ale sú to -な prídavné mená."
+    items:
+      - key: vocab:genki
+        text: "げんき"
+        reading: "genki"
+        meaning: "zdravý; v pohode"
+        kanji: "元気"
+      - key: vocab:shizuka
+        text: "しずか"
+        reading: "shizuka"
+        meaning: "tichý"
+        kanji: "静か"
+      - key: vocab:nigiyaka
+        text: "にぎやか"
+        reading: "nigiyaka"
+        meaning: "rušný, živý"
+        kanji: "賑やか"
+      - key: vocab:kirei
+        text: "きれい"
+        reading: "kirei"
+        meaning: "pekný; čistý"
+        kanji: "綺麗"
+      - key: vocab:yumei
+        text: "ゆうめい"
+        reading: "yūmei"
+        meaning: "slávny"
+        kanji: "有名"
+      - key: vocab:suki
+        text: "すき"
+        reading: "suki"
+        meaning: "obľúbený (mať rád)"
+        kanji: "好き"
+      - key: vocab:kirai
+        text: "きらい"
+        reading: "kirai"
+        meaning: "neobľúbený (nemať rád)"
+        kanji: "嫌い"
+      - key: vocab:jozu
+        text: "じょうず"
+        reading: "jōzu"
+        meaning: "šikovný (v niečom)"
+        kanji: "上手"
+      - key: vocab:heta
+        text: "へた"
+        reading: "heta"
+        meaning: "nešikovný (v niečom)"
+        kanji: "下手"
+      - key: vocab:hima
+        text: "ひま"
+        reading: "hima"
+        meaning: "voľný (mať čas)"
+        kanji: "暇"
+  - id: "nature"
+    title: "Zvieratá a príroda"
+    items:
+      - key: vocab:inu
+        text: "いぬ"
+        reading: "inu"
+        meaning: "pes"
+        kanji: "犬"
+      - key: vocab:neko
+        text: "ねこ"
+        reading: "neko"
+        meaning: "mačka"
+        kanji: "猫"
+      - key: vocab:tori
+        text: "とり"
+        reading: "tori"
+        meaning: "vták"
+        kanji: "鳥"
+      - key: vocab:ki
+        text: "き"
+        reading: "ki"
+        meaning: "strom"
+        kanji: "木"
+      - key: vocab:hana
+        text: "はな"
+        reading: "hana"
+        meaning: "kvet"
+        kanji: "花"
+      - key: vocab:yama
+        text: "やま"
+        reading: "yama"
+        meaning: "hora"
+        kanji: "山"
+      - key: vocab:kawa
+        text: "かわ"
+        reading: "kawa"
+        meaning: "rieka"
+        kanji: "川"
+      - key: vocab:umi
+        text: "うみ"
+        reading: "umi"
+        meaning: "more"
+        kanji: "海"
+      - key: vocab:sora
+        text: "そら"
+        reading: "sora"
+        meaning: "obloha"
+        kanji: "空"
+      - key: vocab:ame
+        text: "あめ"
+        reading: "ame"
+        meaning: "dážď"
+        kanji: "雨"
+  - id: "position"
+    title: "Poloha"
+    note: "Poloha sa vyjadruje cez の: つくえ の うえ = na stole (doslova „stola vrch“)."
+    items:
+      - key: vocab:ue
+        text: "うえ"
+        reading: "ue"
+        meaning: "na, hore"
+        kanji: "上"
+      - key: vocab:shita
+        text: "した"
+        reading: "shita"
+        meaning: "pod, dole"
+        kanji: "下"
+      - key: vocab:naka
+        text: "なか"
+        reading: "naka"
+        meaning: "v, vnútri"
+        kanji: "中"
+      - key: vocab:soto
+        text: "そと"
+        reading: "soto"
+        meaning: "vonku"
+        kanji: "外"
+      - key: vocab:mae
+        text: "まえ"
+        reading: "mae"
+        meaning: "pred, vpredu"
+        kanji: "前"
+      - key: vocab:ushiro
+        text: "うしろ"
+        reading: "ushiro"
+        meaning: "za, vzadu"
+        kanji: "後ろ"
+      - key: vocab:tonari
+        text: "となり"
+        reading: "tonari"
+        meaning: "vedľa"
+        kanji: "隣"
+      - key: vocab:migi
+        text: "みぎ"
+        reading: "migi"
+        meaning: "vpravo"
+        kanji: "右"
+      - key: vocab:hidari
+        text: "ひだり"
+        reading: "hidari"
+        meaning: "vľavo"
+        kanji: "左"
+      - key: vocab:chikaku
+        text: "ちかく"
+        reading: "chikaku"
+        meaning: "blízko"
+        kanji: "近く"
+  - id: "counting-things"
+    title: "Počítanie vecí"
+    note: "Japonské číslovky ひとつ, ふたつ… sa používajú na počítanie vecí bez špeciálneho počítadla (do desať)."
+    items:
+      - key: vocab:hitotsu
+        text: "ひとつ"
+        reading: "hitotsu"
+        meaning: "jeden (kus)"
+        kanji: "一つ"
+      - key: vocab:futatsu
+        text: "ふたつ"
+        reading: "futatsu"
+        meaning: "dva (kusy)"
+        kanji: "二つ"
+      - key: vocab:mittsu
+        text: "みっつ"
+        reading: "mittsu"
+        meaning: "tri (kusy)"
+        kanji: "三つ"
+      - key: vocab:yottsu
+        text: "よっつ"
+        reading: "yottsu"
+        meaning: "štyri (kusy)"
+        kanji: "四つ"
+      - key: vocab:itsutsu
+        text: "いつつ"
+        reading: "itsutsu"
+        meaning: "päť (kusov)"
+        kanji: "五つ"
+      - key: vocab:muttsu
+        text: "むっつ"
+        reading: "muttsu"
+        meaning: "šesť (kusov)"
+        kanji: "六つ"
+      - key: vocab:nanatsu
+        text: "ななつ"
+        reading: "nanatsu"
+        meaning: "sedem (kusov)"
+        kanji: "七つ"
+      - key: vocab:yattsu
+        text: "やっつ"
+        reading: "yattsu"
+        meaning: "osem (kusov)"
+        kanji: "八つ"
+      - key: vocab:kokonotsu
+        text: "ここのつ"
+        reading: "kokonotsu"
+        meaning: "deväť (kusov)"
+        kanji: "九つ"
+      - key: vocab:too
+        text: "とお"
+        reading: "tō"
+        meaning: "desať (kusov)"
+        kanji: "十"
+  - id: "counting-people"
+    title: "Ľudia, ceny a veľké čísla"
+    note: "Ľudí rátame ひとり, ふたり a ďalej číslo + にん: さんにん, よにん. Ceny: číslo + えん."
+    items:
+      - key: vocab:hitori
+        text: "ひとり"
+        reading: "hitori"
+        meaning: "jeden človek; sám"
+        kanji: "一人"
+      - key: vocab:futari
+        text: "ふたり"
+        reading: "futari"
+        meaning: "dvaja ľudia"
+        kanji: "二人"
+      - key: vocab:sannin
+        text: "さんにん"
+        reading: "sannin"
+        meaning: "traja ľudia"
+        kanji: "三人"
+      - key: vocab:nannin
+        text: "なんにん"
+        reading: "nannin"
+        meaning: "koľko ľudí"
+        kanji: "何人"
+      - key: vocab:ikutsu
+        text: "いくつ"
+        reading: "ikutsu"
+        meaning: "koľko (kusov)"
+      - key: vocab:ikura
+        text: "いくら"
+        reading: "ikura"
+        meaning: "koľko (stojí)"
+      - key: vocab:hyaku
+        text: "ひゃく"
+        reading: "hyaku"
+        meaning: "sto"
+        kanji: "百"
+      - key: vocab:sen
+        text: "せん"
+        reading: "sen"
+        meaning: "tisíc"
+        kanji: "千"
+      - key: vocab:man
+        text: "まん"
+        reading: "man"
+        meaning: "desaťtisíc"
+        kanji: "万"
+      - key: vocab:en
+        text: "えん"
+        reading: "en"
+        meaning: "jen (mena)"
+        kanji: "円"

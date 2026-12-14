@@ -1,0 +1,193 @@
+# Gramatika N5, 3. časť: prídavné mená, あります/います a počítanie.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-grammar-adjectives
+title: Gramatika N5 – prídavné mená a existencia
+description: Prídavné mená na -い a -な, mať rád, あります/います a počítanie vecí a ľudí.
+level: N5
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "i-adj"
+    title: "Prídavné mená na -い"
+    pattern: "A は ～い です"
+    explanation: "Prídavné meno na -い stojí pred です bez zmeny: おいしい です = je chutné.\n\nです tu iba robí vetu zdvorilou; význam nesie prídavné meno."
+    items:
+      - key: grammar:i-adj-1
+        text: "おちゃ は おいしい です"
+        reading: "ocha wa oishii desu"
+        meaning: "Čaj je chutný."
+      - key: grammar:i-adj-2
+        text: "がっこう は おおきい です"
+        reading: "gakkō wa ōkii desu"
+        meaning: "Škola je veľká."
+      - key: grammar:i-adj-3
+        text: "テレビ は おもしろい です"
+        reading: "terebi wa omoshiroi desu"
+        meaning: "Televízia je zábavná."
+      - key: grammar:i-adj-4
+        text: "せんせい は やさしい です"
+        reading: "sensei wa yasashii desu"
+        meaning: "Učiteľ je milý."
+      - key: grammar:i-adj-5
+        text: "きょう は いそがしい です"
+        reading: "kyō wa isogashii desu"
+        meaning: "Dnes som zaneprázdnený/á."
+  - id: "i-adj-forms"
+    title: "Zápor a minulý čas -い prídavných mien"
+    pattern: "～くない です / ～かった です"
+    explanation: "Pri -い prídavných menách sa mení samotné prídavné meno, です ostáva:\n• zápor: い → くない: おいしい → おいしくない です,\n• minulý čas: い → かった: さむい → さむかった です,\n• zápor v minulom čase: い → くなかった: おもしろくなかった です.\n\nVýnimka: いい (dobrý) → よくない, よかった."
+    items:
+      - key: grammar:i-adj-forms-1
+        text: "パン は おいしくない です"
+        reading: "pan wa oishikunai desu"
+        meaning: "Chlieb nie je chutný."
+      - key: grammar:i-adj-forms-2
+        text: "きのう は さむかった です"
+        reading: "kinō wa samukatta desu"
+        meaning: "Včera bola zima."
+      - key: grammar:i-adj-forms-3
+        text: "しゅうまつ は たのしかった です"
+        reading: "shūmatsu wa tanoshikatta desu"
+        meaning: "Víkend bol príjemný."
+      - key: grammar:i-adj-forms-4
+        text: "ほん は おもしろくなかった です"
+        reading: "hon wa omoshirokunakatta desu"
+        meaning: "Kniha nebola zaujímavá."
+      - key: grammar:i-adj-forms-5
+        text: "きょう は あつくない です"
+        reading: "kyō wa atsukunai desu"
+        meaning: "Dnes nie je horúco."
+  - id: "na-adj"
+    title: "Prídavné mená na -な"
+    pattern: "A は ～ です / ～ じゃ ありません"
+    explanation: "Prídavné mená na -な sa pred です správajú ako podstatné mená: しずか です = je ticho, しずか じゃ ありません = nie je ticho.\n\nNa rozdiel od -い prídavných mien sa samé nemenia."
+    items:
+      - key: grammar:na-adj-1
+        text: "こうえん は しずか です"
+        reading: "kōen wa shizuka desu"
+        meaning: "Park je tichý."
+      - key: grammar:na-adj-2
+        text: "まち は にぎやか です"
+        reading: "machi wa nigiyaka desu"
+        meaning: "Mesto je rušné."
+      - key: grammar:na-adj-3
+        text: "へや は きれい じゃ ありません"
+        reading: "heya wa kirei ja arimasen"
+        meaning: "Izba nie je čistá."
+      - key: grammar:na-adj-4
+        text: "たなかさん は げんき です"
+        reading: "Tanaka-san wa genki desu"
+        meaning: "Tanaka je v poriadku."
+      - key: grammar:na-adj-5
+        text: "わたし は ひま じゃ ありません"
+        reading: "watashi wa hima ja arimasen"
+        meaning: "Nemám čas."
+  - id: "adj-noun"
+    title: "Prídavné meno pred podstatným menom"
+    pattern: "～い N / ～ な N"
+    explanation: "Pred podstatným menom stojí -い prídavné meno priamo: おおきい いえ = veľký dom.\n\n-な prídavné meno potrebuje な: しずか な へや = tichá izba."
+    items:
+      - key: grammar:adj-noun-1
+        text: "おおきい いえ です"
+        reading: "ōkii ie desu"
+        meaning: "Je to veľký dom."
+      - key: grammar:adj-noun-2
+        text: "しずか な へや です"
+        reading: "shizuka na heya desu"
+        meaning: "Je to tichá izba."
+      - key: grammar:adj-noun-3
+        text: "あたらしい くるま を かいます"
+        reading: "atarashii kuruma o kaimasu"
+        meaning: "Kúpim nové auto."
+      - key: grammar:adj-noun-4
+        text: "きれい な はな です"
+        reading: "kirei na hana desu"
+        meaning: "Je to pekný kvet."
+      - key: grammar:adj-noun-5
+        text: "おもしろい ほん を よみます"
+        reading: "omoshiroi hon o yomimasu"
+        meaning: "Čítam zaujímavú knihu."
+  - id: "suki"
+    title: "Mať rád a vedieť"
+    pattern: "A は B が すき です"
+    explanation: "すき (mať rád), きらい (nemať rád), じょうず (byť šikovný), へた (byť nešikovný) sú -な prídavné mená. To, čo mám rád, sa označí časticou が: ねこ が すき です = mám rád mačky."
+    items:
+      - key: grammar:suki-1
+        text: "わたし は ねこ が すき です"
+        reading: "watashi wa neko ga suki desu"
+        meaning: "Mám rád/rada mačky."
+      - key: grammar:suki-2
+        text: "さかな が きらい です"
+        reading: "sakana ga kirai desu"
+        meaning: "Nemám rád/rada ryby."
+      - key: grammar:suki-3
+        text: "ともだち は りょうり が じょうず です"
+        reading: "tomodachi wa ryōri ga jōzu desu"
+        meaning: "Kamarát je šikovný vo varení."
+      - key: grammar:suki-4
+        text: "わたし は にく が すき じゃ ありません"
+        reading: "watashi wa niku ga suki ja arimasen"
+        meaning: "Nemám rád/rada mäso."
+      - key: grammar:suki-5
+        text: "なに が すき です か"
+        reading: "nani ga suki desu ka"
+        meaning: "Čo máš rád/rada?"
+  - id: "arimasu-imasu"
+    title: "Je, nachádza sa: あります / います"
+    pattern: "(miesto に) A が あります / います"
+    explanation: "Nové slovesá: あります = je, nachádza sa (veci, rastliny), います = je, nachádza sa (ľudia a zvieratá).\n\nMiesto sa označí に a to, čo tam je, が: へや に テレビ が あります = v izbe je televízor.\n\nPoloha cez の: つくえ の うえ に = na stole."
+    items:
+      - key: grammar:arimasu-imasu-1
+        text: "へや に テレビ が あります"
+        reading: "heya ni terebi ga arimasu"
+        meaning: "V izbe je televízor."
+      - key: grammar:arimasu-imasu-2
+        text: "こうえん に いぬ が います"
+        reading: "kōen ni inu ga imasu"
+        meaning: "V parku je pes."
+      - key: grammar:arimasu-imasu-3
+        text: "つくえ の うえ に ほん が あります"
+        reading: "tsukue no ue ni hon ga arimasu"
+        meaning: "Na stole je kniha."
+      - key: grammar:arimasu-imasu-4
+        text: "いえ の まえ に くるま が あります"
+        reading: "ie no mae ni kuruma ga arimasu"
+        meaning: "Pred domom je auto."
+      - key: grammar:arimasu-imasu-5
+        text: "ねこ は いす の した に います"
+        reading: "neko wa isu no shita ni imasu"
+        meaning: "Mačka je pod stoličkou."
+      - key: grammar:arimasu-imasu-6
+        text: "あそこ に せんせい が います"
+        reading: "asoko ni sensei ga imasu"
+        meaning: "Tamto je učiteľ."
+  - id: "counting"
+    title: "Počítanie a ceny"
+    pattern: "A が ～つ あります / ～にん います"
+    explanation: "Počet stojí za časticou, priamo pred slovesom: りんご が みっつ あります = sú tri jablká.\n\nCena: N は ～えん です. Otázky: いくつ (koľko kusov), なんにん (koľko ľudí), いくら (koľko stojí)."
+    items:
+      - key: grammar:counting-1
+        text: "りんご が みっつ あります"
+        reading: "ringo ga mittsu arimasu"
+        meaning: "Sú tu tri jablká."
+      - key: grammar:counting-2
+        text: "たまご を ふたつ かいます"
+        reading: "tamago o futatsu kaimasu"
+        meaning: "Kúpim dve vajcia."
+      - key: grammar:counting-3
+        text: "こども が ふたり います"
+        reading: "kodomo ga futari imasu"
+        meaning: "Sú tu dve deti."
+      - key: grammar:counting-4
+        text: "いす が いくつ あります か"
+        reading: "isu ga ikutsu arimasu ka"
+        meaning: "Koľko je stoličiek?"
+      - key: grammar:counting-5
+        text: "コーヒー は いくら です か"
+        reading: "kōhī wa ikura desu ka"
+        meaning: "Koľko stojí káva?"
+      - key: grammar:counting-6
+        text: "パン は ひゃくえん です"
+        reading: "pan wa hyakuen desu"
+        meaning: "Chlieb stojí sto jenov."

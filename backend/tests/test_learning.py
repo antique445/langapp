@@ -163,6 +163,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-grammar",
         "n5-everyday",
         "n5-grammar-verbs",
+        "n5-describing",
+        "n5-grammar-adjectives",
         "kanji-n5",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
@@ -193,3 +195,24 @@ def test_kanji_distractors_skip_characters_from_heard_word():
     sen = language.items["kanji:先"].item  # počúvanie: 先生
     for _ in range(30):
         assert "生" not in [other.text for other in learning.distractors(language, sen)]
+
+
+def test_third_batch_of_vocabulary_and_grammar():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    describing = language.decks["n5-describing"]
+    assert sum(len(g.items) for g in describing.groups) == 60
+    assert language.items["vocab:kirei"].item.kanji == "綺麗"
+    assert language.items["vocab:too"].item.text == "とお"
+    grammar = language.decks["n5-grammar-adjectives"]
+    assert [g.id for g in grammar.groups] == [
+        "i-adj",
+        "i-adj-forms",
+        "na-adj",
+        "adj-noun",
+        "suki",
+        "arimasu-imasu",
+        "counting",
+    ]
+    item = language.items["grammar:arimasu-imasu-3"].item
+    assert item.text.split() == ["つくえ", "の", "うえ", "に", "ほん", "が", "あります"]
+    assert item.spoken_text() == "つくえのうえにほんがあります"
