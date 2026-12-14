@@ -9,6 +9,7 @@ const item = (text: string, reading: string, skills: Item['skills'] = ['reading'
 	kind: 'characters',
 	meaning: null,
 	kanji: null,
+	kana: null,
 	onyomi: [],
 	kunyomi: [],
 	note: null,

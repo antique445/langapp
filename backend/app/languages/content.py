@@ -40,6 +40,9 @@ class Item(BaseModel):
     reading: str = Field(description="Výslovnosť v latinke, napr. 'a'.")
     meaning: str | None = Field(default=None, description="Význam v jazyku rozhrania (slovíčka).")
     kanji: str | None = Field(default=None, description="Bežný zápis s kanji, ak existuje.")
+    kana: str | None = Field(
+        default=None, description="Slovo zapísané kanji: jeho čítanie kanou (napr. 山 → やま)."
+    )
     onyomi: list[str] = Field(default=[], description="Kanji: čínske čítania (katakanou).")
     kunyomi: list[str] = Field(
         default=[], description="Kanji: japonské čítania (hiraganou, okurigana v zátvorke)."

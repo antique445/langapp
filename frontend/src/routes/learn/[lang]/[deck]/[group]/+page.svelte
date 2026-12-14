@@ -130,7 +130,8 @@
 							</dl>
 							<p class="muted">{item.reading}</p>
 						{:else}
-							<p class="reading">{item.reading}</p>
+							{#if item.kana}<p class="reading" {lang}>{item.kana}</p>{/if}
+							<p class={item.kana ? 'muted' : 'reading'}>{item.reading}</p>
 							{#if item.meaning}
 								<p class="meaning">{item.meaning}</p>
 							{/if}

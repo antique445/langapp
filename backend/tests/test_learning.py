@@ -169,6 +169,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-grammar-adjectives",
         "n5-texts",
         "kanji-n5",
+        "n5-kanji-words",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -246,3 +247,21 @@ def test_question_answer_must_be_an_option():
 
     with pytest.raises(ValidationError):
         Question(question="?", options=["a", "b"], answer="c")
+
+
+def test_kanji_written_words():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["n5-kanji-words"]
+    items = [item for group in deck.groups for item in group.items]
+    assert len(items) == 89
+    # Každé slovo je známe z kany: rovnaké čítanie aj význam ako pôvodné slovíčko.
+    for item in items:
+        original = language.items["vocab:" + item.key.split(":", 1)[1]].item
+        assert (item.kana, item.reading, item.meaning) == (
+            original.text,
+            original.reading,
+            original.meaning,
+        )
+        assert len(item.char_strokes) == len(item.text)
+    yama = language.items["kword:yama"].item
+    assert (yama.text, yama.kana) == ("山", "やま")

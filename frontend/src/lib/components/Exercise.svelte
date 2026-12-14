@@ -9,6 +9,10 @@
 	- reading:   vidíš slovo/vetu, vyberáš význam,
 	- listening: počuješ slovo/vetu, vyberáš význam,
 	- writing:   slovo píšeš kanou znak po znaku, vetu skladáš z dielikov.
+	Slovíčka zapísané kanji (majú `kana`):
+	- reading:   vidíš slovo (山), vyberáš čítanie kanou (やま),
+	- listening: počuješ slovo, vyberáš jeho zápis,
+	- writing:   vidíš význam a čítanie, píšeš slovo s kanji.
 	Kanji:
 	- reading:   vidíš kanji, vyberáš význam,
 	- listening: počuješ slovo z príkladu (山 → やま), vyberáš kanji, ktoré obsahuje,
@@ -53,18 +57,26 @@
 	const isKanji = $derived(item.kind === 'kanji');
 	const isSentence = $derived(item.kind === 'sentences' || item.kind === 'texts');
 	const isWord = $derived(item.kind === 'words' || isSentence);
+	const isKanjiWord = $derived(item.kind === 'words' && !!item.kana);
+	const readingLabel = $derived(item.kana ? `${item.kana}, ${item.reading}` : item.reading);
 	const shown = $derived(displayText(item));
 	const spoken = $derived(spokenText(item));
 	const heard = $derived(isKanji ? item.examples[0] : undefined);
 	const readings = $derived([...item.onyomi, ...item.kunyomi].join('、'));
 	const answerField = $derived(
-		isWord || (isKanji && skill === 'reading')
-			? 'meaning'
-			: skill === 'reading'
-				? 'reading'
+		isKanjiWord
+			? skill === 'reading'
+				? 'kana'
 				: skill === 'listening'
 					? 'text'
 					: null
+			: isWord || (isKanji && skill === 'reading')
+				? 'meaning'
+				: skill === 'reading'
+					? 'reading'
+					: skill === 'listening'
+						? 'text'
+						: null
 	);
 	const options = $derived(
 		answerField
@@ -97,28 +109,37 @@
 		<p class="prompt">
 			{isSentence
 				? t('exercise.sentenceMeaning')
-				: isWord
-					? t('exercise.meaning')
-					: isKanji
-						? t('exercise.kanjiMeaning')
-						: t('exercise.reading')}
+				: isKanjiWord
+					? t('exercise.kanjiWordReading')
+					: isWord
+						? t('exercise.meaning')
+						: isKanji
+							? t('exercise.kanjiMeaning')
+							: t('exercise.reading')}
 		</p>
 		<p class="character" class:word={isWord} class:sentence={isSentence} {lang}>{shown}</p>
-		<Choice {options} correct={correctOption} onanswer={(ok: boolean) => finish(ok)} />
+		<Choice
+			{options}
+			correct={correctOption}
+			lang={isKanjiWord ? lang : undefined}
+			onanswer={(ok: boolean) => finish(ok)}
+		/>
 	{:else if skill === 'listening'}
 		<p class="prompt">
-			{isWord
-				? t('exercise.listeningMeaning')
-				: isKanji
-					? t('exercise.kanjiListening')
-					: t('exercise.listening')}
+			{isKanjiWord
+				? t('exercise.kanjiWordListening')
+				: isWord
+					? t('exercise.listeningMeaning')
+					: isKanji
+						? t('exercise.kanjiListening')
+						: t('exercise.listening')}
 		</p>
 		<p><SpeakButton text={spoken} {locale} label={t('exercise.play')} /></p>
 		<Choice
 			{options}
 			correct={correctOption}
-			lang={isWord ? undefined : lang}
-			large={!isWord}
+			lang={isWord && !isKanjiWord ? undefined : lang}
+			large={!isWord || isKanjiWord}
 			onanswer={(ok: boolean) => finish(ok)}
 		/>
 	{:else if skill === 'writing'}
@@ -127,11 +148,13 @@
 			<SentenceBuilder text={item.text} {lang} ondone={(ok: boolean) => finish(ok, ok ? 0 : 3)} />
 		{:else}
 			<p class="prompt">
-				{isWord
-					? t('exercise.writeWord', { meaning: item.meaning ?? '' })
-					: isKanji
-						? t('exercise.kanjiWriting', { meaning: item.meaning ?? '' })
-						: t('exercise.writing', { reading: item.reading })}
+				{isKanjiWord
+					? t('exercise.kanjiWordWriting', { meaning: item.meaning ?? '', kana: item.kana ?? '' })
+					: isWord
+						? t('exercise.writeWord', { meaning: item.meaning ?? '' })
+						: isKanji
+							? t('exercise.kanjiWriting', { meaning: item.meaning ?? '' })
+							: t('exercise.writing', { reading: item.reading })}
 			</p>
 			{#if isKanji}<p class="readings" {lang}>{readings}</p>{/if}
 			<p><SpeakButton text={spoken} {locale} /></p>
@@ -156,11 +179,11 @@
 					})}
 				{:else if correct}
 					{t('exercise.correct')}
-					{#if isWord}<span {lang}>{shown}</span> ({item.reading}) = {item.meaning}{/if}
+					{#if isWord}<span {lang}>{shown}</span> ({readingLabel}) = {item.meaning}{/if}
 				{:else if isWord}
 					{t('exercise.wrongWord', {
 						text: shown,
-						reading: item.reading,
+						reading: readingLabel,
 						meaning: item.meaning ?? ''
 					})}
 				{:else}
