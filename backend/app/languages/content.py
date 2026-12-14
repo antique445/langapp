@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Literal
 
 import yaml
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 from app.models.review import Skill
 
@@ -26,8 +26,10 @@ class Example(BaseModel):
 # - words: slovíčka (čítanie a počúvanie = význam, písanie = slovo znak po znaku),
 # - sentences: vety (čítanie a počúvanie = význam, písanie = skladanie vety z dielikov),
 # - kanji: znaky s významom (čítanie = význam, počúvanie = slovo z príkladu → znak,
-#   písanie = znak podľa významu).
-Kind = Literal["characters", "words", "sentences", "kanji"]
+#   písanie = znak podľa významu),
+# - texts: krátke texty na čítanie; skupina = jeden text, položky = jeho vety
+#   (opakujú sa ako vety: čítanie a počúvanie = význam), k textu patria otázky.
+Kind = Literal["characters", "words", "sentences", "kanji", "texts"]
 
 
 class Item(BaseModel):
@@ -62,9 +64,23 @@ class Item(BaseModel):
         """
         if self.kind == "kanji" and self.examples:
             return self.examples[0].text
-        if self.kind == "sentences":
+        if self.kind in ("sentences", "texts"):
             return "".join(self.text.split())
         return self.text
+
+
+class Question(BaseModel):
+    """Otázka na porozumenie textu s výberom z možností."""
+
+    question: str
+    options: list[str]
+    answer: str = Field(description="Správna možnosť (musí byť medzi `options`).")
+
+    @model_validator(mode="after")
+    def answer_is_option(self) -> "Question":
+        if self.answer not in self.options:
+            raise ValueError(f"Odpoveď '{self.answer}' nie je medzi možnosťami otázky.")
+        return self
 
 
 class Group(BaseModel):
@@ -77,6 +93,10 @@ class Group(BaseModel):
     explanation: str | None = Field(
         default=None, description="Vysvetlenie (gramatika); odseky oddelené prázdnym riadkom."
     )
+    glossary: list[Example] = Field(
+        default=[], description="Texty: nové slová, ktoré ešte neboli v slovíčkach."
+    )
+    questions: list[Question] = Field(default=[], description="Texty: otázky na porozumenie.")
     items: list[Item]
 
 
@@ -124,7 +144,7 @@ def attach_char_strokes(deck: Deck, strokes: dict[str, list[str]]) -> None:
     """Položkám na písanie doplní ťahy po znakoch; chýbajúci znak je chyba obsahu."""
     for group in deck.groups:
         for item in group.items:
-            if Skill.WRITING not in item.skills or item.kind == "sentences":
+            if Skill.WRITING not in item.skills or item.kind in ("sentences", "texts"):
                 continue  # vety sa „píšu“ skladaním z dielikov, nie ťahmi
             chars = [char for char in item.text if not char.isspace()]
             missing = [char for char in chars if char not in strokes]

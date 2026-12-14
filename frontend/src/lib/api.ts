@@ -73,8 +73,8 @@ export interface Item {
 	key: string;
 	text: string;
 	reading: string;
-	/** Druh obsahu: znaky, slová, vety alebo kanji (určuje typ cvičení). */
-	kind: 'characters' | 'words' | 'sentences' | 'kanji';
+	/** Druh obsahu: znaky, slová, vety, kanji alebo vety textu (určuje typ cvičení). */
+	kind: 'characters' | 'words' | 'sentences' | 'kanji' | 'texts';
 	/** Význam (pri slovíčkach a vetách); pri znakoch kany chýba. */
 	meaning: string | null;
 	/** Bežný zápis s kanji, ak existuje. */
@@ -100,7 +100,17 @@ export interface Group {
 	pattern: string | null;
 	/** Vysvetlenie gramatiky; odseky oddelené prázdnym riadkom. */
 	explanation: string | null;
+	/** Texty: nové slová, ktoré ešte neboli v slovíčkach. */
+	glossary: Example[];
+	/** Texty: otázky na porozumenie. */
+	questions: Question[];
 	items: Item[];
+}
+
+export interface Question {
+	question: string;
+	options: string[];
+	answer: string;
 }
 
 export interface GroupSummary {

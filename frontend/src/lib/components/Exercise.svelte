@@ -51,8 +51,8 @@
 	let correct = $state(false);
 
 	const isKanji = $derived(item.kind === 'kanji');
-	const isWord = $derived(item.kind === 'words' || item.kind === 'sentences');
-	const isSentence = $derived(item.kind === 'sentences');
+	const isSentence = $derived(item.kind === 'sentences' || item.kind === 'texts');
+	const isWord = $derived(item.kind === 'words' || isSentence);
 	const shown = $derived(displayText(item));
 	const spoken = $derived(spokenText(item));
 	const heard = $derived(isKanji ? item.examples[0] : undefined);

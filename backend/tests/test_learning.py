@@ -1,3 +1,5 @@
+import pytest
+
 from app.core.config import get_settings
 from app.languages import LanguageRegistry
 from app.models import ReviewCard
@@ -165,6 +167,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-grammar-verbs",
         "n5-describing",
         "n5-grammar-adjectives",
+        "n5-texts",
         "kanji-n5",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
@@ -216,3 +219,30 @@ def test_third_batch_of_vocabulary_and_grammar():
     item = language.items["grammar:arimasu-imasu-3"].item
     assert item.text.split() == ["つくえ", "の", "うえ", "に", "ほん", "が", "あります"]
     assert item.spoken_text() == "つくえのうえにほんがあります"
+
+
+def test_reading_texts(logged_in):
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    texts = language.decks["n5-texts"]
+    assert texts.kind == "texts" and len(texts.groups) == 6
+    for group in texts.groups:
+        assert group.questions and all(q.answer in q.options for q in group.questions)
+        assert all(item.kind == "texts" and not item.char_strokes for item in group.items)
+    shop = language.items["text:shop-1"].item
+    assert shop.note == "Zákazník"
+    assert shop.spoken_text() == "すみません、りんごはいくらですか。"
+
+    group = logged_in.get("/api/languages/ja/decks/n5-texts/groups/shop").json()
+    assert group["questions"][0]["answer"] == "100 jenov"
+    assert group["glossary"][0]["text"] == "じゃ"
+    decks = {deck["id"]: deck for deck in logged_in.get("/api/languages/ja/decks").json()}
+    assert decks["n5-texts"]["groups"][0]["preview"] == "わたしはがくせいです。"
+
+
+def test_question_answer_must_be_an_option():
+    from pydantic import ValidationError
+
+    from app.languages.content import Question
+
+    with pytest.raises(ValidationError):
+        Question(question="?", options=["a", "b"], answer="c")
