@@ -4,6 +4,7 @@ id: n5-basics
 title: Slovíčka N5 – základy
 description: Prvých 90 slov a fráz zoradených podľa tém. Slová sa čítajú, počúvajú a píšu kanou.
 level: N5
+kind: words
 skills: [reading, listening, writing]
 groups:
   - id: greetings

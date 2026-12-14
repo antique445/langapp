@@ -1,0 +1,131 @@
+# Prvá gramatika N5: vety so slovami, ktoré už poznáš zo slovíčok.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-grammar
+title: Gramatika N5 – prvé vety
+description: Základné vetné vzory so slovesom byť, zápor, otázka, privlastnenie a „aj“.
+level: N5
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "desu"
+    title: "A は B です – „A je B“"
+    pattern: "A は B です"
+    explanation: "は (číta sa „wa“) označuje tému vety: to, o čom hovoríme. です na konci je zdvorilé „je / som / sú“.\n\nです sa nemení podľa osoby ani čísla: わたし は がくせい です = som študent, たなかさん は がくせい です = Tanaka je študent.\n\nNové slová: これ = toto, ここ = tu. Za meno sa pridáva さん (pán, pani); o sebe ho nikdy nepoužívaš."
+    items:
+      - key: grammar:desu-1
+        text: "わたし は がくせい です"
+        reading: "watashi wa gakusei desu"
+        meaning: "Som študent."
+      - key: grammar:desu-2
+        text: "わたし は せんせい です"
+        reading: "watashi wa sensei desu"
+        meaning: "Som učiteľ."
+      - key: grammar:desu-3
+        text: "たなかさん は ともだち です"
+        reading: "Tanaka-san wa tomodachi desu"
+        meaning: "Tanaka je (môj) kamarát."
+      - key: grammar:desu-4
+        text: "これ は ほん です"
+        reading: "kore wa hon desu"
+        meaning: "Toto je kniha."
+      - key: grammar:desu-5
+        text: "ここ は えき です"
+        reading: "koko wa eki desu"
+        meaning: "Tu je stanica."
+      - key: grammar:desu-6
+        text: "きょう は さむい です"
+        reading: "kyō wa samui desu"
+        meaning: "Dnes je zima."
+  - id: "ja-arimasen"
+    title: "A は B じゃ ありません – zápor"
+    pattern: "A は B じゃ ありません"
+    explanation: "Zápor od です je じゃ ありません: „nie je / nie som“.\n\nV písanej a formálnej reči sa používa aj では ありません (číta sa „dewa arimasen“); znamená to isté."
+    items:
+      - key: grammar:ja-arimasen-1
+        text: "わたし は せんせい じゃ ありません"
+        reading: "watashi wa sensei ja arimasen"
+        meaning: "Nie som učiteľ."
+      - key: grammar:ja-arimasen-2
+        text: "これ は コーヒー じゃ ありません"
+        reading: "kore wa kōhī ja arimasen"
+        meaning: "Toto nie je káva."
+      - key: grammar:ja-arimasen-3
+        text: "ここ は びょういん じゃ ありません"
+        reading: "koko wa byōin ja arimasen"
+        meaning: "Tu nie je nemocnica."
+      - key: grammar:ja-arimasen-4
+        text: "たなかさん は がくせい じゃ ありません"
+        reading: "Tanaka-san wa gakusei ja arimasen"
+        meaning: "Tanaka nie je študent."
+  - id: "ka"
+    title: "Otázka s か"
+    pattern: "A は B です か"
+    explanation: "Otázku vytvoríš pridaním か na koniec vety. Slovosled sa nemení a otáznik sa v japončine bežne nepíše.\n\nOdpoveď: はい、そう です = áno, je to tak; いいえ、ちがいます = nie, nie je to tak. どこ znamená „kde“."
+    items:
+      - key: grammar:ka-1
+        text: "これ は みず です か"
+        reading: "kore wa mizu desu ka"
+        meaning: "Je toto voda?"
+      - key: grammar:ka-2
+        text: "たなかさん は せんせい です か"
+        reading: "Tanaka-san wa sensei desu ka"
+        meaning: "Je Tanaka učiteľ?"
+      - key: grammar:ka-3
+        text: "はい、 そう です"
+        reading: "hai, sō desu"
+        meaning: "Áno, je to tak."
+      - key: grammar:ka-4
+        text: "いいえ、 ちがいます"
+        reading: "iie, chigaimasu"
+        meaning: "Nie, nie je to tak."
+      - key: grammar:ka-5
+        text: "トイレ は どこ です か"
+        reading: "toire wa doko desu ka"
+        meaning: "Kde je toaleta?"
+  - id: "no"
+    title: "Privlastnenie s の"
+    pattern: "A の B"
+    explanation: "の spája dve podstatné mená: A の B = B, ktoré patrí k A alebo je z A.\n\nわたし の ほん = moja kniha, にほん の くるま = japonské auto (auto z Japonska). Poradie je opačné ako v slovenčine: najprv vlastník, potom vec."
+    items:
+      - key: grammar:no-1
+        text: "わたし の ほん です"
+        reading: "watashi no hon desu"
+        meaning: "To je moja kniha."
+      - key: grammar:no-2
+        text: "これ は わたし の かばん です"
+        reading: "kore wa watashi no kaban desu"
+        meaning: "Toto je moja taška."
+      - key: grammar:no-3
+        text: "たなかさん の くるま です"
+        reading: "Tanaka-san no kuruma desu"
+        meaning: "To je Tanakovo auto."
+      - key: grammar:no-4
+        text: "にほん の くるま です"
+        reading: "nihon no kuruma desu"
+        meaning: "To je japonské auto."
+      - key: grammar:no-5
+        text: "せんせい の でんわ です か"
+        reading: "sensei no denwa desu ka"
+        meaning: "Je to učiteľov telefón?"
+  - id: "mo"
+    title: "„Aj“ s も"
+    pattern: "A も B です"
+    explanation: "も znamená „aj“. Nahrádza は: わたし は がくせい です → わたし も がくせい です = aj ja som študent."
+    items:
+      - key: grammar:mo-1
+        text: "わたし も がくせい です"
+        reading: "watashi mo gakusei desu"
+        meaning: "Aj ja som študent."
+      - key: grammar:mo-2
+        text: "これ も ほん です"
+        reading: "kore mo hon desu"
+        meaning: "Aj toto je kniha."
+      - key: grammar:mo-3
+        text: "たなかさん も せんせい です か"
+        reading: "Tanaka-san mo sensei desu ka"
+        meaning: "Je aj Tanaka učiteľ?"
+      - key: grammar:mo-4
+        text: "ここ も えき です"
+        reading: "koko mo eki desu"
+        meaning: "Aj tu je stanica."

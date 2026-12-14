@@ -7,6 +7,7 @@ Formát je spoločný pre všetky jazyky; jazykovo špecifické sú len dáta.
 
 import json
 from pathlib import Path
+from typing import Literal
 
 import yaml
 from pydantic import BaseModel, Field
@@ -20,9 +21,18 @@ class Example(BaseModel):
     meaning: str
 
 
+# Druh obsahu balíčka určuje typ cvičení:
+# - characters: znaky (čítanie = výslovnosť, písanie = znak),
+# - words: slovíčka (čítanie a počúvanie = význam, písanie = slovo znak po znaku),
+# - sentences: vety (čítanie a počúvanie = význam, písanie = skladanie vety z dielikov).
+Kind = Literal["characters", "words", "sentences"]
+
+
 class Item(BaseModel):
     key: str = Field(description="Trvalý identifikátor, napr. 'hiragana:a'. Viaže sa naň pokrok.")
-    text: str = Field(description="Ako sa položka píše, napr. 'あ'.")
+    text: str = Field(
+        description="Ako sa položka píše, napr. 'あ'. Vo vetách oddeľujú medzery dieliky."
+    )
     reading: str = Field(description="Výslovnosť v latinke, napr. 'a'.")
     meaning: str | None = Field(default=None, description="Význam v jazyku rozhrania (slovíčka).")
     kanji: str | None = Field(default=None, description="Bežný zápis s kanji, ak existuje.")
@@ -32,6 +42,7 @@ class Item(BaseModel):
         default=[], description="Precvičované zručnosti; prázdne = podľa balíčka."
     )
     strokes: list[str] = Field(default=[], description="SVG cesty ťahov v poradí písania.")
+    kind: Kind = Field(default="characters", description="Preberá sa z balíčka.")
     char_strokes: list[list[str]] = Field(
         default=[],
         description="Ťahy po znakoch na písanie celej položky (doplní sa pri načítaní jazyka).",
@@ -44,6 +55,10 @@ class Group(BaseModel):
     id: str
     title: str
     note: str | None = None
+    pattern: str | None = Field(default=None, description="Gramatický vzor, napr. 'A は B です'.")
+    explanation: str | None = Field(
+        default=None, description="Vysvetlenie (gramatika); odseky oddelené prázdnym riadkom."
+    )
     items: list[Item]
 
 
@@ -52,6 +67,7 @@ class Deck(BaseModel):
     title: str
     description: str = ""
     level: str | None = None
+    kind: Kind = "characters"
     skills: list[Skill]
     strokes: str | None = Field(default=None, description="JSON súbor s ťahmi (voliteľné).")
     extra_strokes: str = Field(
@@ -81,6 +97,7 @@ def load_deck(path: Path) -> tuple[Deck, dict[str, list[str]]]:
                 raise ValueError(f"{path}: duplicitný kľúč položky '{item.key}'")
             keys.add(item.key)
             item.skills = item.skills or list(deck.skills)
+            item.kind = deck.kind
             item.strokes = item.strokes or strokes.get(item.text, [])
     return deck, strokes
 
@@ -89,8 +106,8 @@ def attach_char_strokes(deck: Deck, strokes: dict[str, list[str]]) -> None:
     """Položkám na písanie doplní ťahy po znakoch; chýbajúci znak je chyba obsahu."""
     for group in deck.groups:
         for item in group.items:
-            if Skill.WRITING not in item.skills:
-                continue
+            if Skill.WRITING not in item.skills or item.kind == "sentences":
+                continue  # vety sa „píšu“ skladaním z dielikov, nie ťahmi
             chars = [char for char in item.text if not char.isspace()]
             missing = [char for char in chars if char not in strokes]
             if missing:

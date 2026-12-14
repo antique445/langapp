@@ -139,7 +139,7 @@ def test_vocabulary_content(logged_in):
     assert "writing" not in language.items["vocab:arigato"].item.skills
 
     decks = logged_in.get("/api/languages/ja/decks").json()
-    assert [deck["id"] for deck in decks] == ["hiragana", "katakana", "n5-basics"]
+    assert [deck["id"] for deck in decks][:3] == ["hiragana", "katakana", "n5-basics"]
     assert decks[2]["groups"][1]["preview"] == "わたし、ひと、ともだち…"
 
 
@@ -149,3 +149,21 @@ def test_vocabulary_due_card_has_meaning(logged_in, db):
     card = logged_in.get("/api/reviews/due?language=ja&limit=1").json()[0]
     assert card["item"]["meaning"]
     assert all(d["meaning"] for d in card["distractors"])
+
+
+def test_grammar_content(logged_in):
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["n5-grammar"]
+    assert [group.id for group in deck.groups] == ["desu", "ja-arimasen", "ka", "no", "mo"]
+    sentence = language.items["grammar:desu-1"].item
+    assert sentence.kind == "sentences"
+    assert sentence.text.split() == ["わたし", "は", "がくせい", "です"]
+    assert sentence.char_strokes == []  # vety sa skladajú z dielikov, nepíšu sa ťahmi
+    assert language.items["vocab:kohi"].item.kind == "words"
+    assert language.items["hiragana:a"].item.kind == "characters"
+
+    decks = {deck["id"]: deck for deck in logged_in.get("/api/languages/ja/decks").json()}
+    assert decks["n5-grammar"]["groups"][0]["preview"] == "A は B です"
+    group = logged_in.get("/api/languages/ja/decks/n5-grammar/groups/desu").json()
+    assert group["pattern"] == "A は B です"
+    assert "\n\n" in group["explanation"]
