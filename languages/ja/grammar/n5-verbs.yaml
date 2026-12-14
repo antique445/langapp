@@ -1,0 +1,135 @@
+# Gramatika N5, 2. časť: slovesá v zdvorilom tvare a častice を, に, へ, で.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-grammar-verbs
+title: Gramatika N5 – slovesá a častice
+description: Zdvorilý tvar slovies (～ます), zápor a minulý čas, predmet を, smer に/へ a miesto で.
+level: N5
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "masu"
+    title: "Slovesá v tvare ～ます"
+    pattern: "(A は) … ～ます"
+    explanation: "Zdvorilý tvar slovesa sa končí na ます. Znamená prítomný aj budúci čas: たべます = jem / budem jesť. Podmet sa často vynecháva, keď je jasný.\n\nAko ho vytvoriť zo slovníkového tvaru:\n• slovesá na -iru/-eru (たべる, みる, おきる, ねる): る odpadne → たべます, みます, おきます, ねます,\n• ostatné slovesá: posledné -u sa zmení na -i → のむ → のみます, いく → いきます, かう → かいます, まつ → まちます, かえる → かえります (výnimka: -eru, ale správa sa ako táto skupina),\n• nepravidelné: する → します, くる → きます."
+    items:
+      - key: grammar:masu-1
+        text: "まいにち べんきょうします"
+        reading: "mainichi benkyō shimasu"
+        meaning: "Každý deň sa učím."
+      - key: grammar:masu-2
+        text: "わたし は ねます"
+        reading: "watashi wa nemasu"
+        meaning: "Idem spať."
+      - key: grammar:masu-3
+        text: "たなかさん は はたらきます"
+        reading: "Tanaka-san wa hatarakimasu"
+        meaning: "Tanaka pracuje."
+      - key: grammar:masu-4
+        text: "あした きます"
+        reading: "ashita kimasu"
+        meaning: "Zajtra prídem."
+      - key: grammar:masu-5
+        text: "わたし は かえります"
+        reading: "watashi wa kaerimasu"
+        meaning: "Idem domov."
+  - id: "wo"
+    title: "Predmet s を"
+    pattern: "A を ～ます"
+    explanation: "を (číta sa „o“) označuje predmet deja, čo jem, pijem, čítam, kupujem: パン を たべます = jem chlieb.\n\nSloveso je v japončine vždy na konci vety."
+    items:
+      - key: grammar:wo-1
+        text: "みず を のみます"
+        reading: "mizu o nomimasu"
+        meaning: "Pijem vodu."
+      - key: grammar:wo-2
+        text: "パン を たべます"
+        reading: "pan o tabemasu"
+        meaning: "Jem chlieb."
+      - key: grammar:wo-3
+        text: "ほん を よみます"
+        reading: "hon o yomimasu"
+        meaning: "Čítam knihu."
+      - key: grammar:wo-4
+        text: "テレビ を みます"
+        reading: "terebi o mimasu"
+        meaning: "Pozerám televíziu."
+      - key: grammar:wo-5
+        text: "りんご を かいます"
+        reading: "ringo o kaimasu"
+        meaning: "Kupujem jablko."
+  - id: "masen-mashita"
+    title: "Zápor a minulý čas"
+    pattern: "～ません / ～ました / ～ませんでした"
+    explanation: "Od tvaru ～ます sa jednoducho tvoria ďalšie tvary:\n• ～ません = zápor: のみません = nepijem,\n• ～ました = minulý čas: のみました = pil som,\n• ～ませんでした = zápor v minulom čase: のみませんでした = nepil som.\n\nきのう = včera, takže sloveso za ním je v minulom čase."
+    items:
+      - key: grammar:masen-mashita-1
+        text: "コーヒー を のみません"
+        reading: "kōhī o nomimasen"
+        meaning: "Nepijem kávu."
+      - key: grammar:masen-mashita-2
+        text: "きのう ほん を よみました"
+        reading: "kinō hon o yomimashita"
+        meaning: "Včera som čítal(a) knihu."
+      - key: grammar:masen-mashita-3
+        text: "きのう テレビ を みませんでした"
+        reading: "kinō terebi o mimasen deshita"
+        meaning: "Včera som nepozeral(a) televíziu."
+      - key: grammar:masen-mashita-4
+        text: "あさごはん を たべました か"
+        reading: "asagohan o tabemashita ka"
+        meaning: "Raňajkoval(a) si?"
+      - key: grammar:masen-mashita-5
+        text: "いいえ、 たべませんでした"
+        reading: "iie, tabemasen deshita"
+        meaning: "Nie, neraňajkoval(a) som."
+  - id: "ni-e"
+    title: "Smer a čas s に a へ"
+    pattern: "(kam) に/へ いきます"
+    explanation: "に a へ označujú cieľ pohybu: がっこう に いきます = idem do školy. へ (číta sa „e“) zdôrazňuje smer, v bežnej reči znamenajú to isté.\n\nに označuje aj konkrétny čas: にちようび に = v nedeľu. Pri きょう, あした, まいにち sa に nepíše.\n\nPri あう (stretnúť sa) sa osoba označí に: ともだち に あいます = stretnem sa s kamarátom."
+    items:
+      - key: grammar:ni-e-1
+        text: "がっこう に いきます"
+        reading: "gakkō ni ikimasu"
+        meaning: "Idem do školy."
+      - key: grammar:ni-e-2
+        text: "うち に かえります"
+        reading: "uchi ni kaerimasu"
+        meaning: "Vraciam sa domov."
+      - key: grammar:ni-e-3
+        text: "あした にほん へ いきます"
+        reading: "ashita nihon e ikimasu"
+        meaning: "Zajtra idem do Japonska."
+      - key: grammar:ni-e-4
+        text: "にちようび に としょかん に いきます"
+        reading: "nichiyōbi ni toshokan ni ikimasu"
+        meaning: "V nedeľu idem do knižnice."
+      - key: grammar:ni-e-5
+        text: "ともだち に あいます"
+        reading: "tomodachi ni aimasu"
+        meaning: "Stretnem sa s kamarátom."
+  - id: "de"
+    title: "Miesto a prostriedok s で"
+    pattern: "(kde/čím) で ～ます"
+    explanation: "で označuje miesto, kde sa dej odohráva: としょかん で べんきょうします = učím sa v knižnici.\n\nPozor na rozdiel: に = kam idem, で = kde niečo robím.\n\nで označuje aj prostriedok: バス で = autobusom, でんしゃ で = vlakom."
+    items:
+      - key: grammar:de-1
+        text: "としょかん で べんきょうします"
+        reading: "toshokan de benkyō shimasu"
+        meaning: "Učím sa v knižnici."
+      - key: grammar:de-2
+        text: "レストラン で ばんごはん を たべます"
+        reading: "resutoran de bangohan o tabemasu"
+        meaning: "Večeriam v reštaurácii."
+      - key: grammar:de-3
+        text: "でんしゃ で かいしゃ に いきます"
+        reading: "densha de kaisha ni ikimasu"
+        meaning: "Do firmy chodím vlakom."
+      - key: grammar:de-4
+        text: "バス で かえります"
+        reading: "basu de kaerimasu"
+        meaning: "Domov idem autobusom."
+      - key: grammar:de-5
+        text: "スーパー で やさい を かいます"
+        reading: "sūpā de yasai o kaimasu"
+        meaning: "V supermarkete kupujem zeleninu."

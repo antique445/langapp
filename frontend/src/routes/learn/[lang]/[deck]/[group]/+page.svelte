@@ -237,7 +237,7 @@
 	}
 
 	.head.word .character.sentence {
-		font-size: 2rem;
+		font-size: 1.75rem;
 	}
 
 	.grammar {
@@ -255,6 +255,7 @@
 
 	.grammar p {
 		margin: 0.5rem 0;
+		white-space: pre-line; /* zachová riadky so zoznamom (•) vo vysvetlení */
 	}
 
 	.meaning {

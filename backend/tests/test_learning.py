@@ -167,3 +167,20 @@ def test_grammar_content(logged_in):
     group = logged_in.get("/api/languages/ja/decks/n5-grammar/groups/desu").json()
     assert group["pattern"] == "A は B です"
     assert "\n\n" in group["explanation"]
+
+
+def test_second_batch_of_vocabulary_and_grammar():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert list(language.decks) == [
+        "hiragana",
+        "katakana",
+        "n5-basics",
+        "n5-grammar",
+        "n5-everyday",
+        "n5-grammar-verbs",
+    ]
+    assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
+    assert language.items["vocab:kinyobi"].item.text == "きんようび"
+    assert language.items["grammar:wo-1"].item.text.split() == ["みず", "を", "のみます"]
+    # Dvakrát に vo vete: dieliky sa musia dať rozlíšiť (rieši frontend), obsah ich má oba.
+    assert language.items["grammar:ni-e-4"].item.text.split().count("に") == 2
