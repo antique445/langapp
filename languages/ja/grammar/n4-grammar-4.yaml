@@ -1,0 +1,324 @@
+# Gramatika smer N4, 4. časť: ～ば, ～と, trpný rod, kauzatív, ～ように, ～ようです, ～そうです (vraj), ～て あげる/くれる/もらう, ～すぎる, ～やすい/にくい.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-grammar-4
+title: "Gramatika N4 – 4. časť"
+description: "Ak (～ば), keď vždy (～と), trpný rod, prinútiť (～させる), aby (～ように), zdá sa (～ようです), vraj (～そうです), láskavosti (～て あげる/くれる/もらう), príliš (～すぎる) a ľahko/ťažko (～やすい/にくい)."
+level: N4
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "ba"
+    title: "Ak: podmienka ～ば"
+    pattern: "～ば、 ～ (ak…, tak…)"
+    explanation: "～ば vyjadruje podmienku: ak (sa splní A), tak B.\n\n• Slovesá: koncové -u → -eba: いく → いけば, のむ → のめば, ある → あれば, たべる → たべれば.\n• Nepravidelné: する → すれば, くる → くれば.\n• -い prídavné mená: -い → -ければ: やすい → やすければ, いい → よければ.\n• Zápor: ～ない → ～なければ: わからない → わからなければ.\n\nどう すれば いい です か = Čo mám robiť? (doslova: ak urobím ako, bude to dobré?)"
+    items:
+      - key: grammar:ba-1
+        text: "じかん が あれば、 いっしょ に いきましょう"
+        reading: "jikan ga areba, issho ni ikimashō"
+        meaning: "Ak bude čas, poďme spolu."
+      - key: grammar:ba-2
+        text: "やすければ、 かいます"
+        reading: "yasukereba, kaimasu"
+        meaning: "Ak to bude lacné, kúpim to."
+      - key: grammar:ba-3
+        text: "くすり を のめば、 すぐ なおります"
+        reading: "kusuri o nomeba, sugu naorimasu"
+        meaning: "Ak si vezmeš liek, hneď sa vyliečiš."
+      - key: grammar:ba-4
+        text: "わからなければ、 せんせい に きいて ください"
+        reading: "wakaranakereba, sensei ni kiite kudasai"
+        meaning: "Ak nerozumieš, opýtaj sa učiteľa."
+      - key: grammar:ba-5
+        text: "どう すれば いい です か"
+        reading: "dō sureba ii desu ka"
+        meaning: "Čo mám robiť?"
+      - key: grammar:ba-6
+        text: "まいにち れんしゅうすれば、 じょうず に なります"
+        reading: "mainichi renshū sureba, jōzu ni narimasu"
+        meaning: "Ak budeš cvičiť každý deň, zlepšíš sa."
+      - key: grammar:ba-7
+        text: "てんき が よければ、 やま に のぼります"
+        reading: "tenki ga yokereba, yama ni noborimasu"
+        meaning: "Ak bude pekne, vyjdeme na horu."
+  - id: "to"
+    title: "Keď…, vždy: ～と"
+    pattern: "(slovník. tvar) と、 ～ (keď…, tak vždy)"
+    explanation: "～と vyjadruje prirodzený, istý následok: keď sa stane A, vždy (alebo samo) nasleduje B. Pred と stojí slovníkový tvar alebo tvar ～ない.\n\nPoužíva sa pri návodoch, popise cesty a prírodných javoch: はる に なる と、 さくら が さきます.\n\nZa と nestojí prosba ani vôľa (nie ～て ください, ～ましょう); na to slúži ～たら alebo ～ば."
+    items:
+      - key: grammar:to-1
+        text: "はる に なる と、 さくら が さきます"
+        reading: "haru ni naru to, sakura ga sakimasu"
+        meaning: "Keď príde jar, kvitnú sakury."
+      - key: grammar:to-2
+        text: "この ボタン を おす と、 みず が でます"
+        reading: "kono botan o osu to, mizu ga demasu"
+        meaning: "Keď stlačíš toto tlačidlo, potečie voda."
+      - key: grammar:to-3
+        text: "みぎ に まがる と、 ぎんこう が あります"
+        reading: "migi ni magaru to, ginkō ga arimasu"
+        meaning: "Keď zabočíš doprava, je tam banka."
+      - key: grammar:to-4
+        text: "ふゆ に なる と、 さむく なります"
+        reading: "fuyu ni naru to, samuku narimasu"
+        meaning: "Keď príde zima, ochladí sa."
+      - key: grammar:to-5
+        text: "おさけ を のむ と、 かお が あかく なります"
+        reading: "osake o nomu to, kao ga akaku narimasu"
+        meaning: "Keď pijem alkohol, sčervenie mi tvár."
+      - key: grammar:to-6
+        text: "この くすり を のむ と、 ねむく なります"
+        reading: "kono kusuri o nomu to, nemuku narimasu"
+        meaning: "Po tomto lieku budeš ospalý."
+      - key: grammar:to-7
+        text: "まっすぐ いく と、 こうさてん が あります"
+        reading: "massugu iku to, kōsaten ga arimasu"
+        meaning: "Keď pôjdeš rovno, prídeš ku križovatke."
+  - id: "passive"
+    title: "Trpný rod: ～られる"
+    pattern: "A は B に ～られます"
+    explanation: "Trpný rod hovorí, čo sa stalo niekomu: わたし は せんせい に ほめられました = učiteľ ma pochválil (doslova: bol som pochválený učiteľom). Ten, kto koná, má časticu に.\n\n• Slovesá na -u: -u → -areru: ぬすむ → ぬすまれる, しかる → しかられる, ふむ → ふまれる, よぶ → よばれる, ふる → ふられる.\n• Slovesá na -iru/-eru: る → られる: ほめる → ほめられる, たべる → たべられる.\n• Nepravidelné: する → される, くる → こられる.\n\nおおく の = mnohí: おおく の がくせい = mnohí študenti.\n\nJapončina používa trpný rod aj vtedy, keď nám niekto niečo nepríjemné spraví: さいふ を ぬすまれました = ukradli mi peňaženku; あめ に ふられました = zmokol som."
+    items:
+      - key: grammar:passive-1
+        text: "わたし は せんせい に ほめられました"
+        reading: "watashi wa sensei ni homeraremashita"
+        meaning: "Učiteľ ma pochválil."
+      - key: grammar:passive-2
+        text: "おとうと は ちち に しかられました"
+        reading: "otōto wa chichi ni shikararemashita"
+        meaning: "Otec vyhrešil brata."
+      - key: grammar:passive-3
+        text: "でんしゃ で あし を ふまれました"
+        reading: "densha de ashi o fumaremashita"
+        meaning: "Vo vlaku mi niekto stúpil na nohu."
+      - key: grammar:passive-4
+        text: "さいふ を ぬすまれました"
+        reading: "saifu o nusumaremashita"
+        meaning: "Ukradli mi peňaženku."
+      - key: grammar:passive-5
+        text: "かえる とき、 あめ に ふられました"
+        reading: "kaeru toki, ame ni furaremashita"
+        meaning: "Cestou domov som zmokol."
+      - key: grammar:passive-6
+        text: "ともだち の うち に よばれました"
+        reading: "tomodachi no uchi ni yobaremashita"
+        meaning: "Pozvali ma k priateľovi domov."
+      - key: grammar:passive-7
+        text: "この じしょ は おおく の がくせい に つかわれて います"
+        reading: "kono jisho wa ōku no gakusei ni tsukawarete imasu"
+        meaning: "Tento slovník používa veľa študentov."
+  - id: "causative"
+    title: "Prinútiť, nechať: ～させる"
+    pattern: "A は B に ～させます"
+    explanation: "Kauzatív vyjadruje, že niekto niekoho prinúti niečo urobiť alebo mu to dovolí: はは は おとうと に やさい を たべさせました = mama dala bratovi (prinútila brata) jesť zeleninu.\n\n• Slovesá na -u: -u → -aseru: かく → かかせる, あそぶ → あそばせる, ならう → ならわせる, いく → いかせる.\n• Slovesá na -iru/-eru: る → させる: たべる → たべさせる.\n• Nepravidelné: する → させる, くる → こさせる.\n\n～させて ください = dovoľte mi…: すこし やすませて ください = dovoľte mi trochu si oddýchnuť.\n\nPri slovesách bez predmetu (いく, くる) má ten, koho posielame, časticu を: ぶちょう を しゅっちょう に いかせました."
+    items:
+      - key: grammar:causative-1
+        text: "はは は おとうと に やさい を たべさせました"
+        reading: "haha wa otōto ni yasai o tabesasemashita"
+        meaning: "Mama prinútila brata jesť zeleninu."
+      - key: grammar:causative-2
+        text: "せんせい は がくせい に さくぶん を かかせました"
+        reading: "sensei wa gakusei ni sakubun o kakasemashita"
+        meaning: "Učiteľ dal študentom napísať sloh."
+      - key: grammar:causative-3
+        text: "こども を こうえん で あそばせます"
+        reading: "kodomo o kōen de asobasemasu"
+        meaning: "Nechám deti hrať sa v parku."
+      - key: grammar:causative-4
+        text: "ちち は わたし に えいご を ならわせました"
+        reading: "chichi wa watashi ni eigo o narawasemashita"
+        meaning: "Otec ma dal učiť angličtinu."
+      - key: grammar:causative-5
+        text: "しゃちょう は ぶちょう を しゅっちょう に いかせました"
+        reading: "shachō wa buchō o shutchō ni ikasemashita"
+        meaning: "Riaditeľ poslal vedúceho na služobnú cestu."
+      - key: grammar:causative-6
+        text: "すこし やすませて ください"
+        reading: "sukoshi yasumasete kudasai"
+        meaning: "Dovoľte mi trochu si oddýchnuť."
+      - key: grammar:causative-7
+        text: "その しごと は わたし に させて ください"
+        reading: "sono shigoto wa watashi ni sasete kudasai"
+        meaning: "Tú prácu nechajte, prosím, na mňa."
+  - id: "you-ni"
+    title: "Aby: ～ように"
+    pattern: "～ように、 ～ / ～ように なります"
+    explanation: "～ように = aby, tak aby. Pred ňou stojí slovníkový tvar, tvar ～ない alebo potenciál: わすれない ように = aby som nezabudol.\n\n～ように なります = začať (niečo vedieť alebo robiť), postupná zmena: にほんご が はなせる ように なりました = naučil som sa hovoriť po japonsky.\n\n～ように して います = snažím sa (pravidelne): はやく おきる ように して います."
+    items:
+      - key: grammar:you-ni-1
+        text: "かぜ を ひかない ように、 コート を きて ください"
+        reading: "kaze o hikanai yō ni, kōto o kite kudasai"
+        meaning: "Obleč si kabát, aby si neprechladol."
+      - key: grammar:you-ni-2
+        text: "うしろ の ひと に も きこえる ように、 おおきい こえ で はなして ください"
+        reading: "ushiro no hito ni mo kikoeru yō ni, ōkii koe de hanashite kudasai"
+        meaning: "Hovorte nahlas, aby vás počuli aj ľudia vzadu."
+      - key: grammar:you-ni-3
+        text: "わすれない ように、 かみ に かいて おきます"
+        reading: "wasurenai yō ni, kami ni kaite okimasu"
+        meaning: "Napíšem si to na papier, aby som nezabudol."
+      - key: grammar:you-ni-4
+        text: "にほんご が はなせる ように なりました"
+        reading: "nihongo ga hanaseru yō ni narimashita"
+        meaning: "Naučil(a) som sa hovoriť po japonsky."
+      - key: grammar:you-ni-5
+        text: "かんじ が よめる ように なりました"
+        reading: "kanji ga yomeru yō ni narimashita"
+        meaning: "Už viem čítať kanji."
+      - key: grammar:you-ni-6
+        text: "まいあさ はやく おきる ように して います"
+        reading: "maiasa hayaku okiru yō ni shite imasu"
+        meaning: "Snažím sa každé ráno vstávať skoro."
+      - key: grammar:you-ni-7
+        text: "あまい もの を たべない ように して います"
+        reading: "amai mono o tabenai yō ni shite imasu"
+        meaning: "Snažím sa nejesť sladké."
+  - id: "you-da"
+    title: "Zdá sa: ～ようです, ～みたいです"
+    pattern: "(neformálny tvar) よう です / みたい です"
+    explanation: "～よう です = zdá sa, vyzerá, že… Odhadujeme podľa toho, čo vidíme alebo cítime. Pred よう stojí neformálny tvar; -な prídavné mená majú な, podstatné mená の: ゆうめい な よう です, びょうき の よう です.\n\n～みたい です znamená to isté, ale je hovorovejšie. Pred みたい stojí neformálny tvar bez な a の: せんせい みたい です.\n\nOproti ～そう です (vyzerá chutne) hovorí よう o úsudku, nie len o vzhľade."
+    items:
+      - key: grammar:you-da-1
+        text: "だれ も いない よう です"
+        reading: "dare mo inai yō desu"
+        meaning: "Zdá sa, že tu nikto nie je."
+      - key: grammar:you-da-2
+        text: "かぜ を ひいた よう です"
+        reading: "kaze o hiita yō desu"
+        meaning: "Asi som prechladol (prechladla)."
+      - key: grammar:you-da-3
+        text: "そと は さむい よう です"
+        reading: "soto wa samui yō desu"
+        meaning: "Vonku je asi zima."
+      - key: grammar:you-da-4
+        text: "この みせ は ゆうめい な よう です"
+        reading: "kono mise wa yūmei na yō desu"
+        meaning: "Tento obchod je asi známy."
+      - key: grammar:you-da-5
+        text: "たなかさん は いそがしい みたい です"
+        reading: "Tanaka-san wa isogashii mitai desu"
+        meaning: "Tanaka je asi zaneprázdnený."
+      - key: grammar:you-da-6
+        text: "あの ひと は せんせい みたい です"
+        reading: "ano hito wa sensei mitai desu"
+        meaning: "Tamten človek vyzerá ako učiteľ."
+      - key: grammar:you-da-7
+        text: "じこ が あった よう です"
+        reading: "jiko ga atta yō desu"
+        meaning: "Zdá sa, že sa stala nehoda."
+  - id: "sou-hearsay"
+    title: "Vraj: ～そう です (počul som)"
+    pattern: "(neformálny tvar) そう です (vraj)"
+    explanation: "Za neformálnym tvarom znamená そう です „vraj, počul som, že“: たなかさん は けっこんする そう です = Tanaka sa vraj žení.\n\nPozor na rozdiel: ふりそう です (kmeň + そう) = vyzerá, že bude pršať; ふる そう です (celý tvar + そう) = vraj bude pršať.\n\nZdroj sa uvedie cez ～に よる と = podľa: ニュース に よる と = podľa správ. Podstatné mená a -な prídavné mená majú だ: いしゃ だ そう です."
+    items:
+      - key: grammar:sou-hearsay-1
+        text: "ニュース に よる と、 あした は たいふう が くる そう です"
+        reading: "nyūsu ni yoru to, ashita wa taifū ga kuru sō desu"
+        meaning: "Podľa správ zajtra príde tajfún."
+      - key: grammar:sou-hearsay-2
+        text: "たなかさん は らいげつ けっこんする そう です"
+        reading: "Tanaka-san wa raigetsu kekkon suru sō desu"
+        meaning: "Tanaka sa vraj budúci mesiac žení."
+      - key: grammar:sou-hearsay-3
+        text: "あの レストラン は おいしい そう です"
+        reading: "ano resutoran wa oishii sō desu"
+        meaning: "V tej reštaurácii vraj dobre varia."
+      - key: grammar:sou-hearsay-4
+        text: "きのう じしん が あった そう です"
+        reading: "kinō jishin ga atta sō desu"
+        meaning: "Včera vraj bolo zemetrasenie."
+      - key: grammar:sou-hearsay-5
+        text: "かのじょ の おとうさん は いしゃ だ そう です"
+        reading: "kanojo no otōsan wa isha da sō desu"
+        meaning: "Jej otec je vraj lekár."
+      - key: grammar:sou-hearsay-6
+        text: "じこ で でんしゃ が おくれて いる そう です"
+        reading: "jiko de densha ga okurete iru sō desu"
+        meaning: "Vlak vraj mešká kvôli nehode."
+  - id: "te-ageru"
+    title: "Urobiť pre niekoho: ～て あげる, くれる, もらう"
+    pattern: "～て あげます / くれます / もらいます"
+    explanation: "Slovesá dávania (あげる, くれる, もらう) sa spájajú s tvarom ～て a hovoria, kto komu robí láskavosť.\n\n• ～て あげる: ja (alebo my) robím niečo pre iných: いもうと に ほん を よんで あげました.\n• ～て くれる: niekto robí niečo pre mňa: ともだち が にもつ を はこんで くれました.\n• ～て もらう: dám si niečo urobiť, niekto mi niečo urobí (ten človek má に): せんせい に なおして もらいました.\n\n～て もらえません か = mohli by ste…? (zdvorilá prosba)."
+    items:
+      - key: grammar:te-ageru-1
+        text: "わたし は いもうと に ほん を よんで あげました"
+        reading: "watashi wa imōto ni hon o yonde agemashita"
+        meaning: "Prečítal(a) som sestre knihu."
+      - key: grammar:te-ageru-2
+        text: "ともだち が にもつ を はこんで くれました"
+        reading: "tomodachi ga nimotsu o hakonde kuremashita"
+        meaning: "Kamarát mi odniesol batožinu."
+      - key: grammar:te-ageru-3
+        text: "せんせい に さくぶん を なおして もらいました"
+        reading: "sensei ni sakubun o naoshite moraimashita"
+        meaning: "Učiteľ mi opravil sloh."
+      - key: grammar:te-ageru-4
+        text: "ちち に じてんしゃ を かって もらいました"
+        reading: "chichi ni jitensha o katte moraimashita"
+        meaning: "Otec mi kúpil bicykel."
+      - key: grammar:te-ageru-5
+        text: "かれ は みち を おしえて くれました"
+        reading: "kare wa michi o oshiete kuremashita"
+        meaning: "Ukázal mi cestu."
+      - key: grammar:te-ageru-6
+        text: "すみません、 しゃしん を とって もらえません か"
+        reading: "sumimasen, shashin o totte moraemasen ka"
+        meaning: "Prepáčte, mohli by ste ma odfotiť?"
+  - id: "sugiru"
+    title: "Príliš: ～すぎる"
+    pattern: "(kmeň) すぎます (príliš)"
+    explanation: "～すぎる = príliš, priveľa. Pripája sa:\n• ku kmeňu slovesa (tvar ～ます bez ます): のみます → のみすぎる,\n• k -い prídavným menám bez -い: おおきい → おおきすぎる (いい → よすぎる),\n• k -な prídavným menám: しずか → しずかすぎる.\n\nすぎる sa časuje ako sloveso na -eru: のみすぎました, おおきすぎます."
+    items:
+      - key: grammar:sugiru-1
+        text: "きのう は のみすぎました"
+        reading: "kinō wa nomisugimashita"
+        meaning: "Včera som toho vypil priveľa."
+      - key: grammar:sugiru-2
+        text: "この くつ は おおきすぎます"
+        reading: "kono kutsu wa ōkisugimasu"
+        meaning: "Tieto topánky sú príliš veľké."
+      - key: grammar:sugiru-3
+        text: "この もんだい は むずかしすぎます"
+        reading: "kono mondai wa muzukashisugimasu"
+        meaning: "Táto úloha je príliš ťažká."
+      - key: grammar:sugiru-4
+        text: "たべすぎない ように して います"
+        reading: "tabesuginai yō ni shite imasu"
+        meaning: "Snažím sa neprejedať."
+      - key: grammar:sugiru-5
+        text: "この へや は しずかすぎて、 さびしい です"
+        reading: "kono heya wa shizukasugite, sabishii desu"
+        meaning: "Táto izba je príliš tichá, cítim sa osamelo."
+      - key: grammar:sugiru-6
+        text: "しごと が おおすぎて、 つかれました"
+        reading: "shigoto ga ōsugite, tsukaremashita"
+        meaning: "Práce je priveľa, som unavený (unavená)."
+  - id: "yasui"
+    title: "Ľahko, ťažko: ～やすい, ～にくい"
+    pattern: "(kmeň) やすい / にくい"
+    explanation: "Kmeň slovesa (tvar ～ます bez ます) + やすい = dá sa ľahko, + にくい = ťažko sa dá: よみやすい = ľahko sa číta, あるきにくい = ťažko sa (tu) chodí.\n\nVýsledok sa správa ako -い prídavné meno: よみやすくて, わかりやすかった.\n\nじ (字) = písmo, rukopis (aj jeden znak)."
+    items:
+      - key: grammar:yasui-1
+        text: "この じしょ は つかいやすい です"
+        reading: "kono jisho wa tsukaiyasui desu"
+        meaning: "Tento slovník sa ľahko používa."
+      - key: grammar:yasui-2
+        text: "この くすり は のみにくい です"
+        reading: "kono kusuri wa nominikui desu"
+        meaning: "Tento liek sa ťažko prehĺta."
+      - key: grammar:yasui-3
+        text: "せんせい の せつめい は わかりやすい です"
+        reading: "sensei no setsumei wa wakariyasui desu"
+        meaning: "Učiteľov výklad je ľahko pochopiteľný."
+      - key: grammar:yasui-4
+        text: "この みち は あるきにくい です"
+        reading: "kono michi wa arukinikui desu"
+        meaning: "Po tejto ceste sa ťažko chodí."
+      - key: grammar:yasui-5
+        text: "この ほん は よみやすくて、 おもしろい です"
+        reading: "kono hon wa yomiyasukute, omoshiroi desu"
+        meaning: "Táto kniha sa ľahko číta a je zaujímavá."
+      - key: grammar:yasui-6
+        text: "かれ の じ は よみにくい です"
+        reading: "kare no ji wa yominikui desu"
+        meaning: "Jeho písmo sa ťažko číta."

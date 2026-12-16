@@ -1,0 +1,414 @@
+# Čítanie, 3. časť: texty s gramatikou N4 a kanji N5, N4 (1. a 2. časť).
+# Položky sú vety: `text` s kanji, `kana` celá veta kanou (prepínač „Kana“), `reading` latinkou.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: texts-3
+title: "Čítanie – texty N4"
+description: "Denník, sťahovanie, správa, choroba, fotografovanie, meškanie, kimono a nová práca: texty s gramatikou N4 a naučenými kanji."
+level: N4
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "diary"
+    title: "Denník"
+    note: "Zápis do denníka v neformálnom štýle (～だった, ～た)."
+    glossary:
+      - { text: "帰り", reading: "kaeri", meaning: "cesta domov (学校 の 帰り に = po ceste zo školy)" }
+      - { text: "それから", reading: "sorekara", meaning: "potom" }
+      - { text: "ねる", reading: "neru", meaning: "ísť spať (ねよう = pôjdem spať)" }
+    questions:
+      - question: "Aké bolo počasie?"
+        options: ["pršalo", "bolo slnečno", "snežilo", "bolo horúco"]
+        answer: "pršalo"
+      - question: "Kam išiel po škole?"
+        options: ["do knižnice", "domov", "do kina", "do parku"]
+        answer: "do knižnice"
+      - question: "Prečo chce ísť skoro spať?"
+        options: ["zajtra má skúšku", "je chorý", "musí skoro do práce", "je mu zima"]
+        answer: "zajtra má skúšku"
+    items:
+      - key: text3:diary-1
+        text: "今日 は 朝 から 雨 だった。"
+        kana: "きょう は あさ から あめ だった。"
+        reading: "Kyō wa asa kara ame datta."
+        meaning: "Dnes od rána pršalo."
+      - key: text3:diary-2
+        text: "学校 の 帰り に、 友だち と 図書館 へ 行った。"
+        kana: "がっこう の かえり に、 ともだち と としょかん へ いった。"
+        reading: "Gakkō no kaeri ni, tomodachi to toshokan e itta."
+        meaning: "Po škole som išiel s kamarátom do knižnice."
+      - key: text3:diary-3
+        text: "図書館 で 二時間 ぐらい 勉強 した。"
+        kana: "としょかん で にじかん ぐらい べんきょう した。"
+        reading: "Toshokan de nijikan gurai benkyō shita."
+        meaning: "V knižnici sme sa asi dve hodiny učili."
+      - key: text3:diary-4
+        text: "それから、 駅 の 前 の 店 で ラーメン を 食べた。"
+        kana: "それから、 えき の まえ の みせ で ラーメン を たべた。"
+        reading: "Sorekara, eki no mae no mise de rāmen o tabeta."
+        meaning: "Potom sme jedli ramen v podniku pred stanicou."
+      - key: text3:diary-5
+        text: "とても おいしかった。"
+        kana: "とても おいしかった。"
+        reading: "Totemo oishikatta."
+        meaning: "Bol veľmi dobrý."
+      - key: text3:diary-6
+        text: "明日 は 試験 が ある から、 早く ねよう と 思う。"
+        kana: "あした は しけん が ある から、 はやく ねよう と おもう。"
+        reading: "Ashita wa shiken ga aru kara, hayaku neyō to omou."
+        meaning: "Zajtra mám skúšku, tak pôjdem skoro spať."
+  - id: "new-flat"
+    title: "Nový byt"
+    note: "Text o sťahovaní (～て おく, ～て しまう)."
+    glossary:
+      - { text: "アパート", reading: "apāto", meaning: "byt (v nájomnom dome)" }
+      - { text: "はこ", reading: "hako", meaning: "krabica" }
+      - { text: "いれる", reading: "ireru", meaning: "vložiť" }
+      - { text: "さら", reading: "sara", meaning: "tanier" }
+      - { text: "わる", reading: "waru", meaning: "rozbiť" }
+      - { text: "五分", reading: "gofun", meaning: "päť minút" }
+      - { text: "今度", reading: "kondo", meaning: "najbližší, tento (今度 の 週末 = tento víkend)" }
+      - { text: "よぶ", reading: "yobu", meaning: "pozvať, zavolať" }
+    questions:
+      - question: "Čo urobil pred sťahovaním?"
+        options: ["dal veci do krabíc", "kúpil nový nábytok", "upratal nový byt", "pozval kamarátov"]
+        answer: "dal veci do krabíc"
+      - question: "Čo sa stalo pri sťahovaní?"
+        options: ["rozbil mamin tanier", "stratil kľúč", "pokazili sa mu hodinky", "spadol"]
+        answer: "rozbil mamin tanier"
+      - question: "Aká je nová izba?"
+        options: ["väčšia a svetlejšia", "menšia a tmavšia", "rovnaká", "lacnejšia"]
+        answer: "väčšia a svetlejšia"
+      - question: "Ako ďaleko je stanica?"
+        options: ["päť minút pešo", "desať minút autobusom", "pol hodiny pešo", "je hneď vedľa"]
+        answer: "päť minút pešo"
+    items:
+      - key: text3:new-flat-1
+        text: "先週、 新しい アパート に ひっこしました。"
+        kana: "せんしゅう、 あたらしい アパート に ひっこしました。"
+        reading: "Senshū, atarashii apāto ni hikkoshimashita."
+        meaning: "Minulý týždeň som sa presťahoval do nového bytu."
+      - key: text3:new-flat-2
+        text: "ひっこす 前 に、 にもつ を ぜんぶ はこ に いれて おきました。"
+        kana: "ひっこす まえ に、 にもつ を ぜんぶ はこ に いれて おきました。"
+        reading: "Hikkosu mae ni, nimotsu o zenbu hako ni irete okimashita."
+        meaning: "Pred sťahovaním som si všetky veci vopred dal do krabíc."
+      - key: text3:new-flat-3
+        text: "でも、 はこぶ 時 に、 母 の さら を わって しまいました。"
+        kana: "でも、 はこぶ とき に、 はは の さら を わって しまいました。"
+        reading: "Demo, hakobu toki ni, haha no sara o watte shimaimashita."
+        meaning: "Ale pri nosení som (nešťastne) rozbil mamin tanier."
+      - key: text3:new-flat-4
+        text: "新しい へや は 前 の へや より 広くて、 明るい です。"
+        kana: "あたらしい へや は まえ の へや より ひろくて、 あかるい です。"
+        reading: "Atarashii heya wa mae no heya yori hirokute, akarui desu."
+        meaning: "Nová izba je väčšia a svetlejšia ako tá predošlá."
+      - key: text3:new-flat-5
+        text: "駅 から 歩いて 五分 です から、 とても べんり です。"
+        kana: "えき から あるいて ごふん です から、 とても べんり です。"
+        reading: "Eki kara aruite gofun desu kara, totemo benri desu."
+        meaning: "Od stanice je to päť minút pešo, takže je to veľmi praktické."
+      - key: text3:new-flat-6
+        text: "今度 の しゅうまつ、 友だち を よぼう と 思って います。"
+        kana: "こんど の しゅうまつ、 ともだち を よぼう と おもって います。"
+        reading: "Kondo no shūmatsu, tomodachi o yobō to omotte imasu."
+        meaning: "Tento víkend chcem pozvať kamarátov."
+  - id: "letter"
+    title: "Správa od pána Tanaku"
+    note: "Pán Tanaka píše Anne na Slovensko (～つもり, ～たら)."
+    glossary:
+      - { text: "ヨーロッパ", reading: "Yōroppa", meaning: "Európa" }
+      - { text: "スロバキア", reading: "Surobakia", meaning: "Slovensko" }
+      - { text: "にも", reading: "nimo", meaning: "aj do" }
+      - { text: "食事", reading: "shokuji", meaning: "jedlo; jesť (食事 を する)" }
+      - { text: "～て みたい", reading: "～te mitai", meaning: "chcel by som skúsiť ～" }
+      - { text: "へんじ", reading: "henji", meaning: "odpoveď (na list)" }
+      - { text: "より", reading: "yori", meaning: "od (podpis v liste)" }
+    questions:
+      - question: "Prečo ide Tanaka do Európy?"
+        options: ["pracovne", "na dovolenku", "študovať", "navštíviť rodinu"]
+        answer: "pracovne"
+      - question: "Čo Anne navrhuje?"
+        options: ["spolu sa najesť", "ísť do kina", "učiť sa japončinu", "ísť na výlet do hôr"]
+        answer: "spolu sa najesť"
+      - question: "Čo chce ochutnať?"
+        options: ["slovenské jedlo", "japonské jedlo", "nemecké pivo", "slovenské víno"]
+        answer: "slovenské jedlo"
+    items:
+      - key: text3:letter-1
+        text: "アンナさん、 お元気 です か。"
+        kana: "アンナさん、 おげんき です か。"
+        reading: "Anna-san, ogenki desu ka."
+        meaning: "Anna, ako sa máte?"
+      - key: text3:letter-2
+        text: "来月、 私 は 仕事 で ヨーロッパ に 行きます。"
+        kana: "らいげつ、 わたし は しごと で ヨーロッパ に いきます。"
+        reading: "Raigetsu, watashi wa shigoto de Yōroppa ni ikimasu."
+        meaning: "Budúci mesiac idem pracovne do Európy."
+      - key: text3:letter-3
+        text: "スロバキア にも 行く つもり です。"
+        kana: "スロバキア にも いく つもり です。"
+        reading: "Surobakia nimo iku tsumori desu."
+        meaning: "Plánujem ísť aj na Slovensko."
+      - key: text3:letter-4
+        text: "時間 が あったら、 いっしょ に 食事 を しませんか。"
+        kana: "じかん が あったら、 いっしょ に しょくじ を しませんか。"
+        reading: "Jikan ga attara, issho ni shokuji o shimasen ka."
+        meaning: "Ak budete mať čas, nenajeme sa spolu?"
+      - key: text3:letter-5
+        text: "おいしい スロバキア 料理 を 食べて みたい です。"
+        kana: "おいしい スロバキア りょうり を たべて みたい です。"
+        reading: "Oishii Surobakia ryōri o tabete mitai desu."
+        meaning: "Rád by som ochutnal dobré slovenské jedlo."
+      - key: text3:letter-6
+        text: "へんじ を 待って います。 田中 より"
+        kana: "へんじ を まって います。 たなか より"
+        reading: "Henji o matte imasu. Tanaka yori"
+        meaning: "Čakám na odpoveď. Tanaka"
+  - id: "cold"
+    title: "Prechladnutie"
+    note: "Text o chorobe (～ほう が いい, ～なければ なりません)."
+    glossary:
+      - { text: "と 言いました", reading: "to iimashita", meaning: "povedal, že…" }
+      - { text: "にがい", reading: "nigai", meaning: "horký" }
+      - { text: "～に なる", reading: "～ni naru", meaning: "stať sa (げんき に なる = vyzdravieť)" }
+    questions:
+      - question: "Čo ho ráno trápilo?"
+        options: ["hlava a horúčka", "brucho", "zuby", "noha"]
+        answer: "hlava a horúčka"
+      - question: "Čo mu povedal lekár?"
+        options: ["má asi tri dni odpočívať", "má ísť do práce", "má veľa športovať", "má ísť do nemocnice na týždeň"]
+        answer: "má asi tri dni odpočívať"
+      - question: "Prečo nechce piť liek?"
+        options: ["je horký", "je drahý", "je ho veľa", "nepomáha"]
+        answer: "je horký"
+    items:
+      - key: text3:cold-1
+        text: "今朝、 起きた 時、 頭 が いたくて、 ねつ が ありました。"
+        kana: "けさ、 おきた とき、 あたま が いたくて、 ねつ が ありました。"
+        reading: "Kesa, okita toki, atama ga itakute, netsu ga arimashita."
+        meaning: "Dnes ráno, keď som vstal, ma bolela hlava a mal som horúčku."
+      - key: text3:cold-2
+        text: "会社 を 休んで、 病院 へ 行きました。"
+        kana: "かいしゃ を やすんで、 びょういん へ いきました。"
+        reading: "Kaisha o yasunde, byōin e ikimashita."
+        meaning: "Nešiel som do práce a išiel som do nemocnice."
+      - key: text3:cold-3
+        text: "医者 は、 かぜ だ から 三日 ぐらい 休んだ ほう が いい と 言いました。"
+        kana: "いしゃ は、 かぜ だ から みっか ぐらい やすんだ ほう が いい と いいました。"
+        reading: "Isha wa, kaze da kara mikka gurai yasunda hō ga ii to iimashita."
+        meaning: "Lekár povedal, že je to prechladnutie a mám asi tri dni odpočívať."
+      - key: text3:cold-4
+        text: "くすり を 飲まなければ なりません が、 にがくて 飲みたくない です。"
+        kana: "くすり を のまなければ なりません が、 にがくて のみたくない です。"
+        reading: "Kusuri o nomanakereba narimasen ga, nigakute nomitakunai desu."
+        meaning: "Musím brať liek, ale je horký a nechce sa mi ho piť."
+      - key: text3:cold-5
+        text: "早く 元気 に なりたい です。"
+        kana: "はやく げんき に なりたい です。"
+        reading: "Hayaku genki ni naritai desu."
+        meaning: "Chcem sa čo najskôr uzdraviť."
+  - id: "photos"
+    title: "Fotografovanie"
+    note: "Text o záľube (potenciál, ～ながら, ～よう と 思う)."
+    glossary:
+      - { text: "カメラ", reading: "kamera", meaning: "fotoaparát" }
+      - { text: "きれい に", reading: "kirei ni", meaning: "pekne" }
+      - { text: "や", reading: "ya", meaning: "a (pri vymenovaní príkladov)" }
+      - { text: "～の は", reading: "～no ha", meaning: "to, že ～ (sloveso ako podstatné meno)" }
+    questions:
+      - question: "Čo si kúpil minulý rok?"
+        options: ["fotoaparát", "telefón", "bicykel", "knihu"]
+        answer: "fotoaparát"
+      - question: "Čo robí cez víkend?"
+        options: ["chodí po horách a pri riekach", "pracuje", "je doma", "chodí do kina"]
+        answer: "chodí po horách a pri riekach"
+      - question: "Čo je podľa neho ťažké?"
+        options: ["fotiť vtáky a zvieratá", "fotiť v noci", "kúpiť fotoaparát", "chodiť po horách"]
+        answer: "fotiť vtáky a zvieratá"
+      - question: "Čo plánuje na budúci rok?"
+        options: ["urobiť knihu fotografií", "kúpiť nový fotoaparát", "ísť do Japonska", "prestať fotiť"]
+        answer: "urobiť knihu fotografií"
+    items:
+      - key: text3:photos-1
+        text: "私 の しゅみ は 写真 です。"
+        kana: "わたし の しゅみ は しゃしん です。"
+        reading: "Watashi no shumi wa shashin desu."
+        meaning: "Mojím koníčkom je fotenie."
+      - key: text3:photos-2
+        text: "去年、 新しい カメラ を 買いました。"
+        kana: "きょねん、 あたらしい カメラ を かいました。"
+        reading: "Kyonen, atarashii kamera o kaimashita."
+        meaning: "Minulý rok som si kúpil nový fotoaparát."
+      - key: text3:photos-3
+        text: "今 は 夜 の 町 の 写真 も きれい に とれます。"
+        kana: "いま は よる の まち の しゃしん も きれい に とれます。"
+        reading: "Ima wa yoru no machi no shashin mo kirei ni toremasu."
+        meaning: "Teraz viem pekne odfotiť aj nočné mesto."
+      - key: text3:photos-4
+        text: "しゅうまつ は 音楽 を 聞きながら、 山 や 川 を 歩きます。"
+        kana: "しゅうまつ は おんがく を ききながら、 やま や かわ を あるきます。"
+        reading: "Shūmatsu wa ongaku o kikinagara, yama ya kawa o arukimasu."
+        meaning: "Cez víkend chodím po horách a popri riekach a pri tom počúvam hudbu."
+      - key: text3:photos-5
+        text: "鳥 や 動物 の 写真 を とる の は むずかしい です が、 楽しい です。"
+        kana: "とり や どうぶつ の しゃしん を とる の は むずかしい です が、 たのしい です。"
+        reading: "Tori ya dōbutsu no shashin o toru no wa muzukashii desu ga, tanoshii desu."
+        meaning: "Fotiť vtáky a zvieratá je ťažké, ale zábavné."
+      - key: text3:photos-6
+        text: "来年 は 写真 の 本 を 作ろう と 思って います。"
+        kana: "らいねん は しゃしん の ほん を つくろう と おもって います。"
+        reading: "Rainen wa shashin no hon o tsukurō to omotte imasu."
+        meaning: "Budúci rok chcem urobiť knihu fotografií."
+  - id: "late"
+    title: "Meškám!"
+    note: "Ráno sa nedá ísť vlakom (～かもしれません, ～たら, ～て おく)."
+    glossary:
+      - { text: "大切", reading: "taisetsu", meaning: "dôležitý" }
+      - { text: "かいぎ", reading: "kaigi", meaning: "porada" }
+      - { text: "タクシー", reading: "takushī", meaning: "taxík" }
+      - { text: "間に合う", reading: "maniau", meaning: "stihnúť (prísť načas)" }
+    questions:
+      - question: "Čo sa stalo?"
+        options: ["vlaky nepremávajú", "sneží", "zabudol tašku", "zaspal"]
+        answer: "vlaky nepremávajú"
+      - question: "Ako pôjde do práce?"
+        options: ["taxíkom", "autobusom", "pešo", "na bicykli"]
+        answer: "taxíkom"
+      - question: "Čo urobil pre istotu?"
+        options: ["zavolal do firmy", "napísal kolegovi", "zrušil poradu", "kúpil lístok"]
+        answer: "zavolal do firmy"
+    items:
+      - key: text3:late-1
+        text: "今日 は 大切 な かいぎ が あります。"
+        kana: "きょう は たいせつ な かいぎ が あります。"
+        reading: "Kyō wa taisetsu na kaigi ga arimasu."
+        meaning: "Dnes mám dôležitú poradu."
+      - key: text3:late-2
+        text: "でも、 電車 が 止まって いて、 駅 に 人 が 多い です。"
+        kana: "でも、 でんしゃ が とまって いて、 えき に ひと が おおい です。"
+        reading: "Demo, densha ga tomatte ite, eki ni hito ga ōi desu."
+        meaning: "Ale vlaky nepremávajú a na stanici je veľa ľudí."
+      - key: text3:late-3
+        text: "かいぎ に おくれる かもしれません。"
+        kana: "かいぎ に おくれる かもしれません。"
+        reading: "Kaigi ni okureru kamoshiremasen."
+        meaning: "Možno prídem na poradu neskoro."
+      - key: text3:late-4
+        text: "タクシー で 行ったら、 高い です が、 間に合う と 思います。"
+        kana: "タクシー で いったら、 たかい です が、 まにあう と おもいます。"
+        reading: "Takushī de ittara, takai desu ga, maniau to omoimasu."
+        meaning: "Ak pôjdem taxíkom, bude to drahé, ale myslím, že to stihnem."
+      - key: text3:late-5
+        text: "会社 に 電話 して、 少し おくれる と 言って おきました。"
+        kana: "かいしゃ に でんわ して、 すこし おくれる と いって おきました。"
+        reading: "Kaisha ni denwa shite, sukoshi okureru to itte okimashita."
+        meaning: "Pre istotu som zavolal do firmy, že trochu zmeškám."
+      - key: text3:late-6
+        text: "それから、 急いで タクシー に 乗りました。"
+        kana: "それから、 いそいで タクシー に のりました。"
+        reading: "Sorekara, isoide takushī ni norimashita."
+        meaning: "Potom som rýchlo nastúpil do taxíka."
+  - id: "kimono"
+    title: "Kimono"
+    note: "Text o japonskej kultúre (～そう, ～と 思います)."
+    glossary:
+      - { text: "ぶんか", reading: "bunka", meaning: "kultúra" }
+      - { text: "きょうみ", reading: "kyōmi", meaning: "záujem (～に きょうみ が ある = zaujímať sa o ～)" }
+      - { text: "安く", reading: "yasuku", meaning: "lacno" }
+      - { text: "一人 で", reading: "hitori de", meaning: "sám" }
+      - { text: "京都", reading: "Kyōto", meaning: "Kjóto" }
+    questions:
+      - question: "Čo má autor najmä rád?"
+        options: ["kimoná", "japonské jedlo", "chrámy", "japonskú hudbu"]
+        answer: "kimoná"
+      - question: "Ako sa dá kimono kúpiť lacno?"
+        options: ["kúpiť staré kimono", "kúpiť ho v Kjóte", "kúpiť ho cez internet", "nedá sa"]
+        answer: "kúpiť staré kimono"
+      - question: "Čo chce robiť v Kjóte?"
+        options: ["prejsť sa po meste v kimone", "kúpiť nové kimono", "fotiť chrámy", "učiť sa japončinu"]
+        answer: "prejsť sa po meste v kimone"
+    items:
+      - key: text3:kimono-1
+        text: "日本 の ぶんか に きょうみ が あります。"
+        kana: "にほん の ぶんか に きょうみ が あります。"
+        reading: "Nihon no bunka ni kyōmi ga arimasu."
+        meaning: "Zaujímam sa o japonskú kultúru."
+      - key: text3:kimono-2
+        text: "特に 着物 が すき です。"
+        kana: "とくに きもの が すき です。"
+        reading: "Tokuni kimono ga suki desu."
+        meaning: "Najmä mám rád kimoná."
+      - key: text3:kimono-3
+        text: "着物 は 高そう です が、 古い 着物 は 安く 買えます。"
+        kana: "きもの は たかそう です が、 ふるい きもの は やすく かえます。"
+        reading: "Kimono wa takasō desu ga, furui kimono wa yasuku kaemasu."
+        meaning: "Kimono vyzerá draho, ale staré kimono sa dá kúpiť lacno."
+      - key: text3:kimono-4
+        text: "一人 で 着物 を 着る の は むずかしい です。"
+        kana: "ひとり で きもの を きる の は むずかしい です。"
+        reading: "Hitori de kimono o kiru no wa muzukashii desu."
+        meaning: "Obliecť si kimono sám je ťažké."
+      - key: text3:kimono-5
+        text: "京都 で 着物 を 着て、 町 を 歩いて みたい です。"
+        kana: "きょうと で きもの を きて、 まち を あるいて みたい です。"
+        reading: "Kyōto de kimono o kite, machi o aruite mitai desu."
+        meaning: "Chcel by som sa v Kjóte prejsť po meste v kimone."
+      - key: text3:kimono-6
+        text: "きっと 楽しい と 思います。"
+        kana: "きっと たのしい と おもいます。"
+        reading: "Kitto tanoshii to omoimasu."
+        meaning: "Určite to bude zábava."
+  - id: "new-job"
+    title: "Nová práca"
+    note: "Text o práci (～て います, ～たら)."
+    glossary:
+      - { text: "チーム", reading: "chīmu", meaning: "tím" }
+      - { text: "たち", reading: "tachi", meaning: "množné číslo pri ľuďoch (人 たち = ľudia)" }
+      - { text: "親切", reading: "shinsetsu", meaning: "láskavý, ochotný" }
+      - { text: "うける", reading: "ukeru", meaning: "robiť (skúšku)" }
+      - { text: "ずつ", reading: "zutsu", meaning: "po (10 ずつ = po desiatich)" }
+      - { text: "だから", reading: "dakara", meaning: "preto" }
+    questions:
+      - question: "Odkedy pracuje v novej firme?"
+        options: ["od minulého mesiaca", "od minulého roka", "od včera", "od budúceho mesiaca"]
+        answer: "od minulého mesiaca"
+      - question: "Ako chodí do práce?"
+        options: ["vlakom", "autobusom", "autom", "pešo"]
+        answer: "vlakom"
+      - question: "Čo robí, keď niečomu nerozumie?"
+        options: ["hneď sa pýta", "hľadá na internete", "nič", "pýta sa doma"]
+        answer: "hneď sa pýta"
+      - question: "Koľko kanji sa učí denne?"
+        options: ["10", "5", "20", "3"]
+        answer: "10"
+    items:
+      - key: text3:new-job-1
+        text: "私 は 先月 から 新しい 会社 で 働いて います。"
+        kana: "わたし は せんげつ から あたらしい かいしゃ で はたらいて います。"
+        reading: "Watashi wa sengetsu kara atarashii kaisha de hataraite imasu."
+        meaning: "Od minulého mesiaca pracujem v novej firme."
+      - key: text3:new-job-2
+        text: "毎朝 七時 に 家 を 出て、 電車 で 会社 に 通って います。"
+        kana: "まいあさ しちじ に いえ を でて、 でんしゃ で かいしゃ に かよって います。"
+        reading: "Maiasa shichiji ni ie o dete, densha de kaisha ni kayotte imasu."
+        meaning: "Každé ráno o siedmej odchádzam z domu a do práce dochádzam vlakom."
+      - key: text3:new-job-3
+        text: "仕事 は たいへん です が、 チーム の 人 たち は みんな 親切 です。"
+        kana: "しごと は たいへん です が、 チーム の ひと たち は みんな しんせつ です。"
+        reading: "Shigoto wa taihen desu ga, chīmu no hito tachi wa minna shinsetsu desu."
+        meaning: "Práca je náročná, ale všetci v tíme sú milí."
+      - key: text3:new-job-4
+        text: "分からない こと が あったら、 すぐ 質問 します。"
+        kana: "わからない こと が あったら、 すぐ しつもん します。"
+        reading: "Wakaranai koto ga attara, sugu shitsumon shimasu."
+        meaning: "Keď niečomu nerozumiem, hneď sa pýtam."
+      - key: text3:new-job-5
+        text: "来年 は 日本語 の 試験 を うけよう と 思って います。"
+        kana: "らいねん は にほんご の しけん を うけよう と おもって います。"
+        reading: "Rainen wa nihongo no shiken o ukeyō to omotte imasu."
+        meaning: "Budúci rok chcem robiť skúšku z japončiny."
+      - key: text3:new-job-6
+        text: "だから、 毎日 漢字 を 十 ずつ おぼえて います。"
+        kana: "だから、 まいにち かんじ を じゅう ずつ おぼえて います。"
+        reading: "Dakara, mainichi kanji o jū zutsu oboete imasu."
+        meaning: "Preto sa každý deň učím po desať kanji."
