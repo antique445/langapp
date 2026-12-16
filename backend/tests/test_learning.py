@@ -183,6 +183,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "kanji-n4-2",
         "n4-words-3",
         "n4-grammar-3",
+        "n4-listening",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -408,3 +409,21 @@ def test_listening_deck(logged_in):
     decks = logged_in.get("/api/languages/ja/decks").json()
     listening = next(deck for deck in decks if deck["id"] == "n5-listening")
     assert listening["groups"][0]["preview"] == "🎧"
+
+
+def test_n4_listening_uses_learned_kanji():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    known = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1", "kanji-n4-2")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    deck = language.decks["n4-listening"]
+    assert deck.listening and len(deck.groups) == 8
+    for group in deck.groups:
+        for item in group.items:
+            assert item.kana and item.note, item.key
+            assert len(item.text.split()) == len(item.kana.split()), item.key
+            unknown = [c for c in item.text if "\u4e00" <= c <= "\u9fff" and c not in known]
+            assert not unknown, (item.key, unknown)
