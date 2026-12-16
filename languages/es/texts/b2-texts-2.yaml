@@ -1,0 +1,225 @@
+# Čítanie B2, 2. časť: názorové a osobné texty (por mucho que, lo + prídavné meno, cuyo, zdrobneniny, en caso de que).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: es-b2-texts-2
+title: "Čítanie B2 – 2. časť"
+description: "Hoaxy na sieťach, hľadanie bytu v Madride, práca z domu, list babičke a stres."
+level: B2
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "fake-news"
+    title: "Bulos v sieťach"
+    note: "Názorový text o falošných správach (quizás, lo + prídavné meno, en caso de que)."
+    glossary:
+      - { text: "difundir", meaning: "šíriť" }
+      - { text: "compartir", meaning: "zdieľať" }
+      - { text: "el mensaje", meaning: "správa" }
+      - { text: "dudoso", meaning: "pochybný" }
+      - { text: "antes de nada", meaning: "predovšetkým, najprv" }
+      - { text: "la fecha", meaning: "dátum" }
+      - { text: "alarmante", meaning: "znepokojujúci" }
+    questions:
+      - question: "Čo je podľa textu zlé?"
+        options: ["hoaxy sa rozšíria za pár hodín", "noviny sú drahé", "nikto nečíta správy", "siete sú pomalé"]
+        answer: "hoaxy sa rozšíria za pár hodín"
+      - question: "Čo hovoria štúdie?"
+        options: ["falošná správa sa zdieľa viac ako pravdivá", "ľudia neveria sieťam", "hoaxov ubúda", "pravdivé správy sú zaujímavejšie"]
+        answer: "falošná správa sa zdieľa viac ako pravdivá"
+      - question: "Čo treba urobiť najprv?"
+        options: ["overiť zdroj a dátum", "zdieľať správu", "napísať autorovi", "zavolať polícii"]
+        answer: "overiť zdroj a dátum"
+      - question: "Čo robiť, keď je informácia pochybná?"
+        options: ["nezdieľať ju", "zdieľať ju s varovaním", "vymazať si účet", "nič"]
+        answer: "nezdieľať ju"
+    items:
+      - key: "text-b2b:fake-news-1"
+        text: "Hoy en día, cualquier persona puede publicar una noticia en las redes sociales."
+        meaning: "V dnešnej dobe môže ktokoľvek zverejniť správu na sociálnych sieťach."
+      - key: "text-b2b:fake-news-2"
+        text: "Lo malo es que muchas de esas noticias son bulos que se difunden en pocas horas."
+        meaning: "Zlé je, že mnohé z tých správ sú hoaxy, ktoré sa rozšíria za pár hodín."
+      - key: "text-b2b:fake-news-3"
+        text: "De hecho, según varios estudios, una noticia falsa se comparte más que una verdadera."
+        meaning: "Podľa viacerých štúdií sa dokonca falošná správa zdieľa viac ako pravdivá."
+      - key: "text-b2b:fake-news-4"
+        text: "Quizás sea porque los bulos suelen tener titulares alarmantes."
+        meaning: "Možno je to preto, lebo hoaxy majú zvyčajne znepokojujúce titulky."
+      - key: "text-b2b:fake-news-5"
+        text: "Antes de nada, conviene comprobar la fuente y la fecha de la noticia."
+        meaning: "Predovšetkým sa oplatí overiť zdroj a dátum správy."
+      - key: "text-b2b:fake-news-6"
+        text: "En caso de que la información parezca dudosa, lo mejor es no compartirla."
+        meaning: "Ak sa informácia zdá pochybná, najlepšie je nezdieľať ju."
+      - key: "text-b2b:fake-news-7"
+        text: "Al fin y al cabo, todos somos responsables de lo que difundimos."
+        meaning: "Koniec koncov, všetci sme zodpovední za to, čo šírime."
+  - id: "flat-hunting"
+    title: "Hľadanie bytu v Madride"
+    note: "Osobná skúsenosť (por mucho que, lo difícil que es, cuyo, estar + príčastie)."
+    glossary:
+      - { text: "el portal", meaning: "realitný portál; vchod do domu" }
+      - { text: "la visita", meaning: "obhliadka" }
+      - { text: "la nómina", meaning: "výplatná páska" }
+      - { text: "exigir", meaning: "vyžadovať" }
+      - { text: "por fin", meaning: "konečne" }
+      - { text: "el barrio", meaning: "štvrť" }
+      - { text: "la luz", meaning: "svetlo" }
+    questions:
+      - question: "Čo mu nikto nepovedal?"
+        options: ["aké ťažké je nájsť byt", "aký drahý je Madrid", "kde je práca", "aké je tam počasie"]
+        answer: "aké ťažké je nájsť byt"
+      - question: "Čo požadovali prenajímatelia?"
+        options: ["dvojmesačnú kauciu a tri výplatné pásky", "ročné nájomné vopred", "len občiansky preukaz", "nič"]
+        answer: "dvojmesačnú kauciu a tri výplatné pásky"
+      - question: "Ako dlho hľadal?"
+        options: ["dva mesiace", "dva týždne", "pol roka", "rok"]
+        answer: "dva mesiace"
+      - question: "Na ako dlho je zmluva?"
+        options: ["na päť rokov", "na rok", "na dva roky", "na neurčito"]
+        answer: "na päť rokov"
+    items:
+      - key: "text-b2b:flat-hunting-1"
+        text: "Cuando me mudé a Madrid, nadie me dijo lo difícil que era encontrar piso."
+        meaning: "Keď som sa sťahoval do Madridu, nikto mi nepovedal, aké ťažké je nájsť byt."
+      - key: "text-b2b:flat-hunting-2"
+        text: "Por mucho que buscaba en los portales, los pisos desaparecían en pocas horas."
+        meaning: "Nech som hľadal na portáloch akokoľvek, byty mizli za pár hodín."
+      - key: "text-b2b:flat-hunting-3"
+        text: "En las visitas había veinte personas, y los caseros exigían dos meses de fianza y tres nóminas."
+        meaning: "Na obhliadkach bolo dvadsať ľudí a prenajímatelia požadovali dvojmesačnú kauciu a tri výplatné pásky."
+      - key: "text-b2b:flat-hunting-4"
+        text: "Un piso estaba tan mal que la cocina estaba rota y las ventanas no se podían abrir."
+        meaning: "Jeden byt bol v takom zlom stave, že kuchyňa bola rozbitá a okná sa nedali otvoriť."
+      - key: "text-b2b:flat-hunting-5"
+        text: "Después de dos meses, por fin encontré un piso amueblado cuyo propietario era muy majo."
+        meaning: "Po dvoch mesiacoch som konečne našiel zariadený byt, ktorého majiteľ bol veľmi milý."
+      - key: "text-b2b:flat-hunting-6"
+        text: "No es grande, pero tiene mucha luz y está en un barrio tranquilo."
+        meaning: "Nie je veľký, ale má veľa svetla a je v pokojnej štvrti."
+      - key: "text-b2b:flat-hunting-7"
+        text: "Lo mejor de todo es que el contrato de alquiler es de cinco años."
+        meaning: "Najlepšie zo všetkého je, že nájomná zmluva je na päť rokov."
+  - id: "remote-work"
+    title: "Práca z domu"
+    note: "Výhody a nevýhody (a medida que, en cuanto a, de hecho, por cierto)."
+    glossary:
+      - { text: "desplazarse", meaning: "dochádzať, presúvať sa" }
+      - { text: "ahorrar", meaning: "ušetriť" }
+      - { text: "aislado", meaning: "izolovaný" }
+      - { text: "los compañeros", meaning: "kolegovia" }
+      - { text: "el horario", meaning: "pracovný čas, rozvrh" }
+      - { text: "desconectar", meaning: "vypnúť (od práce)" }
+      - { text: "híbrido", meaning: "hybridný" }
+    questions:
+      - question: "Aká je najjasnejšia výhoda?"
+        options: ["netreba dochádzať", "vyšší plat", "viac dovolenky", "lepší šéf"]
+        answer: "netreba dochádzať"
+      - question: "Ako sa cítia mnohí zamestnanci?"
+        options: ["izolovaní od kolegov", "šťastnejší", "unavenejší z cestovania", "lepšie platení"]
+        answer: "izolovaní od kolegov"
+      - question: "Čo je časom ťažšie?"
+        options: ["vypnúť po práci", "nájsť prácu", "vstávať", "hovoriť s rodinou"]
+        answer: "vypnúť po práci"
+      - question: "Aký model si vyberá čoraz viac firiem?"
+        options: ["hybridný", "len kancelária", "len z domu", "štvordňový týždeň"]
+        answer: "hybridný"
+    items:
+      - key: "text-b2b:remote-work-1"
+        text: "Desde hace unos años, muchas empresas españolas permiten el teletrabajo."
+        meaning: "Už niekoľko rokov mnohé španielske firmy umožňujú prácu z domu."
+      - key: "text-b2b:remote-work-2"
+        text: "La ventaja más clara es que no hay que desplazarse, de modo que se ahorra tiempo y dinero."
+        meaning: "Najjasnejšou výhodou je, že netreba dochádzať, takže sa šetrí čas aj peniaze."
+      - key: "text-b2b:remote-work-3"
+        text: "En cuanto a los inconvenientes, muchos trabajadores se sienten aislados de sus compañeros."
+        meaning: "Čo sa týka nevýhod, mnohí zamestnanci sa cítia izolovaní od kolegov."
+      - key: "text-b2b:remote-work-4"
+        text: "Además, a medida que pasan los meses, es más difícil desconectar al terminar el horario."
+        meaning: "Okrem toho, ako plynú mesiace, je ťažšie po skončení pracovného času vypnúť."
+      - key: "text-b2b:remote-work-5"
+        text: "De hecho, algunas personas dicen que trabajan más horas en casa que en la oficina."
+        meaning: "Niektorí ľudia dokonca hovoria, že doma pracujú viac hodín ako v kancelárii."
+      - key: "text-b2b:remote-work-6"
+        text: "Por eso, cada vez más empresas eligen un modelo híbrido: dos días en casa y tres en la oficina."
+        meaning: "Preto si čoraz viac firiem vyberá hybridný model: dva dni doma a tri v kancelárii."
+  - id: "letter"
+    title: "List babičke"
+    note: "Osobný list (zdrobneniny, me alegré de que, acordarse de, hacer ilusión)."
+    glossary:
+      - { text: "querida", meaning: "milá (v oslovení listu)" }
+      - { text: "la morriña", meaning: "clivota za domovom (Galícia)" }
+      - { text: "echar de menos", meaning: "chýbať (te echo de menos = chýbaš mi)" }
+      - { text: "el caldo", meaning: "vývar, polievka" }
+      - { text: "un abrazo muy fuerte", meaning: "silné objatie (na konci listu)" }
+      - { text: "tu nieta", meaning: "tvoja vnučka" }
+    questions:
+      - question: "Kde žije Lucía?"
+        options: ["v Londýne", "v Madride", "na dedine", "v Barcelone"]
+        answer: "v Londýne"
+      - question: "Na čo si často spomína?"
+        options: ["na babičkin domček a vývar", "na školu", "na kamarátov", "na more"]
+        answer: "na babičkin domček a vývar"
+      - question: "Na čo sa teší?"
+        options: ["že babičku navštívi na Vianoce", "na novú prácu", "na leto", "na sviatky v Londýne"]
+        answer: "že babičku navštívi na Vianoce"
+    items:
+      - key: "text-b2b:letter-1"
+        text: "Querida abuelita: me alegré muchísimo de que me escribieras la semana pasada."
+        meaning: "Milá babička, veľmi ma potešilo, že si mi minulý týždeň napísala."
+      - key: "text-b2b:letter-2"
+        text: "Aquí en Londres todo va bien, aunque a veces tengo un poco de morriña."
+        meaning: "Tu v Londýne je všetko v poriadku, hoci niekedy mám trochu clivotu za domovom."
+      - key: "text-b2b:letter-3"
+        text: "Me acuerdo mucho de tu casita en el pueblo y de tu caldo de los domingos."
+        meaning: "Často si spomínam na tvoj domček na dedine a na tvoj nedeľný vývar."
+      - key: "text-b2b:letter-4"
+        text: "Por mucho que lo intento, aquí nadie cocina como tú."
+        meaning: "Nech sa snažím akokoľvek, nikto tu nevarí ako ty."
+      - key: "text-b2b:letter-5"
+        text: "Me hace mucha ilusión ir a verte en Navidad."
+        meaning: "Veľmi sa teším, že ťa na Vianoce prídem pozrieť."
+      - key: "text-b2b:letter-6"
+        text: "Te echo mucho de menos. Un abrazo muy fuerte de tu nieta, Lucía."
+        meaning: "Veľmi mi chýbaš. Silno ťa objíma tvoja vnučka Lucía."
+  - id: "stress"
+    title: "Keď je toho priveľa"
+    note: "Text o strese (ponerse a, dejar de, en caso de que, lo importante es que)."
+    glossary:
+      - { text: "acumular", meaning: "nahromadiť" }
+      - { text: "el sueño", meaning: "spánok; sen" }
+      - { text: "el psicólogo", meaning: "psychológ" }
+      - { text: "pedir ayuda", meaning: "požiadať o pomoc" }
+      - { text: "el cuerpo", meaning: "telo" }
+      - { text: "la señal", meaning: "signál, znamenie" }
+    questions:
+      - question: "Ako sa autor cítil minulý rok?"
+        options: ["zavalený prácou", "šťastný", "znudený", "osamelý"]
+        answer: "zavalený prácou"
+      - question: "Čo sa mu stalo na porade?"
+        options: ["rozplakal sa", "zaspal", "pohádal sa so šéfom", "odišiel"]
+        answer: "rozplakal sa"
+      - question: "Čo prestal robiť?"
+        options: ["nosiť si prácu domov", "chodiť do práce", "športovať", "stretávať sa s kamarátmi"]
+        answer: "nosiť si prácu domov"
+      - question: "Čo radí čitateľovi?"
+        options: ["včas požiadať o pomoc", "zmeniť prácu", "viac pracovať", "nikomu to nehovoriť"]
+        answer: "včas požiadať o pomoc"
+    items:
+      - key: "text-b2b:stress-1"
+        text: "El año pasado empecé a sentirme agobiado: acumulaba trabajo y dormía mal."
+        meaning: "Minulý rok som sa začal cítiť zavalený: hromadila sa mi práca a zle som spal."
+      - key: "text-b2b:stress-2"
+        text: "Un día, en medio de una reunión, me puse a llorar sin saber por qué."
+        meaning: "Jedného dňa som sa uprostred porady rozplakal a nevedel som prečo."
+      - key: "text-b2b:stress-3"
+        text: "Fue entonces cuando me di cuenta de que mi cuerpo me estaba mandando una señal."
+        meaning: "Vtedy som si uvedomil, že mi telo vysiela signál."
+      - key: "text-b2b:stress-4"
+        text: "Dejé de llevarme trabajo a casa y empecé a ir a un psicólogo."
+        meaning: "Prestal som si nosiť prácu domov a začal som chodiť k psychológovi."
+      - key: "text-b2b:stress-5"
+        text: "Al principio me daba vergüenza, pero ahora pienso que la salud mental es tan importante como la física."
+        meaning: "Spočiatku som sa hanbil, ale teraz si myslím, že duševné zdravie je rovnako dôležité ako fyzické."
+      - key: "text-b2b:stress-6"
+        text: "En caso de que te sientas así, lo importante es que pidas ayuda a tiempo."
+        meaning: "Ak sa tak cítiš, dôležité je, aby si včas požiadal o pomoc."

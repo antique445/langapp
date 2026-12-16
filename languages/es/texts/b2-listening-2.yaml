@@ -1,0 +1,269 @@
+# Počúvanie B2, 2. časť: rozhovory, hovorová reč a správy. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí, `note` = rečník. Kľúč položky (key) je trvalý: nemeň ho.
+id: es-b2-listening-2
+title: "Počúvanie B2 – rozhovory, 2. časť"
+description: "U lekárky, kaucia za byt, hovorová reč pri pive, správy z Madridu a rozhovor po pohovore. Najprv len počúvaš, text uvidíš až po otázkach."
+level: B2
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "health-centre"
+    title: "V zdravotnom stredisku"
+    note: "Pacientka u lekárky (síntomas, estar de baja, en caso de que)."
+    glossary:
+      - { text: "la garganta", meaning: "hrdlo" }
+      - { text: "la tos", meaning: "kašeľ" }
+      - { text: "la gripe", meaning: "chrípka" }
+      - { text: "el antibiótico", meaning: "antibiotikum" }
+      - { text: "el reposo", meaning: "pokoj na lôžku" }
+      - { text: "el justificante", meaning: "potvrdenie (pre zamestnávateľa)" }
+    questions:
+      - question: "Aké príznaky má pacientka?"
+        options: ["bolesť hrdla, kašeľ a horúčku", "bolesť chrbta", "bolesť zuba", "bolesť brucha"]
+        answer: "bolesť hrdla, kašeľ a horúčku"
+      - question: "Čo jej je?"
+        options: ["chrípka", "angína", "alergia", "zlomenina"]
+        answer: "chrípka"
+      - question: "Prečo nechce ísť do práce?"
+        options: ["nechce nakaziť deti v škôlke", "je unavená", "má dovolenku", "šéf je chorý"]
+        answer: "nechce nakaziť deti v škôlke"
+      - question: "Na ako dlho dostane PN?"
+        options: ["päť dní", "týždeň", "dva dni", "mesiac"]
+        answer: "päť dní"
+    items:
+      - key: "listen-b2b:health-centre-1"
+        text: "Buenos días. ¿Qué síntomas tiene?"
+        meaning: "Dobrý deň. Aké máte príznaky?"
+        note: "Lekárka"
+      - key: "listen-b2b:health-centre-2"
+        text: "Desde el lunes me duele la garganta y tengo mucha tos. Anoche tuve fiebre."
+        meaning: "Od pondelka ma bolí hrdlo a veľmi kašlem. Včera večer som mala horúčku."
+        note: "Pacientka"
+      - key: "listen-b2b:health-centre-3"
+        text: "A ver… Parece una gripe. No hace falta tomar antibióticos."
+        meaning: "Pozrime sa… Vyzerá to na chrípku. Antibiotiká netreba."
+        note: "Lekárka"
+      - key: "listen-b2b:health-centre-4"
+        text: "El tratamiento es reposo, mucha agua y paracetamol en caso de que tenga fiebre."
+        meaning: "Liečba je pokoj na lôžku, veľa vody a paracetamol, ak budete mať horúčku."
+        note: "Lekárka"
+      - key: "listen-b2b:health-centre-5"
+        text: "¿Puedo ir a trabajar? Trabajo en una guardería y no quiero contagiar a los niños."
+        meaning: "Môžem ísť do práce? Pracujem v škôlke a nechcem nakaziť deti."
+        note: "Pacientka"
+      - key: "listen-b2b:health-centre-6"
+        text: "No, mejor no. Le doy la baja para cinco días y un justificante para su empresa."
+        meaning: "Nie, radšej nie. Dám vám PN na päť dní a potvrdenie pre zamestnávateľa."
+        note: "Lekárka"
+      - key: "listen-b2b:health-centre-7"
+        text: "Si no se recupera en una semana, pida otra cita."
+        meaning: "Ak sa do týždňa nezotavíte, objednajte sa znova."
+        note: "Lekárka"
+  - id: "deposit"
+    title: "Kaucia"
+    note: "Nájomník volá prenajímateľovi (fianza, con tal de que, a no ser que, estar + príčastie)."
+    glossary:
+      - { text: "devolver", meaning: "vrátiť" }
+      - { text: "la mancha", meaning: "škvrna" }
+      - { text: "la pared", meaning: "stena" }
+      - { text: "pintar", meaning: "maľovať" }
+      - { text: "las llaves", meaning: "kľúče" }
+      - { text: "descontar", meaning: "odpočítať" }
+    questions:
+      - question: "Kde nechal nájomník kľúče?"
+        options: ["v schránke", "u suseda", "na stole", "u realitky"]
+        answer: "v schránke"
+      - question: "Čo našiel prenajímateľ?"
+        options: ["škvrny na stene", "rozbité okno", "špinavú kuchyňu", "nič"]
+        answer: "škvrny na stene"
+      - question: "Ako nájomník dokáže, že škvrny tam boli?"
+        options: ["má fotky z prvého dňa", "má svedka", "má zmluvu", "nevie to dokázať"]
+        answer: "má fotky z prvého dňa"
+      - question: "Čo má poslať?"
+        options: ["číslo účtu e-mailom", "fotky", "kľúče", "zmluvu"]
+        answer: "číslo účtu e-mailom"
+    items:
+      - key: "listen-b2b:deposit-1"
+        text: "Hola, Fernando. Le llamo por lo de la fianza. Ya le he dejado las llaves en el buzón."
+        meaning: "Dobrý deň, Fernando. Volám kvôli kaucii. Kľúče som vám už nechal v schránke."
+        note: "Nájomník"
+      - key: "listen-b2b:deposit-2"
+        text: "Sí, ya he visto el piso. Está bastante limpio, pero hay manchas en la pared del salón."
+        meaning: "Áno, byt som už videl. Je celkom čistý, ale na stene v obývačke sú škvrny."
+        note: "Prenajímateľ"
+      - key: "listen-b2b:deposit-3"
+        text: "Esas manchas ya estaban cuando entré. Las tengo en las fotos del primer día."
+        meaning: "Tie škvrny tam boli, už keď som sa nasťahoval. Mám ich na fotkách z prvého dňa."
+        note: "Nájomník"
+      - key: "listen-b2b:deposit-4"
+        text: "Vaya, no me acordaba. Entonces le devuelvo la fianza entera, a no ser que encuentre algo más."
+        meaning: "Aha, nepamätal som si. Tak vám vrátim celú kauciu, ibaže by som našiel ešte niečo."
+        note: "Prenajímateľ"
+      - key: "listen-b2b:deposit-5"
+        text: "Perfecto. ¿Cuándo me la podría devolver?"
+        meaning: "Výborne. Kedy by ste mi ju mohli vrátiť?"
+        note: "Nájomník"
+      - key: "listen-b2b:deposit-6"
+        text: "Esta semana, con tal de que me mande su número de cuenta por correo."
+        meaning: "Tento týždeň, len mi pošlite číslo účtu e-mailom."
+        note: "Prenajímateľ"
+      - key: "listen-b2b:deposit-7"
+        text: "Se lo mando ahora mismo. Muchas gracias por todo."
+        meaning: "Hneď vám ho pošlem. Ďakujem za všetko."
+        note: "Nájomník"
+  - id: "colloquial-chat"
+    title: "Na pivo s kamarátom"
+    note: "Dvaja kamaráti z Madridu hovoria hovorovo (guay, molar, currar, flipar, estar hecho polvo)."
+    glossary:
+      - { text: "la caña", meaning: "malé čapované pivo" }
+      - { text: "¿qué tal…?", meaning: "ako sa máš / ako ide…?" }
+      - { text: "el jefe", meaning: "šéf" }
+      - { text: "pagar bien", meaning: "dobre platiť" }
+      - { text: "un montón", meaning: "strašne veľa (hovorovo)" }
+      - { text: "venga", meaning: "no tak, poď; dobre" }
+    questions:
+      - question: "Ako sa Javimu páči nová práca?"
+        options: ["veľmi sa mu páči", "nepáči sa mu", "je mu to jedno", "chce odísť"]
+        answer: "veľmi sa mu páči"
+      - question: "Aký je Javi dnes?"
+        options: ["úplne vyčerpaný", "nadšený", "chorý", "nahnevaný"]
+        answer: "úplne vyčerpaný"
+      - question: "Čo sa stalo Danimu v práci?"
+        options: ["šéf odstúpil", "dostal výpoveď", "dostal povýšenie", "zmenil prácu"]
+        answer: "šéf odstúpil"
+      - question: "Čo navrhne Dani na konci?"
+        options: ["ešte jedno pivo", "ísť domov", "ísť na večeru", "stretnúť sa cez víkend"]
+        answer: "ešte jedno pivo"
+    items:
+      - key: "listen-b2b:colloquial-chat-1"
+        text: "¡Tío, cuánto tiempo! ¿Qué tal el curro nuevo?"
+        meaning: "Kamoš, koľko sme sa nevideli! Ako ide nová robota?"
+        note: "Dani"
+      - key: "listen-b2b:colloquial-chat-2"
+        text: "Pues mola mucho, la verdad. Mis compañeros son muy majos."
+        meaning: "No, fakt sa mi to páči. Kolegovia sú veľmi fajn."
+        note: "Javi"
+      - key: "listen-b2b:colloquial-chat-3"
+        text: "¡Qué guay! ¿Y pagan bien?"
+        meaning: "Super! A platia dobre?"
+        note: "Dani"
+      - key: "listen-b2b:colloquial-chat-4"
+        text: "Bastante bien, pero curro un montón. Hoy estoy hecho polvo."
+        meaning: "Celkom dobre, ale makám strašne veľa. Dnes som úplne hotový."
+        note: "Javi"
+      - key: "listen-b2b:colloquial-chat-5"
+        text: "Pues yo he flipado: mi jefe ha dimitido esta mañana sin decir nada."
+        meaning: "No a ja som bol v šoku: môj šéf dnes ráno odstúpil a nič nepovedal."
+        note: "Dani"
+      - key: "listen-b2b:colloquial-chat-6"
+        text: "¡Qué fuerte! ¿Y ahora quién es el jefe?"
+        meaning: "To je silné! A kto je teraz šéf?"
+        note: "Javi"
+      - key: "listen-b2b:colloquial-chat-7"
+        text: "Ni idea. Venga, otra caña y te lo cuento todo."
+        meaning: "Netuším. Poď, ešte jedno pivo a všetko ti porozprávam."
+        note: "Dani"
+  - id: "radio-news"
+    title: "Správy v rádiu"
+    note: "Krátke správy z mesta (trpný rod, estar + príčastie, el alcalde, la medida)."
+    glossary:
+      - { text: "la Gran Vía", meaning: "hlavná ulica v Madride" }
+      - { text: "peatonal", meaning: "pešia (zóna)" }
+      - { text: "el tráfico", meaning: "doprava" }
+      - { text: "los comerciantes", meaning: "obchodníci" }
+      - { text: "la contaminación", meaning: "znečistenie" }
+      - { text: "las obras", meaning: "stavebné práce" }
+    questions:
+      - question: "Čo oznámil primátor?"
+        options: ["centrum bude cez víkendy uzavreté pre autá", "nové parkovisko", "lacnejšie metro", "novú ulicu"]
+        answer: "centrum bude cez víkendy uzavreté pre autá"
+      - question: "Prečo opatrenie zaviedli?"
+        options: ["aby sa znížilo znečistenie", "kvôli turistom", "kvôli stavbe", "kvôli hluku"]
+        answer: "aby sa znížilo znečistenie"
+      - question: "Kto nesúhlasí?"
+        options: ["mnohí obchodníci", "obyvatelia centra", "turisti", "taxikári"]
+        answer: "mnohí obchodníci"
+      - question: "Prečo je Gran Vía uzavretá?"
+        options: ["pre stavebné práce", "pre protest", "pre oslavu", "pre nehodu"]
+        answer: "pre stavebné práce"
+    items:
+      - key: "listen-b2b:radio-news-1"
+        text: "Buenas tardes. Empezamos con las noticias de la ciudad."
+        meaning: "Dobrý deň. Začíname správami z mesta."
+        note: "Moderátor"
+      - key: "listen-b2b:radio-news-2"
+        text: "El alcalde ha anunciado una nueva medida: desde marzo, el centro estará cerrado al tráfico los fines de semana."
+        meaning: "Primátor oznámil nové opatrenie: od marca bude centrum cez víkendy uzavreté pre dopravu."
+        note: "Moderátor"
+      - key: "listen-b2b:radio-news-3"
+        text: "La medida ha sido aprobada esta mañana por el ayuntamiento para reducir la contaminación."
+        meaning: "Opatrenie dnes ráno schválil mestský úrad, aby sa znížilo znečistenie."
+        note: "Reportérka"
+      - key: "listen-b2b:radio-news-4"
+        text: "Sin embargo, muchos comerciantes no están de acuerdo y han organizado una protesta para el jueves."
+        meaning: "Mnohí obchodníci však nesúhlasia a na štvrtok zorganizovali protest."
+        note: "Reportérka"
+      - key: "listen-b2b:radio-news-5"
+        text: "Dicen que, si los clientes no pueden llegar en coche, venderán mucho menos."
+        meaning: "Hovoria, že ak zákazníci nebudú môcť prísť autom, budú predávať oveľa menej."
+        note: "Reportérka"
+      - key: "listen-b2b:radio-news-6"
+        text: "Por cierto, recordamos que la Gran Vía sigue cortada por obras hasta el viernes."
+        meaning: "Mimochodom, pripomíname, že Gran Vía je pre stavebné práce stále uzavretá až do piatku."
+        note: "Moderátor"
+  - id: "after-interview"
+    title: "Po pohovore"
+    note: "Kamarátky sa rozprávajú o pracovnom pohovore (nepriame otázky, me preguntó si…)."
+    glossary:
+      - { text: "¿qué tal te ha ido?", meaning: "ako ti to išlo?" }
+      - { text: "nerviosa", meaning: "nervózna" }
+      - { text: "contestar", meaning: "odpovedať" }
+      - { text: "el defecto", meaning: "slabina, chyba" }
+      - { text: "cruzar los dedos", meaning: "držať palce" }
+    questions:
+      - question: "Ako sa Carmen na pohovore cítila?"
+        options: ["bola veľmi nervózna", "bola pokojná", "nudila sa", "bola nahnevaná"]
+        answer: "bola veľmi nervózna"
+      - question: "Na čo sa riaditeľka spýtala?"
+        options: ["či je ochotná cestovať", "koľko chce zarábať", "kde býva", "či má deti"]
+        answer: "či je ochotná cestovať"
+      - question: "Akú slabinu uviedla?"
+        options: ["je príliš veľká perfekcionistka", "chodí neskoro", "nevie po anglicky", "je hanblivá"]
+        answer: "je príliš veľká perfekcionistka"
+      - question: "Kedy jej zavolajú?"
+        options: ["do piatku", "zajtra", "o mesiac", "dnes večer"]
+        answer: "do piatku"
+    items:
+      - key: "listen-b2b:after-interview-1"
+        text: "¡Hola! ¿Qué tal te ha ido la entrevista de trabajo?"
+        meaning: "Ahoj! Ako ti išiel pracovný pohovor?"
+        note: "Irene"
+      - key: "listen-b2b:after-interview-2"
+        text: "Creo que bien, aunque estaba muy nerviosa."
+        meaning: "Myslím, že dobre, hoci som bola veľmi nervózna."
+        note: "Carmen"
+      - key: "listen-b2b:after-interview-3"
+        text: "¿Y qué te preguntaron?"
+        meaning: "A na čo sa ťa pýtali?"
+        note: "Irene"
+      - key: "listen-b2b:after-interview-4"
+        text: "Primero me preguntaron por qué quería trabajar con ellos y qué experiencia laboral tenía."
+        meaning: "Najprv sa ma spýtali, prečo s nimi chcem pracovať a aké mám pracovné skúsenosti."
+        note: "Carmen"
+      - key: "listen-b2b:after-interview-5"
+        text: "Luego la directora me preguntó si estaba dispuesta a viajar y cuál era mi mayor defecto."
+        meaning: "Potom sa ma riaditeľka spýtala, či som ochotná cestovať a aká je moja najväčšia slabina."
+        note: "Carmen"
+      - key: "listen-b2b:after-interview-6"
+        text: "¿Y qué le contestaste?"
+        meaning: "A čo si jej odpovedala?"
+        note: "Irene"
+      - key: "listen-b2b:after-interview-7"
+        text: "Que a veces soy demasiado perfeccionista. Me dijeron que me llamarían antes del viernes."
+        meaning: "Že som niekedy príliš veľká perfekcionistka. Povedali mi, že mi zavolajú do piatku."
+        note: "Carmen"
+      - key: "listen-b2b:after-interview-8"
+        text: "¡Pues cruzo los dedos por ti!"
+        meaning: "Tak ti držím palce!"
+        note: "Irene"

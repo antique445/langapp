@@ -41,6 +41,10 @@ def test_spanish_decks():
         "es-b2-grammar",
         "es-b2-texts",
         "es-b2-listening",
+        "es-b2-words-2",
+        "es-b2-grammar-2",
+        "es-b2-texts-2",
+        "es-b2-listening-2",
     ]
     words = [
         item
@@ -154,6 +158,22 @@ def test_spanish_b2():
     assert language.items["grammar:b2-third-conditional-1"].item.text.startswith("Si hubiera")
     assert len(language.decks["es-b2-texts"].groups) == 5
     listening = language.decks["es-b2-listening"]
+    assert listening.listening and len(listening.groups) == 5
+    for group in listening.groups:
+        assert group.questions and all(item.note for item in group.items), group.id
+
+
+def test_spanish_b2_second_part():
+    language = spanish()
+    words = language.decks["es-b2-words-2"]
+    assert words.level == "B2" and sum(len(g.items) for g in words.groups) == 96
+    # Hovorová reč zo Španielska.
+    assert language.items["vocab:currar"].item.meaning == "makať, pracovať"
+    grammar = language.decks["es-b2-grammar-2"]
+    assert len(grammar.groups) == 12 and sum(len(g.items) for g in grammar.groups) == 61
+    assert language.items["grammar:b2-cuyo-1"].item.text.startswith("Es el chico cuya")
+    assert len(language.decks["es-b2-texts-2"].groups) == 5
+    listening = language.decks["es-b2-listening-2"]
     assert listening.listening and len(listening.groups) == 5
     for group in listening.groups:
         assert group.questions and all(item.note for item in group.items), group.id
