@@ -657,7 +657,7 @@ groups:
         onyomi: ["シ"]
         kunyomi: ["おも(う)"]
         examples:
-          - { text: "思う", reading: "omō", meaning: "myslieť si" }
+          - { text: "思う", reading: "omou", meaning: "myslieť si" }
           - { text: "思い出", reading: "omoide", meaning: "spomienka" }
       - key: "kanji:住"
         text: "住"

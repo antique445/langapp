@@ -526,7 +526,7 @@ groups:
       - key: kword:omo
         text: "思う"
         kana: "おもう"
-        reading: "omō"
+        reading: "omou"
         meaning: "myslieť si"
       - key: kword:wakaru
         text: "分かる"

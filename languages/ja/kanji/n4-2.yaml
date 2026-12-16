@@ -88,7 +88,7 @@ groups:
         kunyomi: ["とお(る)", "かよ(う)"]
         examples:
           - { text: "通る", reading: "tōru", meaning: "prejsť (cez)" }
-          - { text: "通う", reading: "kayō", meaning: "dochádzať (do školy)" }
+          - { text: "通う", reading: "kayou", meaning: "dochádzať (do školy)" }
       - key: "kanji:進"
         text: "進"
         reading: "shin / susu(mu)"
