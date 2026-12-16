@@ -200,6 +200,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "kanji-words-5",
         "n3-words-1",
         "n3-grammar-1",
+        "texts-6",
+        "n3-listening-1",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -565,3 +567,25 @@ def test_n3_first_part():
     assert sum(len(group.items) for group in grammar.groups) == 43
     # Príslovky s に sa v latinke píšu oddelene.
     assert language.items["vocab:tamani"].item.reading == "tama ni"
+
+
+def test_n3_texts_and_listening():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    known = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1", "kanji-n4-2", "kanji-n4-3", "kanji-n4-4")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    for deck_id in ("texts-6", "n3-listening-1"):
+        deck = language.decks[deck_id]
+        assert deck.level == "N3" and len(deck.groups) == 6
+        for group in deck.groups:
+            assert group.questions and group.glossary, group.id
+            for item in group.items:
+                assert item.kana and item.reading, item.key
+                assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+    assert language.decks["n3-listening-1"].listening
+    # Každý rozhovor má dvoch rečníkov (iný hlas).
+    for group in language.decks["n3-listening-1"].groups:
+        assert len({item.note for item in group.items}) == 2, group.id
