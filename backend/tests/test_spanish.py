@@ -25,6 +25,10 @@ def test_spanish_decks():
         "es-a1-listening",
         "es-a1-words-2",
         "es-a1-grammar-2",
+        "es-a2-words",
+        "es-a2-grammar",
+        "es-a2-texts",
+        "es-a2-listening",
     ]
     words = [
         item
@@ -82,3 +86,14 @@ def test_spanish_second_part():
     grammar = language.decks["es-a1-grammar-2"]
     assert len(grammar.groups) == 12
     assert language.items["grammar:perfect-2"].item.text == "¿Has comido ya?"
+
+
+def test_spanish_a2():
+    language = spanish()
+    assert language.decks["es-a2-words"].level == "A2"
+    assert sum(len(g.items) for g in language.decks["es-a2-words"].groups) == 97
+    assert len(language.decks["es-a2-grammar"].groups) == 12
+    assert language.items["grammar:a2-preterite-irregular-1"].item.text == "Fui a Madrid en tren."
+    assert len(language.decks["es-a2-texts"].groups) == 5
+    listening = language.decks["es-a2-listening"]
+    assert listening.listening and len(listening.groups) == 5
