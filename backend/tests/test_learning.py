@@ -167,6 +167,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-grammar-verbs",
         "n5-describing",
         "n5-grammar-adjectives",
+        "n5-more",
+        "n5-grammar-more",
         "n5-texts",
         "kanji-n5",
         "n5-kanji-words",
@@ -287,3 +289,13 @@ def test_n4_verbs_and_verb_forms():
     item = language.items["grammar:te-sequence-1"].item
     assert item.text.split() == ["あさ", "おきて、", "シャワー", "を", "あびます"]
     assert item.reading == "asa okite, shawā o abimasu"
+
+
+def test_fourth_batch_of_vocabulary_and_grammar():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert sum(len(g.items) for g in language.decks["n5-more"].groups) == 90
+    assert language.items["vocab:kazoku"].item.kanji == "家族"
+    grammar = language.decks["n5-grammar-more"]
+    assert len(grammar.groups) == 7
+    item = language.items["grammar:giving-3"].item
+    assert item.text.split() == ["あね", "が", "わたし", "に", "かばん", "を", "くれました"]
