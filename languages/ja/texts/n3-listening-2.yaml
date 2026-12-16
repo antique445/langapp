@@ -1,0 +1,256 @@
+# Počúvanie N3, 2. časť: rozhovory s gramatikou N3 2. časti (～てほしい, ～うちに, ～たびに, ～ところだった…) a kanji N5–N3.
+# Položky sú repliky: `text` s kanji, `kana` celá veta kanou, `note` = rečník.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n3-listening-2
+title: "Počúvanie N3 – rozhovory, 2. časť"
+description: "Termín v práci, stretnutie po rokoch, obchod s mobilmi a meškanie. Najprv len počúvaš, text uvidíš až po otázkach."
+level: N3
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "deadline"
+    title: "Termín"
+    note: "Vedúci a zamestnanec Tanaka v kancelárii (～てほしい, ～わけには いかない)."
+    glossary:
+      - { text: "しりょう", reading: "shiryō", meaning: "podklady, materiály" }
+      - { text: "まで に", reading: "made ni", meaning: "do (termínu)" }
+      - { text: "ほか の", reading: "hoka no", meaning: "iný, ostatný" }
+      - { text: "やる", reading: "yaru", meaning: "urobiť (hovorovo)" }
+      - { text: "おくる", reading: "okuru", meaning: "poslať" }
+    questions:
+      - question: "Čo má Tanaka urobiť?"
+        options: ["dať dokopy podklady do zajtra", "zorganizovať poradu", "zavolať Suzukimu", "napísať správu"]
+        answer: "dať dokopy podklady do zajtra"
+      - question: "Prečo je to súrne?"
+        options: ["budú sa používať na porade", "šéf odchádza", "klient čaká", "je piatok"]
+        answer: "budú sa používať na porade"
+      - question: "Čo urobí Tanaka?"
+        options: ["zostane nadčas", "požiada o pomoc", "odmietne", "urobí to budúci týždeň"]
+        answer: "zostane nadčas"
+      - question: "Koho sa má spýtať, keď niečomu nerozumie?"
+        options: ["Suzukiho", "vedúceho", "nikoho", "zákazníka"]
+        answer: "Suzukiho"
+    items:
+      - key: listen6:deadline-1
+        text: "田中さん、 この 資料、 あした まで に まとめて ほしい ん だ けど。"
+        kana: "たなかさん、 この しりょう、 あした まで に まとめて ほしい ん だ けど。"
+        reading: "Tanaka-san, kono shiryō, ashita made ni matomete hoshii n da kedo."
+        meaning: "Tanaka-san, chcel by som, aby ste tieto podklady dali dokopy do zajtra."
+        note: "Vedúci"
+      - key: listen6:deadline-2
+        text: "あした です か。 ほか の 仕事 も しめきり が 近くて…"
+        kana: "あした です か。 ほか の しごと も しめきり が ちかくて…"
+        reading: "Ashita desu ka. Hoka no shigoto mo shimekiri ga chikakute…"
+        meaning: "Do zajtra? Aj pri inej práci sa mi blíži termín…"
+        note: "Tanaka"
+      - key: listen6:deadline-3
+        text: "会議 で 使う から、 おくれる わけ には いかない ん だ。"
+        kana: "かいぎ で つかう から、 おくれる わけ には いかない ん だ。"
+        reading: "Kaigi de tsukau kara, okureru wake ni wa ikanai n da."
+        meaning: "Budú sa používať na porade, takže si nemôžeme dovoliť meškanie."
+        note: "Vedúci"
+      - key: listen6:deadline-4
+        text: "分かりました。 では、 今日 は ざんぎょう して やります。"
+        kana: "わかりました。 では、 きょう は ざんぎょう して やります。"
+        reading: "Wakarimashita. De wa, kyō wa zangyō shite yarimasu."
+        meaning: "Rozumiem. Tak dnes zostanem nadčas a urobím to."
+        note: "Tanaka"
+      - key: listen6:deadline-5
+        text: "助かる よ。 もし 分からない こと が あったら、 すずきさん に 聞いて。"
+        kana: "たすかる よ。 もし わからない こと が あったら、 すずきさん に きいて。"
+        reading: "Tasukaru yo. Moshi wakaranai koto ga attara, Suzuki-san ni kiite."
+        meaning: "To mi pomôže. Keby ste niečomu nerozumeli, spýtajte sa Suzukiho."
+        note: "Vedúci"
+      - key: listen6:deadline-6
+        text: "はい。 できたら すぐ 送ります。"
+        kana: "はい。 できたら すぐ おくります。"
+        reading: "Hai. Dekitara sugu okurimasu."
+        meaning: "Dobre. Hneď ako to bude hotové, pošlem vám to."
+        note: "Tanaka"
+  - id: "reunion"
+    title: "Po rokoch"
+    note: "Bývalí spolužiaci Ken a Yui sa stretli v kaviarni pri škole. Hovoria neformálne (なつかしい, ～たびに, ～うちに, ～っぽい)."
+    glossary:
+      - { text: "ひさしぶり", reading: "hisashiburi", meaning: "dlho sme sa nevideli" }
+      - { text: "変わる", reading: "kawaru", meaning: "zmeniť sa" }
+      - { text: "こうこう", reading: "kōkō", meaning: "stredná škola" }
+      - { text: "帰り", reading: "kaeri", meaning: "cesta domov" }
+      - { text: "あの ころ", reading: "ano koro", meaning: "tie časy" }
+      - { text: "集まる", reading: "atsumaru", meaning: "zísť sa" }
+    questions:
+      - question: "Kde sa stretli?"
+        options: ["v kaviarni, kam chodili zo školy", "v škole", "na stanici", "na svadbe"]
+        answer: "v kaviarni, kam chodili zo školy"
+      - question: "Čo hovorí Ken o Yui?"
+        options: ["vôbec sa nezmenila", "veľmi sa zmenila", "vyzerá unavená", "zostarla"]
+        answer: "vôbec sa nezmenila"
+      - question: "Čo navrhne Ken?"
+        options: ["znova sa zísť", "ísť na výlet", "ísť do školy", "zavolať učiteľovi"]
+        answer: "znova sa zísť"
+      - question: "Prečo sa ozve Yui?"
+        options: ["Ken je zábudlivý", "Ken nemá telefón", "Ken je zaneprázdnený", "Ken nechce"]
+        answer: "Ken je zábudlivý"
+    items:
+      - key: listen6:reunion-1
+        text: "ゆい！ ひさしぶり！ 全然 変わって ない ね。"
+        kana: "ゆい！ ひさしぶり！ ぜんぜん かわって ない ね。"
+        reading: "Yui! Hisashiburi! Zenzen kawatte nai ne."
+        meaning: "Yui! Dlho sme sa nevideli! Vôbec si sa nezmenila."
+        note: "Ken"
+      - key: listen6:reunion-2
+        text: "ケン も。 こうこう の 時 と 同じ で、 なつかしい なあ。"
+        kana: "ケン も。 こうこう の とき と おなじ で、 なつかしい なあ。"
+        reading: "Ken mo. Kōkō no toki to onaji de, natsukashii nā."
+        meaning: "Ani ty, Ken. Si ako na strednej, aké milé spomienky."
+        note: "Yui"
+      - key: listen6:reunion-3
+        text: "この 店、 よく 学校 の 帰り に 来た よね。"
+        kana: "この みせ、 よく がっこう の かえり に きた よね。"
+        reading: "Kono mise, yoku gakkō no kaeri ni kita yone."
+        meaning: "Do tejto kaviarne sme často chodili cestou zo školy, že?"
+        note: "Ken"
+      - key: listen6:reunion-4
+        text: "うん。 ここ に 来る たび に、 あの ころ を 思い出す。"
+        kana: "うん。 ここ に くる たび に、 あの ころ を おもいだす。"
+        reading: "Un. Koko ni kuru tabi ni, ano koro o omoidasu."
+        meaning: "Hej. Zakaždým, keď sem prídem, spomeniem si na tie časy."
+        note: "Yui"
+      - key: listen6:reunion-5
+        text: "みんな 元気 な うち に、 また 集まろう よ。"
+        kana: "みんな げんき な うち に、 また あつまろう よ。"
+        reading: "Minna genki na uchi ni, mata atsumarō yo."
+        meaning: "Kým sme všetci zdraví, zídime sa zas."
+        note: "Ken"
+      - key: listen6:reunion-6
+        text: "そう だ ね。 ケン は 忘れっぽい から、 私 が れんらく する ね。"
+        kana: "そう だ ね。 ケン は わすれっぽい から、 わたし が れんらく する ね。"
+        reading: "Sō da ne. Ken wa wasureppoi kara, watashi ga renraku suru ne."
+        meaning: "Dobre. Ty si zábudlivý, Ken, tak ozvem sa ja."
+        note: "Yui"
+  - id: "phone-shop"
+    title: "V obchode s mobilmi"
+    note: "Zákazník hľadá mobil pre mamu (～に くらべて, ～さえ, ～として)."
+    glossary:
+      - { text: "お探し です か", reading: "osagashi desu ka", meaning: "hľadáte niečo? (zdvorilo)" }
+      - { text: "おすすめ", reading: "osusume", meaning: "odporúčanie" }
+      - { text: "字", reading: "ji", meaning: "písmo, znak" }
+      - { text: "ぴったり", reading: "pittari", meaning: "presne akurát" }
+      - { text: "お年寄り", reading: "otoshiyori", meaning: "starší ľudia (zdvorilo)" }
+      - { text: "プレゼント", reading: "purezento", meaning: "darček" }
+    questions:
+      - question: "Pre koho kupuje mobil?"
+        options: ["pre mamu", "pre seba", "pre syna", "pre otca"]
+        answer: "pre mamu"
+      - question: "Čím je odporúčaný mobil lepší?"
+        options: ["má veľké písmo", "je lacný", "má dobrý fotoaparát", "je malý"]
+        answer: "má veľké písmo"
+      - question: "Čo mobil musí vedieť?"
+        options: ["telefonovať a písať správy", "fotiť", "hrať hry", "pozerať filmy"]
+        answer: "telefonovať a písať správy"
+      - question: "Ako je ten mobil obľúbený?"
+        options: ["ako darček pre starších ľudí", "medzi študentmi", "v práci", "u detí"]
+        answer: "ako darček pre starších ľudí"
+    items:
+      - key: listen6:phone-shop-1
+        text: "いらっしゃいませ。 何 か お探し です か。"
+        kana: "いらっしゃいませ。 なに か おさがし です か。"
+        reading: "Irasshaimase. Nani ka osagashi desu ka."
+        meaning: "Vitajte. Hľadáte niečo?"
+        note: "Predavačka"
+      - key: listen6:phone-shop-2
+        text: "母 に スマホ を 買いたい ん です が、 使いかた が 簡単 な の は あります か。"
+        kana: "はは に スマホ を かいたい ん です が、 つかいかた が かんたん な の は あります か。"
+        reading: "Haha ni sumaho o kaitai n desu ga, tsukaikata ga kantan na no wa arimasu ka."
+        meaning: "Chcel by som kúpiť mame mobil. Máte nejaký, ktorý sa ľahko ovláda?"
+        note: "Zákazník"
+      - key: listen6:phone-shop-3
+        text: "それ なら、 こちら が おすすめ です。 ほか の スマホ に 比べて、 字 が 大きくて 見やすい です。"
+        kana: "それ なら、 こちら が おすすめ です。 ほか の スマホ に くらべて、 じ が おおきくて みやすい です。"
+        reading: "Sore nara, kochira ga osusume desu. Hoka no sumaho ni kurabete, ji ga ōkikute miyasui desu."
+        meaning: "Tak vám odporúčam tento. V porovnaní s inými má veľké písmo a dobre sa číta."
+        note: "Predavačka"
+      - key: listen6:phone-shop-4
+        text: "電話 と メール さえ できれば いい ん です。"
+        kana: "でんわ と メール さえ できれば いい ん です。"
+        reading: "Denwa to mēru sae dekireba ii n desu."
+        meaning: "Stačí, aby sa dalo telefonovať a písať správy."
+        note: "Zákazník"
+      - key: listen6:phone-shop-5
+        text: "でしたら、 ぴったり です よ。 お年寄り の 方 へ の プレゼント として 人気 が あります。"
+        kana: "でしたら、 ぴったり です よ。 おとしより の かた へ の プレゼント として にんき が あります。"
+        reading: "Deshitara, pittari desu yo. Otoshiyori no kata e no purezento toshite ninki ga arimasu."
+        meaning: "Tak je presne pre vás. Ako darček pre starších ľudí je obľúbený."
+        note: "Predavačka"
+      - key: listen6:phone-shop-6
+        text: "じゃあ、 これ に します。"
+        kana: "じゃあ、 これ に します。"
+        reading: "Jā, kore ni shimasu."
+        meaning: "Tak si vezmem tento."
+        note: "Zákazník"
+  - id: "late-again"
+    title: "Zase neskoro"
+    note: "Kamarátky Mai a Aki. Aki prišla neskoro. Hovoria neformálne (～たとたん, ～ところ だった, ～ばよかった)."
+    glossary:
+      - { text: "おそく なる", reading: "osoku naru", meaning: "oneskoriť sa" }
+      - { text: "取り に 戻る", reading: "tori ni modoru", meaning: "vrátiť sa po niečo" }
+      - { text: "すぎる", reading: "sugiru", meaning: "prejsť (okolo, ďalej)" }
+      - { text: "～のに", reading: "～noni", meaning: "a pritom (výčitka)" }
+      - { text: "ゆるす", reading: "yurusu", meaning: "odpustiť" }
+      - { text: "お昼", reading: "ohiru", meaning: "obed" }
+    questions:
+      - question: "Ako dlho Mai čakala?"
+        options: ["tridsať minút", "desať minút", "hodinu", "päť minút"]
+        answer: "tridsať minút"
+      - question: "Prečo sa Aki vracala domov?"
+        options: ["po dáždnik", "po peňaženku", "po mobil", "po kľúče"]
+        answer: "po dáždnik"
+      - question: "Čo sa jej stalo vo vlaku?"
+        options: ["zaspala a takmer prešla stanicu", "stratila tašku", "stretla kamaráta", "vlak meškal"]
+        answer: "zaspala a takmer prešla stanicu"
+      - question: "Čím sa Aki ospravedlní?"
+        options: ["zaplatí obed", "kúpi darček", "zaplatí kávu", "odprevadí ju"]
+        answer: "zaplatí obed"
+    items:
+      - key: listen6:late-again-1
+        text: "ごめん、 おそく なって。"
+        kana: "ごめん、 おそく なって。"
+        reading: "Gomen, osoku natte."
+        meaning: "Prepáč, že meškám."
+        note: "Aki"
+      - key: listen6:late-again-2
+        text: "どう した の？ 三十分 も 待った よ。"
+        kana: "どう した の？ さんじゅっぷん も まった よ。"
+        reading: "Dō shita no? Sanjuppun mo matta yo."
+        meaning: "Čo sa stalo? Čakala som celých tridsať minút."
+        note: "Mai"
+      - key: listen6:late-again-3
+        text: "家 を 出た とたん、 雨 が 降って きて、 かさ を 取り に 戻った の。"
+        kana: "いえ を でた とたん、 あめ が ふって きて、 かさ を とり に もどった の。"
+        reading: "Ie o deta totan, ame ga futte kite, kasa o tori ni modotta no."
+        meaning: "Len čo som vyšla z domu, začalo pršať, tak som sa vrátila po dáždnik."
+        note: "Aki"
+      - key: listen6:late-again-4
+        text: "それに、 電車 の 中 で ねて しまって、 駅 を すぎる ところ だった。"
+        kana: "それに、 でんしゃ の なか で ねて しまって、 えき を すぎる ところ だった。"
+        reading: "Soreni, densha no naka de nete shimatte, eki o sugiru tokoro datta."
+        meaning: "A ešte som vo vlaku zaspala a takmer som prešla svoju stanicu."
+        note: "Aki"
+      - key: listen6:late-again-5
+        text: "れんらく して くれれば よかった のに。"
+        kana: "れんらく して くれれば よかった のに。"
+        reading: "Renraku shite kurereba yokatta noni."
+        meaning: "Mohla si mi aspoň dať vedieť."
+        note: "Mai"
+      - key: listen6:late-again-6
+        text: "そう だ ね。 本当 に ごめん。 お昼 は 私 が 払う から。"
+        kana: "そう だ ね。 ほんとう に ごめん。 おひる は わたし が はらう から。"
+        reading: "Sō da ne. Hontō ni gomen. Ohiru wa watashi ga harau kara."
+        meaning: "Máš pravdu. Fakt prepáč. Obed platím ja."
+        note: "Aki"
+      - key: listen6:late-again-7
+        text: "じゃあ、 ゆるして あげる。"
+        kana: "じゃあ、 ゆるして あげる。"
+        reading: "Jā, yurushite ageru."
+        meaning: "Tak ti odpúšťam."
+        note: "Mai"

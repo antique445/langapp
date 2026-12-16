@@ -204,6 +204,10 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n3-listening-1",
         "kanji-n3-1",
         "kanji-words-6",
+        "n3-words-2",
+        "n3-grammar-2",
+        "texts-7",
+        "n3-listening-2",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -620,3 +624,37 @@ def test_kanji_n3_first_part_and_words():
         assert item.kana and item.char_strokes, item.key
         assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
     assert language.items["kword:musuko"].item.text == "息子"
+
+
+def test_n3_second_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    words = [item for group in language.decks["n3-words-2"].groups for item in group.items]
+    assert len(words) == 72 and all(item.char_strokes for item in words)
+    # じしん (sebavedomie) a せいかく (presný) sa líšia kľúčom od skorších slov.
+    assert language.items["vocab:jishin-confidence"].item.kanji == "自信"
+    assert language.items["vocab:seikaku-exact"].item.kanji == "正確"
+    grammar = language.decks["n3-grammar-2"]
+    assert len(grammar.groups) == 12
+    assert sum(len(group.items) for group in grammar.groups) == 49
+    known = {
+        item.text
+        for deck_id in (
+            "kanji-n5",
+            "kanji-n4-1",
+            "kanji-n4-2",
+            "kanji-n4-3",
+            "kanji-n4-4",
+            "kanji-n3-1",
+        )
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    for deck_id, count in (("texts-7", 4), ("n3-listening-2", 4)):
+        deck = language.decks[deck_id]
+        assert deck.level == "N3" and len(deck.groups) == count
+        for group in deck.groups:
+            assert group.questions and group.glossary, group.id
+            for item in group.items:
+                assert item.kana and item.reading, item.key
+                assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+    assert language.decks["n3-listening-2"].listening
