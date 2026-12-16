@@ -1,0 +1,202 @@
+# Čítanie A2: texty s minulými časmi, budúcim časom a rozkazovacím spôsobom.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: es-a2-texts
+title: "Čítanie A2"
+description: "Leto v Taliansku, detstvo na dedine, pracovný pohovor, recept na tortillu a plány do budúcnosti."
+level: A2
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "summer"
+    title: "Moje leto"
+    note: "Text v minulom čase (indefinido)."
+    glossary:
+      - { text: "alquilar", meaning: "prenajať si" }
+      - { text: "la pasta, la pizza", meaning: "cestoviny, pizza" }
+      - { text: "fantásticas", meaning: "fantastické" }
+    questions:
+      - question: "Kam išli na dovolenku?"
+        options: ["do Talianska", "do Španielska", "do Francúzska", "do Mexika"]
+        answer: "do Talianska"
+      - question: "Čo si prenajali?"
+        options: ["auto", "byt", "loď", "bicykle"]
+        answer: "auto"
+      - question: "Čo sa stalo s pasom?"
+        options: ["stratil ho, ale našiel ho v kufri", "ukradli mu ho", "zabudol ho doma", "nič"]
+        answer: "stratil ho, ale našiel ho v kufri"
+    items:
+      - key: "text-a2:summer-1"
+        text: "El verano pasado fui de vacaciones a Italia con mi familia."
+        meaning: "Minulé leto som bol s rodinou na dovolenke v Taliansku."
+      - key: "text-a2:summer-2"
+        text: "Viajamos en avión y luego alquilamos un coche."
+        meaning: "Leteli sme lietadlom a potom sme si prenajali auto."
+      - key: "text-a2:summer-3"
+        text: "Visitamos muchos pueblos pequeños y bonitos."
+        meaning: "Navštívili sme veľa malých a pekných mestečiek."
+      - key: "text-a2:summer-4"
+        text: "Comimos pasta y pizza todos los días."
+        meaning: "Každý deň sme jedli cestoviny a pizzu."
+      - key: "text-a2:summer-5"
+        text: "Un día perdí mi pasaporte, pero por fin lo encontré en la maleta."
+        meaning: "Jedného dňa som stratil pas, ale nakoniec som ho našiel v kufri."
+      - key: "text-a2:summer-6"
+        text: "Fueron unas vacaciones fantásticas."
+        meaning: "Bola to fantastická dovolenka."
+  - id: "childhood"
+    title: "Moje detstvo"
+    note: "Spomienky na detstvo (imperfektum)."
+    glossary:
+      - { text: "contar", meaning: "rozprávať (príbeh)" }
+      - { text: "las historias", meaning: "príbehy" }
+      - { text: "echar de menos", meaning: "chýbať (echo de menos el pueblo = chýba mi dedina)" }
+      - { text: "no había clase", meaning: "nebolo vyučovanie" }
+    questions:
+      - question: "S kým bývala ako dieťa?"
+        options: ["so starými rodičmi", "s rodičmi", "so sestrou", "sama"]
+        answer: "so starými rodičmi"
+      - question: "Čo robil dedko večer?"
+        options: ["rozprával príbehy", "pozeral televíziu", "varil", "pracoval v záhrade"]
+        answer: "rozprával príbehy"
+      - question: "Prečo niekedy nebolo vyučovanie?"
+        options: ["veľa snežilo", "učiteľ bol chorý", "boli prázdniny", "bolo horúco"]
+        answer: "veľa snežilo"
+    items:
+      - key: "text-a2:childhood-1"
+        text: "Cuando era niña, vivía con mis abuelos en un pueblo cerca de la montaña."
+        meaning: "Keď som bola malá, bývala som so starými rodičmi na dedine pri horách."
+      - key: "text-a2:childhood-2"
+        text: "La casa era vieja, pero tenía un jardín muy grande."
+        meaning: "Dom bol starý, ale mal veľmi veľkú záhradu."
+      - key: "text-a2:childhood-3"
+        text: "Todos los días jugaba con mis amigos en la calle."
+        meaning: "Každý deň som sa hrala s kamarátmi na ulici."
+      - key: "text-a2:childhood-4"
+        text: "Mi abuelo me contaba historias por la noche."
+        meaning: "Dedko mi večer rozprával príbehy."
+      - key: "text-a2:childhood-5"
+        text: "En invierno nevaba mucho y a veces no había clase."
+        meaning: "V zime veľa snežilo a niekedy nebolo vyučovanie."
+      - key: "text-a2:childhood-6"
+        text: "Ahora vivo en la ciudad, pero echo de menos el pueblo."
+        meaning: "Teraz bývam v meste, ale dedina mi chýba."
+  - id: "interview"
+    title: "Pracovný pohovor"
+    note: "Text o pohovore (pretérito perfecto, budúci čas)."
+    glossary:
+      - { text: "moderna", meaning: "moderná" }
+      - { text: "las preguntas", meaning: "otázky" }
+      - { text: "creo que", meaning: "myslím, že" }
+      - { text: "ha ido bien", meaning: "dopadlo dobre" }
+      - { text: "septiembre", meaning: "september" }
+    questions:
+      - question: "Čo mal tento týždeň?"
+        options: ["pracovný pohovor", "skúšku", "dovolenku", "narodeniny"]
+        answer: "pracovný pohovor"
+      - question: "Ako sa na pohovore cítil?"
+        options: ["bol nervózny", "bol pokojný", "bol smutný", "bol nahnevaný"]
+        answer: "bol nervózny"
+      - question: "Kedy dostane odpoveď?"
+        options: ["v piatok", "v pondelok", "zajtra", "o mesiac"]
+        answer: "v piatok"
+      - question: "Kedy by začal pracovať?"
+        options: ["v septembri", "hneď", "v januári", "na budúci rok"]
+        answer: "v septembri"
+    items:
+      - key: "text-a2:interview-1"
+        text: "Esta semana he tenido una entrevista de trabajo."
+        meaning: "Tento týždeň som mal pracovný pohovor."
+      - key: "text-a2:interview-2"
+        text: "La empresa está en el centro y es muy moderna."
+        meaning: "Firma je v centre a je veľmi moderná."
+      - key: "text-a2:interview-3"
+        text: "El jefe me ha hecho muchas preguntas."
+        meaning: "Šéf mi položil veľa otázok."
+      - key: "text-a2:interview-4"
+        text: "Estaba muy nervioso, pero creo que la entrevista ha ido bien."
+        meaning: "Bol som veľmi nervózny, ale myslím, že pohovor dopadol dobre."
+      - key: "text-a2:interview-5"
+        text: "Me llamarán el viernes con la respuesta."
+        meaning: "V piatok mi zavolajú s odpoveďou."
+      - key: "text-a2:interview-6"
+        text: "Si me dan el trabajo, empezaré en septiembre."
+        meaning: "Ak mi tú prácu dajú, začnem v septembri."
+  - id: "recipe"
+    title: "Recept: tortilla"
+    note: "Ako pripraviť španielsku zemiakovú tortillu (rozkazovací spôsob)."
+    glossary:
+      - { text: "explicar", meaning: "vysvetliť (te explico = vysvetlím ti)" }
+      - { text: "la tortilla de patatas", meaning: "zemiaková omeleta" }
+      - { text: "cortar", meaning: "krájať" }
+      - { text: "la sartén", meaning: "panvica" }
+      - { text: "freír", meaning: "vyprážať (fríe = vyprážaj)" }
+      - { text: "batir", meaning: "vyšľahať" }
+      - { text: "mezclar", meaning: "zmiešať" }
+      - { text: "unos minutos", meaning: "niekoľko minút" }
+      - { text: "¡ya está!", meaning: "a je to!" }
+    questions:
+      - question: "Čo sa pripravuje?"
+        options: ["zemiaková tortilla", "polievka", "šalát", "kurací rezeň"]
+        answer: "zemiaková tortilla"
+      - question: "Koľko vajec treba?"
+        options: ["štyri", "dve", "šesť", "jedno"]
+        answer: "štyri"
+      - question: "Čo sa robí najprv?"
+        options: ["umyť a nakrájať zemiaky", "vyšľahať vajcia", "dať olej na panvicu", "posoliť"]
+        answer: "umyť a nakrájať zemiaky"
+    items:
+      - key: "text-a2:recipe-1"
+        text: "Hoy te explico cómo hacer una tortilla de patatas."
+        meaning: "Dnes ti vysvetlím, ako urobiť zemiakovú tortillu."
+      - key: "text-a2:recipe-2"
+        text: "Primero, lava y corta las patatas."
+        meaning: "Najprv umy a nakrájaj zemiaky."
+      - key: "text-a2:recipe-3"
+        text: "Luego, pon aceite en una sartén y fríe las patatas."
+        meaning: "Potom daj olej na panvicu a opeč zemiaky."
+      - key: "text-a2:recipe-4"
+        text: "Bate cuatro huevos con un poco de sal."
+        meaning: "Vyšľahaj štyri vajcia s troškou soli."
+      - key: "text-a2:recipe-5"
+        text: "Mezcla las patatas con los huevos y cocina todo unos minutos."
+        meaning: "Zmiešaj zemiaky s vajcami a všetko pár minút var."
+      - key: "text-a2:recipe-6"
+        text: "¡Y ya está! Es muy fácil y está buenísima."
+        meaning: "A je to! Je to veľmi jednoduché a výborné."
+  - id: "plans"
+    title: "Plány do budúcnosti"
+    note: "Text o plánoch (budúci čas, me gustaría)."
+    glossary:
+      - { text: "los estudios", meaning: "štúdium" }
+      - { text: "mejorar", meaning: "zlepšiť" }
+      - { text: "será", meaning: "bude (od ser)" }
+      - { text: "me ayudarán", meaning: "pomôžu mi" }
+    questions:
+      - question: "Čo urobí budúci rok?"
+        options: ["dokončí štúdium", "začne študovať", "kúpi si byt", "ožení sa"]
+        answer: "dokončí štúdium"
+      - question: "Kde bude najprv hľadať prácu?"
+        options: ["v Anglicku", "v Japonsku", "v Španielsku", "v Taliansku"]
+        answer: "v Anglicku"
+      - question: "Ako sa cítia rodičia?"
+        options: ["sú trochu ustarostení", "sú nahnevaní", "sú smutní", "sú veľmi šťastní"]
+        answer: "sú trochu ustarostení"
+    items:
+      - key: "text-a2:plans-1"
+        text: "El año que viene terminaré mis estudios."
+        meaning: "Budúci rok dokončím štúdium."
+      - key: "text-a2:plans-2"
+        text: "Después me gustaría trabajar en el extranjero."
+        meaning: "Potom by som rád pracoval v zahraničí."
+      - key: "text-a2:plans-3"
+        text: "Primero buscaré trabajo en Inglaterra para mejorar mi inglés."
+        meaning: "Najprv si nájdem prácu v Anglicku, aby som sa zlepšil v angličtine."
+      - key: "text-a2:plans-4"
+        text: "Luego, si puedo, viajaré a Japón."
+        meaning: "Potom, ak budem môcť, pocestujem do Japonska."
+      - key: "text-a2:plans-5"
+        text: "Sé que no será fácil, pero estoy muy contento."
+        meaning: "Viem, že to nebude ľahké, ale som veľmi rád."
+      - key: "text-a2:plans-6"
+        text: "Mis padres están un poco preocupados, pero me ayudarán."
+        meaning: "Rodičia sú trochu ustarostení, ale pomôžu mi."

@@ -1,0 +1,254 @@
+# Počúvanie A2: rozhovory. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí, `note` = rečník. Kľúč položky (key) je trvalý: nemeň ho.
+id: es-a2-listening
+title: "Počúvanie A2 – rozhovory"
+description: "U lekára, víkend, obchod s oblečením, pozvánka na oslavu a lístok na vlak. Najprv len počúvaš, text uvidíš až po otázkach."
+level: A2
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "doctor"
+    title: "U lekára"
+    note: "Pacient je chorý a prišiel k lekárovi."
+    glossary:
+      - { text: "¿qué le pasa?", meaning: "čo vás trápi?" }
+      - { text: "la garganta", meaning: "hrdlo" }
+      - { text: "la fiebre", meaning: "horúčka" }
+      - { text: "¿desde cuándo?", meaning: "odkedy?" }
+      - { text: "la gripe", meaning: "chrípka" }
+      - { text: "tome", meaning: "berte (od tomar, zdvorilo)" }
+      - { text: "las pastillas", meaning: "tabletky" }
+      - { text: "tres veces al día", meaning: "trikrát denne" }
+      - { text: "quédese", meaning: "zostaňte" }
+    questions:
+      - question: "Čo pacienta bolí?"
+        options: ["hrdlo", "hlava", "brucho", "noha"]
+        answer: "hrdlo"
+      - question: "Odkedy je chorý?"
+        options: ["od včera večera", "od rána", "týždeň", "od pondelka"]
+        answer: "od včera večera"
+      - question: "Koľkokrát denne má brať tabletky?"
+        options: ["trikrát", "raz", "dvakrát", "štyrikrát"]
+        answer: "trikrát"
+      - question: "Čo mu lekár odporučí?"
+        options: ["zostať dva dni doma", "ísť do práce", "ísť do nemocnice", "športovať"]
+        answer: "zostať dva dni doma"
+    items:
+      - key: "listen-a2:doctor-1"
+        text: "Buenos días. ¿Qué le pasa?"
+        meaning: "Dobrý deň. Čo vás trápi?"
+        note: "Lekár"
+      - key: "listen-a2:doctor-2"
+        text: "Me duele mucho la garganta y tengo fiebre."
+        meaning: "Veľmi ma bolí hrdlo a mám horúčku."
+        note: "Pacient"
+      - key: "listen-a2:doctor-3"
+        text: "¿Desde cuándo?"
+        meaning: "Odkedy?"
+        note: "Lekár"
+      - key: "listen-a2:doctor-4"
+        text: "Desde ayer por la noche."
+        meaning: "Od včera večera."
+        note: "Pacient"
+      - key: "listen-a2:doctor-5"
+        text: "Es una gripe. Tome estas pastillas tres veces al día."
+        meaning: "Je to chrípka. Berte tieto tabletky trikrát denne."
+        note: "Lekár"
+      - key: "listen-a2:doctor-6"
+        text: "¿Puedo ir a trabajar?"
+        meaning: "Môžem ísť do práce?"
+        note: "Pacient"
+      - key: "listen-a2:doctor-7"
+        text: "No, mejor quédese en casa dos días."
+        meaning: "Nie, radšej zostaňte dva dni doma."
+        note: "Lekár"
+  - id: "weekend"
+    title: "Aký bol víkend?"
+    note: "Ana a Luis sú kamaráti."
+    glossary:
+      - { text: "Luis", meaning: "Luis (meno)" }
+      - { text: "¡qué bien!", meaning: "to je super!" }
+      - { text: "hizo buen tiempo", meaning: "bolo pekné počasie" }
+      - { text: "unos amigos", meaning: "niekoľko kamarátov" }
+    questions:
+      - question: "Kam išiel Luis v sobotu?"
+        options: ["do hôr", "na pláž", "do kina", "k rodičom"]
+        answer: "do hôr"
+      - question: "Aké bolo počasie poobede?"
+        options: ["veľa pršalo", "svietilo slnko", "snežilo", "bolo horúco"]
+        answer: "veľa pršalo"
+      - question: "Čo robil v nedeľu?"
+        options: ["upratal byt a pozrel film", "bol v horách", "pracoval", "bol v reštaurácii"]
+        answer: "upratal byt a pozrel film"
+    items:
+      - key: "listen-a2:weekend-1"
+        text: "¿Qué hiciste el fin de semana?"
+        meaning: "Čo si robil cez víkend?"
+        note: "Ana"
+      - key: "listen-a2:weekend-2"
+        text: "El sábado fui a la montaña con unos amigos."
+        meaning: "V sobotu som bol s kamarátmi v horách."
+        note: "Luis"
+      - key: "listen-a2:weekend-3"
+        text: "¡Qué bien! ¿Hizo buen tiempo?"
+        meaning: "Super! Bolo pekné počasie?"
+        note: "Ana"
+      - key: "listen-a2:weekend-4"
+        text: "Por la mañana hizo sol, pero por la tarde llovió mucho."
+        meaning: "Ráno svietilo slnko, ale poobede veľa pršalo."
+        note: "Luis"
+      - key: "listen-a2:weekend-5"
+        text: "¿Y el domingo?"
+        meaning: "A v nedeľu?"
+        note: "Ana"
+      - key: "listen-a2:weekend-6"
+        text: "Estuve en casa. Limpié el piso y vi una película."
+        meaning: "Bol som doma. Upratal som byt a pozrel som si film."
+        note: "Luis"
+  - id: "clothes"
+    title: "V obchode s oblečením"
+    note: "Zákazník si kupuje košeľu."
+    glossary:
+      - { text: "la dependienta", meaning: "predavačka" }
+      - { text: "¿puedo ayudarle?", meaning: "môžem vám pomôcť?" }
+      - { text: "la talla", meaning: "veľkosť (oblečenia)" }
+      - { text: "probármela", meaning: "vyskúšať si ju" }
+      - { text: "claro", meaning: "jasné, samozrejme" }
+      - { text: "los probadores", meaning: "kabínky" }
+      - { text: "al fondo", meaning: "vzadu" }
+      - { text: "me queda bien", meaning: "sedí mi" }
+      - { text: "veinticinco", meaning: "dvadsaťpäť" }
+    questions:
+      - question: "Čo hľadá zákazník?"
+        options: ["bielu košeľu", "čierne nohavice", "modré tričko", "kabát"]
+        answer: "bielu košeľu"
+      - question: "Akú má veľkosť?"
+        options: ["M", "S", "L", "XL"]
+        answer: "M"
+      - question: "Koľko stojí?"
+        options: ["25 eur", "15 eur", "35 eur", "52 eur"]
+        answer: "25 eur"
+    items:
+      - key: "listen-a2:clothes-1"
+        text: "Hola, ¿puedo ayudarle?"
+        meaning: "Dobrý deň, môžem vám pomôcť?"
+        note: "Predavačka"
+      - key: "listen-a2:clothes-2"
+        text: "Sí, busco una camisa blanca."
+        meaning: "Áno, hľadám bielu košeľu."
+        note: "Zákazník"
+      - key: "listen-a2:clothes-3"
+        text: "¿Qué talla tiene?"
+        meaning: "Akú máte veľkosť?"
+        note: "Predavačka"
+      - key: "listen-a2:clothes-4"
+        text: "La M. ¿Puedo probármela?"
+        meaning: "M. Môžem si ju vyskúšať?"
+        note: "Zákazník"
+      - key: "listen-a2:clothes-5"
+        text: "Claro, los probadores están al fondo."
+        meaning: "Samozrejme, kabínky sú vzadu."
+        note: "Predavačka"
+      - key: "listen-a2:clothes-6"
+        text: "Me queda bien. ¿Cuánto cuesta?"
+        meaning: "Sedí mi. Koľko stojí?"
+        note: "Zákazník"
+      - key: "listen-a2:clothes-7"
+        text: "Veinticinco euros."
+        meaning: "Dvadsaťpäť eur."
+        note: "Predavačka"
+  - id: "party"
+    title: "Pozvánka na oslavu"
+    note: "Marta volá Pablovi."
+    glossary:
+      - { text: "el cumpleaños", meaning: "narodeniny" }
+      - { text: "la fiesta", meaning: "oslava, večierok" }
+      - { text: "¿llevo algo?", meaning: "mám niečo priniesť?" }
+      - { text: "algo de beber", meaning: "niečo na pitie" }
+      - { text: "perfecto", meaning: "výborne" }
+      - { text: "una botella de vino", meaning: "fľaša vína" }
+    questions:
+      - question: "Čo oslavuje Marta?"
+        options: ["narodeniny", "novú prácu", "nový byt", "svadbu"]
+        answer: "narodeniny"
+      - question: "Kedy a kde je oslava?"
+        options: ["v sobotu o deviatej u Marty", "v piatok o deviatej v reštaurácii", "v sobotu o siedmej u Pabla", "v nedeľu na obed"]
+        answer: "v sobotu o deviatej u Marty"
+      - question: "Čo prinesie Pablo?"
+        options: ["fľašu vína", "tortu", "darček", "kvety"]
+        answer: "fľašu vína"
+    items:
+      - key: "listen-a2:party-1"
+        text: "Hola, Pablo. El sábado es mi cumpleaños. ¿Quieres venir a mi fiesta?"
+        meaning: "Ahoj, Pablo. V sobotu mám narodeniny. Chceš prísť na moju oslavu?"
+        note: "Marta"
+      - key: "listen-a2:party-2"
+        text: "¡Claro! ¿A qué hora empieza?"
+        meaning: "Jasné! O koľkej to začína?"
+        note: "Pablo"
+      - key: "listen-a2:party-3"
+        text: "A las nueve, en mi casa."
+        meaning: "O deviatej, u mňa doma."
+        note: "Marta"
+      - key: "listen-a2:party-4"
+        text: "¿Llevo algo?"
+        meaning: "Mám niečo priniesť?"
+        note: "Pablo"
+      - key: "listen-a2:party-5"
+        text: "Si quieres, puedes traer algo de beber."
+        meaning: "Ak chceš, môžeš priniesť niečo na pitie."
+        note: "Marta"
+      - key: "listen-a2:party-6"
+        text: "Perfecto. Llevaré una botella de vino."
+        meaning: "Výborne. Prinesiem fľašu vína."
+        note: "Pablo"
+  - id: "train"
+    title: "Na stanici"
+    note: "Cestujúci si kupuje lístok na vlak."
+    glossary:
+      - { text: "el viajero", meaning: "cestujúci" }
+      - { text: "Valencia", meaning: "Valencia (mesto)" }
+      - { text: "de ida y vuelta", meaning: "spiatočný" }
+      - { text: "solo de ida", meaning: "len tam" }
+      - { text: "el próximo", meaning: "najbližší" }
+      - { text: "cuarenta", meaning: "štyridsať" }
+      - { text: "el andén", meaning: "nástupište" }
+    questions:
+      - question: "Kam cestuje?"
+        options: ["do Valencie", "do Madridu", "do Barcelony", "do Sevilly"]
+        answer: "do Valencie"
+      - question: "Aký lístok kupuje?"
+        options: ["len tam", "spiatočný", "na týždeň", "pre dvoch"]
+        answer: "len tam"
+      - question: "O koľkej odchádza vlak?"
+        options: ["o 10:30", "o 1:00", "o 10:00", "o 3:00"]
+        answer: "o 10:30"
+      - question: "Z ktorého nástupišťa?"
+        options: ["z tretieho", "z prvého", "z druhého", "z desiateho"]
+        answer: "z tretieho"
+    items:
+      - key: "listen-a2:train-1"
+        text: "Buenos días. Un billete para Valencia, por favor."
+        meaning: "Dobrý deň. Lístok do Valencie, prosím."
+        note: "Cestujúci"
+      - key: "listen-a2:train-2"
+        text: "¿De ida y vuelta?"
+        meaning: "Spiatočný?"
+        note: "Pokladníčka"
+      - key: "listen-a2:train-3"
+        text: "No, solo de ida. ¿A qué hora sale el próximo tren?"
+        meaning: "Nie, len tam. O koľkej ide najbližší vlak?"
+        note: "Cestujúci"
+      - key: "listen-a2:train-4"
+        text: "A las diez y media. Llega a Valencia a la una."
+        meaning: "O pol jedenástej. Do Valencie príde o jednej."
+        note: "Pokladníčka"
+      - key: "listen-a2:train-5"
+        text: "¿Cuánto es?"
+        meaning: "Koľko to stojí?"
+        note: "Cestujúci"
+      - key: "listen-a2:train-6"
+        text: "Son cuarenta euros. El tren sale del andén tres."
+        meaning: "Štyridsať eur. Vlak odchádza z tretieho nástupišťa."
+        note: "Pokladníčka"

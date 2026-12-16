@@ -2,7 +2,10 @@
 code: ja
 name: Japončina
 native_name: 日本語
+order: 1
 speech_locale: ja-JP
+# Japončina nepíše medzery medzi slovami; medzery v obsahu oddeľujú len dieliky viet.
+word_spacing: false
 level_system: JLPT
 levels:
   - { id: N5, name: JLPT N5 }
@@ -24,8 +27,22 @@ decks:
   - grammar/n5-verbs.yaml
   - vocab/n5-describing.yaml
   - grammar/n5-adjectives.yaml
+  - vocab/n5-more.yaml
+  - grammar/n5-more.yaml
   - texts/n5-first-texts.yaml
+  - texts/n5-listening.yaml
   - kanji/n5.yaml
   - vocab/n5-kanji-words.yaml
   - vocab/n4-verbs.yaml
   - grammar/n4-verb-forms.yaml
+  - kanji/n4-1.yaml
+  - vocab/kanji-words-2.yaml
+  - texts/texts-2.yaml
+  - vocab/n4-words-2.yaml
+  - grammar/n4-grammar-2.yaml
+  - kanji/n4-2.yaml
+  - vocab/n4-words-3.yaml
+  - grammar/n4-grammar-3.yaml
+  - texts/n4-listening.yaml
+  - vocab/kanji-words-3.yaml
+  - texts/texts-3.yaml
