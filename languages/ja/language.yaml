@@ -54,3 +54,5 @@ decks:
   - texts/n4-listening-2.yaml
   - vocab/n4-words-5.yaml
   - grammar/n4-grammar-5.yaml
+  - texts/texts-5.yaml
+  - texts/n4-listening-3.yaml
