@@ -299,7 +299,7 @@ groups:
       - key: vocab:hiku
         text: "ひく"
         reading: "hiku"
-        meaning: "ťahať; hrať (na nástroji)"
+        meaning: "ťahať (かぜ を ひく = prechladnúť)"
         kanji: "引く"
       - key: vocab:kiru-cut
         text: "きる"

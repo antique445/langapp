@@ -184,6 +184,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n4-words-3",
         "n4-grammar-3",
         "n4-listening",
+        "kanji-words-3",
+        "texts-3",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -427,3 +429,25 @@ def test_n4_listening_uses_learned_kanji():
             assert len(item.text.split()) == len(item.kana.split()), item.key
             unknown = [c for c in item.text if "\u4e00" <= c <= "\u9fff" and c not in known]
             assert not unknown, (item.key, unknown)
+
+
+def test_kanji_words_and_texts_third_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    known = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1", "kanji-n4-2")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    words = [item for group in language.decks["kanji-words-3"].groups for item in group.items]
+    assert len(words) == 76
+    for item in words:
+        assert item.kana and item.char_strokes, item.key
+        assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+    texts = language.decks["texts-3"]
+    assert len(texts.groups) == 8
+    for group in texts.groups:
+        assert group.questions
+        for item in group.items:
+            assert item.kana and len(item.text.split()) == len(item.kana.split()), item.key
+            assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
