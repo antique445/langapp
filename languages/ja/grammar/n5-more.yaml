@@ -1,0 +1,185 @@
+# Gramatika N5, 4. časť: porovnávanie, od–do, pozvanie, dovolenie a zákaz, ～とき, dávanie a spájanie prídavných mien.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-grammar-more
+title: "Gramatika N5 – porovnávanie, pozvania, dávanie"
+description: "Porovnávanie (より, いちばん), od–do (から, まで), pozvanie (～ませんか, ～ましょう), dovolenie a zákaz, ～とき, あげる/もらう/くれる a spájanie prídavných mien."
+level: N5
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "comparison"
+    title: "Porovnávanie: より, ほう, いちばん"
+    pattern: "A は B より ～ です"
+    explanation: "A は B より ～ です = A je ～ než B: なつ は ふゆ より あつい です = leto je teplejšie ako zima. Prídavné meno sa pri porovnaní nemení.\n\nB より A の ほう が ～ = A je ～ (viac) než B; zdôrazňuje sa A.\n\nOtázka medzi dvoma: A と B と どちら が ～ です か = Čo je ～, A alebo B?\n\nNajviac: (skupina) で A が いちばん ～ です. Nové slová: より (než), ほう (strana), どちら (ktorý z dvoch), いちばん (najviac)."
+    items:
+      - key: grammar:comparison-1
+        text: "なつ は ふゆ より あつい です"
+        reading: "natsu wa fuyu yori atsui desu"
+        meaning: "Leto je teplejšie ako zima."
+      - key: grammar:comparison-2
+        text: "ひこうき は でんしゃ より たかい です"
+        reading: "hikōki wa densha yori takai desu"
+        meaning: "Lietadlo je drahšie ako vlak."
+      - key: grammar:comparison-3
+        text: "いぬ より ねこ の ほう が すき です"
+        reading: "inu yori neko no hō ga suki desu"
+        meaning: "Mačky mám radšej ako psy."
+      - key: grammar:comparison-4
+        text: "にく と さかな と どちら が すき です か"
+        reading: "niku to sakana to dochira ga suki desu ka"
+        meaning: "Čo máš radšej, mäso alebo ryby?"
+      - key: grammar:comparison-5
+        text: "きせつ で はる が いちばん すき です"
+        reading: "kisetsu de haru ga ichiban suki desu"
+        meaning: "Z ročných období mám najradšej jar."
+  - id: "kara-made"
+    title: "Od – do: から, まで"
+    pattern: "A から B まで"
+    explanation: "から = od (čas aj miesto), まで = do: げつようび から きんようび まで = od pondelka do piatku, うち から えき まで = z domu na stanicu.\n\nDopravný prostriedok sa označí で: バス で = autobusom."
+    items:
+      - key: grammar:kara-made-1
+        text: "げつようび から きんようび まで はたらきます"
+        reading: "getsuyōbi kara kin'yōbi made hatarakimasu"
+        meaning: "Pracujem od pondelka do piatku."
+      - key: grammar:kara-made-2
+        text: "うち から えき まで あるきます"
+        reading: "uchi kara eki made arukimasu"
+        meaning: "Z domu na stanicu chodím pešo."
+      - key: grammar:kara-made-3
+        text: "あさ から よる まで べんきょうしました"
+        reading: "asa kara yoru made benkyōshimashita"
+        meaning: "Učil(a) som sa od rána do večera."
+      - key: grammar:kara-made-4
+        text: "がっこう から うち まで バス で かえります"
+        reading: "gakkō kara uchi made basu de kaerimasu"
+        meaning: "Zo školy domov sa vraciam autobusom."
+      - key: grammar:kara-made-5
+        text: "こうえん まで はしりました"
+        reading: "kōen made hashirimashita"
+        meaning: "Bežal(a) som až do parku."
+  - id: "invitation"
+    title: "Pozvanie: ～ませんか, ～ましょう"
+    pattern: "～ませんか / ～ましょう"
+    explanation: "～ませんか (doslova „nespravíme…?“) je zdvorilé pozvanie: えいが を みませんか = nepozrieme si film?\n\n～ましょう = poďme…, spravme…: いきましょう = poďme. ～ましょう か = ponuka: つくりましょう か = mám uvariť?\n\nTvorí sa z ～ます: ます → ませんか / ましょう. Nové slovo: いっしょ に = spolu."
+    items:
+      - key: grammar:invitation-1
+        text: "いっしょ に えいが を みませんか"
+        reading: "issho ni eiga o mimasenka"
+        meaning: "Nepozrieme si spolu film?"
+      - key: grammar:invitation-2
+        text: "こうえん を さんぽしませんか"
+        reading: "kōen o sanposhimasenka"
+        meaning: "Neprejdeme sa po parku?"
+      - key: grammar:invitation-3
+        text: "はい、 いきましょう"
+        reading: "hai, ikimashō"
+        meaning: "Áno, poďme."
+      - key: grammar:invitation-4
+        text: "ここ で まちましょう"
+        reading: "koko de machimashō"
+        meaning: "Počkajme tu."
+      - key: grammar:invitation-5
+        text: "ばんごはん を つくりましょう か"
+        reading: "bangohan o tsukurimashō ka"
+        meaning: "Mám uvariť večeru?"
+  - id: "permission"
+    title: "Dovolenie a zákaz: ～ても いい, ～ては いけません"
+    pattern: "～ても いい です か / ～ては いけません"
+    explanation: "Tvar ～て + も いい です = smie sa: あけても いい です か = môžem otvoriť? Odpoveď: はい、 いい です.\n\nTvar ～て + は いけません = nesmie sa: およいでは いけません = nesmie sa plávať. (～で → ～では: およいで → およいでは.)\n\nJe to gramatika smerujúca k N4, ale v bežnom živote veľmi častá."
+    items:
+      - key: grammar:permission-1
+        text: "まど を あけても いい です か"
+        reading: "mado o aketemo ii desu ka"
+        meaning: "Môžem otvoriť okno?"
+      - key: grammar:permission-2
+        text: "ここ で しゃしん を とっても いい です か"
+        reading: "koko de shashin o tottemo ii desu ka"
+        meaning: "Môžem tu fotiť?"
+      - key: grammar:permission-3
+        text: "はい、 いい です"
+        reading: "hai, ii desu"
+        meaning: "Áno, môžete."
+      - key: grammar:permission-4
+        text: "ここ で およいでは いけません"
+        reading: "koko de oyoideha ikemasen"
+        meaning: "Tu sa nesmie plávať."
+      - key: grammar:permission-5
+        text: "びょういん で でんわ を つかっては いけません"
+        reading: "byōin de denwa o tsukatteha ikemasen"
+        meaning: "V nemocnici sa nesmie používať telefón."
+  - id: "toki"
+    title: "Keď: ～とき"
+    pattern: "～とき、 ～"
+    explanation: "とき = keď, v čase, keď. Pred とき stojí:\n• sloveso v slovníkovom tvare alebo v tvare ～た: にほん に いった とき = keď som bol v Japonsku,\n• -い prídavné meno: さむい とき = keď je zima,\n• -な prídavné meno s な: ひま な とき = keď mám čas,\n• podstatné meno s の: こども の とき = keď som bol dieťa, あめ の とき = keď prší."
+    items:
+      - key: grammar:toki-1
+        text: "ひま な とき、 ほん を よみます"
+        reading: "hima na toki, hon o yomimasu"
+        meaning: "Keď mám čas, čítam knihy."
+      - key: grammar:toki-2
+        text: "こども の とき、 にわ で あそびました"
+        reading: "kodomo no toki, niwa de asobimashita"
+        meaning: "Keď som bol(a) dieťa, hrával(a) som sa v záhrade."
+      - key: grammar:toki-3
+        text: "さむい とき、 コート を きます"
+        reading: "samui toki, kōto o kimasu"
+        meaning: "Keď je zima, obliekam si kabát."
+      - key: grammar:toki-4
+        text: "にほん に いった とき、 しゃしん を とりました"
+        reading: "nihon ni itta toki, shashin o torimashita"
+        meaning: "Keď som bol(a) v Japonsku, fotil(a) som."
+      - key: grammar:toki-5
+        text: "あめ の とき、 バス で いきます"
+        reading: "ame no toki, basu de ikimasu"
+        meaning: "Keď prší, idem autobusom."
+  - id: "giving"
+    title: "Dávať a dostávať: あげます, もらいます, くれます"
+    pattern: "A に B を あげます / もらいます / くれます"
+    explanation: "あげます = dám (niekomu inému): ともだち に ほん を あげました = dal som kamarátovi knihu.\n\nもらいます = dostanem (od niekoho, označí sa に): はは に とけい を もらいました = dostal som od mamy hodinky.\n\nくれます = niekto dá mne (alebo mojej rodine): あね が わたし に かばん を くれました = sestra mi dala tašku."
+    items:
+      - key: grammar:giving-1
+        text: "わたし は ともだち に ほん を あげました"
+        reading: "watashi wa tomodachi ni hon o agemashita"
+        meaning: "Dal(a) som kamarátovi knihu."
+      - key: grammar:giving-2
+        text: "わたし は はは に とけい を もらいました"
+        reading: "watashi wa haha ni tokei o moraimashita"
+        meaning: "Od mamy som dostal(a) hodinky."
+      - key: grammar:giving-3
+        text: "あね が わたし に かばん を くれました"
+        reading: "ane ga watashi ni kaban o kuremashita"
+        meaning: "Sestra mi dala tašku."
+      - key: grammar:giving-4
+        text: "せんせい に しゃしん を もらいました"
+        reading: "sensei ni shashin o moraimashita"
+        meaning: "Od učiteľa som dostal(a) fotku."
+      - key: grammar:giving-5
+        text: "いもうと に おかし を あげます"
+        reading: "imōto ni okashi o agemasu"
+        meaning: "Dám mladšej sestre sladkosti."
+  - id: "adj-te"
+    title: "Spájanie prídavných mien: ～くて, ～で"
+    pattern: "～くて、 ～ / ～ で、 ～"
+    explanation: "Dve vlastnosti sa spoja takto:\n• -い prídavné meno: い → くて: ひろい → ひろくて (いい → よくて),\n• -な prídavné meno a podstatné meno: + で: しずか で.\n\nへや は ひろくて、 あかるい です = izba je priestranná a svetlá."
+    items:
+      - key: grammar:adj-te-1
+        text: "へや は ひろくて、 あかるい です"
+        reading: "heya wa hirokute, akarui desu"
+        meaning: "Izba je priestranná a svetlá."
+      - key: grammar:adj-te-2
+        text: "たなかさん は しずか で、 やさしい です"
+        reading: "Tanaka-san wa shizuka de, yasashii desu"
+        meaning: "Tanaka je tichý a milý."
+      - key: grammar:adj-te-3
+        text: "かばん は かるくて、 やすい です"
+        reading: "kaban wa karukute, yasui desu"
+        meaning: "Taška je ľahká a lacná."
+      - key: grammar:adj-te-4
+        text: "まち は にぎやか で、 きれい です"
+        reading: "machi wa nigiyaka de, kirei desu"
+        meaning: "Mesto je rušné a pekné."
+      - key: grammar:adj-te-5
+        text: "ふゆ は さむくて、 くらい です"
+        reading: "fuyu wa samukute, kurai desu"
+        meaning: "Zima je studená a tmavá."
