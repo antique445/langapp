@@ -285,7 +285,7 @@ groups:
       - key: text2:my-day-2-5
         text: "夜 は 家 で 日本語 を 勉強して います。"
         kana: "よる は いえ で にほんご を べんきょうして います。"
-        reading: "Yoru wa ie de nihongo o benkyōshite imasu."
+        reading: "Yoru wa ie de nihongo o benkyō shite imasu."
         meaning: "Večer sa doma učím japončinu."
       - key: text2:my-day-2-6
         text: "日本 に 行きたい です から。"

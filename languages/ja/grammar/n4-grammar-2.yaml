@@ -69,7 +69,7 @@ groups:
     items:
       - key: grammar:tari-1
         text: "しゅうまつ は そうじしたり、 せんたくしたり します"
-        reading: "shūmatsu wa sōjishitari, sentakushitari shimasu"
+        reading: "shūmatsu wa sōji shitari, sentaku shitari shimasu"
         meaning: "Cez víkend upratujem, periem a tak."
       - key: grammar:tari-2
         text: "にちようび は ほん を よんだり、 おんがく を きいたり します"
@@ -90,7 +90,7 @@ groups:
     items:
       - key: grammar:nagara-1
         text: "おんがく を ききながら べんきょうします"
-        reading: "ongaku o kikinagara benkyōshimasu"
+        reading: "ongaku o kikinagara benkyō shimasu"
         meaning: "Učím sa pri hudbe."
       - key: grammar:nagara-2
         text: "テレビ を みながら ごはん を たべます"
@@ -169,7 +169,7 @@ groups:
         meaning: "Som unavený(-á), tak si trochu oddýchnem."
       - key: grammar:reason-3
         text: "あした は しけん が ある から、 べんきょうします"
-        reading: "ashita wa shiken ga aru kara, benkyōshimasu"
+        reading: "ashita wa shiken ga aru kara, benkyō shimasu"
         meaning: "Zajtra mám skúšku, tak sa učím."
       - key: grammar:reason-4
         text: "あたま が いたい ので、 くすり を のみます"

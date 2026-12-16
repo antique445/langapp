@@ -180,6 +180,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n4-words-2",
         "n4-grammar-2",
         "kanji-n4-2",
+        "n4-words-3",
+        "n4-grammar-3",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -374,3 +376,18 @@ def test_kanji_n4_second_part():
     # Koncové ッ v čítaní (ガッ) sa v latinke píše ako t.
     au = language.items["kanji:合"].item
     assert au.onyomi == ["ゴウ", "ガッ"] and au.reading == "gō, gat / a(u)"
+
+
+def test_n4_third_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert sum(len(g.items) for g in language.decks["n4-words-3"].groups) == 72
+    # Dve rôzne slová きる majú rôzne kľúče.
+    assert language.items["vocab:kiru"].item.kanji == "着る"
+    assert language.items["vocab:kiru-cut"].item.kanji == "切る"
+    grammar = language.decks["n4-grammar-3"]
+    assert len(grammar.groups) == 8
+    item = language.items["grammar:volitional-4"].item
+    assert item.reading == "rainen nihon ni ikō to omotte imasu"
+    # Podstatné meno so する sa v latinke píše oddelene, koncové う slovesa nie je ō.
+    assert language.items["grammar:te-oku-2"].item.reading.endswith("renshū shite okimasu")
+    assert language.items["vocab:omo"].item.reading == "omou"

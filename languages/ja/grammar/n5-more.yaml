@@ -48,7 +48,7 @@ groups:
         meaning: "Z domu na stanicu chodím pešo."
       - key: grammar:kara-made-3
         text: "あさ から よる まで べんきょうしました"
-        reading: "asa kara yoru made benkyōshimashita"
+        reading: "asa kara yoru made benkyō shimashita"
         meaning: "Učil(a) som sa od rána do večera."
       - key: grammar:kara-made-4
         text: "がっこう から うち まで バス で かえります"
@@ -69,7 +69,7 @@ groups:
         meaning: "Nepozrieme si spolu film?"
       - key: grammar:invitation-2
         text: "こうえん を さんぽしませんか"
-        reading: "kōen o sanposhimasen ka"
+        reading: "kōen o sanpo shimasen ka"
         meaning: "Neprejdeme sa po parku?"
       - key: grammar:invitation-3
         text: "はい、 いきましょう"
