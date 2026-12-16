@@ -111,6 +111,19 @@ def learn_group(
     return LearnResult(created=learning.learn_group(db, user, code, group))
 
 
+@router.get("/languages/{code}/speaking", response_model=list[Item])
+def speaking_items(
+    code: str,
+    request: Request,
+    db: DbSession,
+    user: CurrentUser,
+    count: int = Query(default=10, ge=1, le=50),
+) -> list[Item]:
+    """Náhodné naučené vety na hovorenie: používateľ ich povie podľa prekladu."""
+    language = _language(request, code)
+    return learning.speaking_items(language, learning.learned_keys(db, user, code), count)
+
+
 # --- Opakovanie -------------------------------------------------------------
 
 

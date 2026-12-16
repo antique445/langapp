@@ -164,6 +164,9 @@ export const learningApi = {
 	summary: (lang: string) => request<ReviewSummary>('GET', `/reviews/summary?language=${lang}`),
 	due: (lang: string, limit = 20) =>
 		request<DueCard[]>('GET', `/reviews/due?language=${lang}&limit=${limit}`),
+	/** Náhodné naučené vety na hovorenie (povedz vetu podľa prekladu). */
+	speaking: (lang: string, count = 10) =>
+		request<Item[]>('GET', `/languages/${lang}/speaking?count=${count}`),
 	review: (cardId: number, rating: Rating, durationMs?: number) =>
 		request<{ due: string }>('POST', `/reviews/${cardId}`, {
 			rating,

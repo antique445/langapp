@@ -53,6 +53,9 @@
 			<div class="review">
 				<h2>
 					{t('home.review')}
+					<a class="progress-link" href={resolve('/speak/[lang]', { lang: language.code })}>
+						🎙 {t('nav.speaking')}
+					</a>
 					<a class="progress-link" href={resolve('/progress/[lang]', { lang: language.code })}>
 						{t('nav.progress')} →
 					</a>
