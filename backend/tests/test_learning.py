@@ -202,6 +202,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n3-grammar-1",
         "texts-6",
         "n3-listening-1",
+        "kanji-n3-1",
+        "kanji-words-6",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -589,3 +591,32 @@ def test_n3_texts_and_listening():
     # Každý rozhovor má dvoch rečníkov (iný hlas).
     for group in language.decks["n3-listening-1"].groups:
         assert len({item.note for item in group.items}) == 2, group.id
+
+
+def test_kanji_n3_first_part_and_words():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    items = [item for group in language.decks["kanji-n3-1"].groups for item in group.items]
+    assert len(items) == 70
+    for item in items:
+        assert item.char_strokes and item.examples and item.reading, item.key
+        assert item.text in item.examples[0].text, item.key
+    assert language.items["kanji:娘"].item.reading == "musume"
+    known = {
+        item.text
+        for deck_id in (
+            "kanji-n5",
+            "kanji-n4-1",
+            "kanji-n4-2",
+            "kanji-n4-3",
+            "kanji-n4-4",
+            "kanji-n3-1",
+        )
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    words = [item for group in language.decks["kanji-words-6"].groups for item in group.items]
+    assert len(words) == 65
+    for item in words:
+        assert item.kana and item.char_strokes, item.key
+        assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+    assert language.items["kword:musuko"].item.text == "息子"

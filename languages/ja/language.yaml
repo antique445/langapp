@@ -62,3 +62,5 @@ decks:
   - grammar/n3-grammar-1.yaml
   - texts/texts-6.yaml
   - texts/n3-listening-1.yaml
+  - kanji/n3-1.yaml
+  - vocab/kanji-words-6.yaml

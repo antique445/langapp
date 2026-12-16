@@ -1,0 +1,350 @@
+# Slovíčka v kanji, 6. časť: známe slová zapísané kanji N5, N4 a N3 (1. časť).
+# `text` = zápis s kanji, `kana` = čítanie kanou; `reading` a `meaning` sú prevzaté zo slovíčok.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: kanji-words-6
+title: "Slovíčka v kanji – 6. časť"
+description: "Slovíčka N3 v bežnom zápise s kanji N3 1. časti: spoločnosť a svet, ľudia, slovesá, škola a každý deň."
+level: N3
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "society"
+    title: "Spoločnosť a svet"
+    note: "環境 (かんきょう) a 影響 (えいきょう): obe druhé kanji majú čítanie きょう, ale sú to iné znaky."
+    items:
+      - key: kword:riyu
+        text: "理由"
+        kana: "りゆう"
+        reading: "riyū"
+        meaning: "dôvod"
+      - key: kword:genin
+        text: "原因"
+        kana: "げんいん"
+        reading: "gen'in"
+        meaning: "príčina"
+      - key: kword:kekka
+        text: "結果"
+        kana: "けっか"
+        reading: "kekka"
+        meaning: "výsledok"
+      - key: kword:joho
+        text: "情報"
+        kana: "じょうほう"
+        reading: "jōhō"
+        meaning: "informácia"
+      - key: kword:kankei
+        text: "関係"
+        kana: "かんけい"
+        reading: "kankei"
+        meaning: "vzťah, súvislosť"
+      - key: kword:eikyo
+        text: "影響"
+        kana: "えいきょう"
+        reading: "eikyō"
+        meaning: "vplyv"
+      - key: kword:jidai
+        text: "時代"
+        kana: "じだい"
+        reading: "jidai"
+        meaning: "obdobie, éra"
+      - key: kword:rekishi
+        text: "歴史"
+        kana: "れきし"
+        reading: "rekishi"
+        meaning: "história"
+      - key: kword:dento
+        text: "伝統"
+        kana: "でんとう"
+        reading: "dentō"
+        meaning: "tradícia"
+      - key: kword:kankyo
+        text: "環境"
+        kana: "かんきょう"
+        reading: "kankyō"
+        meaning: "prostredie (životné)"
+      - key: kword:shizen
+        text: "自然"
+        kana: "しぜん"
+        reading: "shizen"
+        meaning: "príroda"
+      - key: kword:gijutsu
+        text: "技術"
+        kana: "ぎじゅつ"
+        reading: "gijutsu"
+        meaning: "technika, technológia"
+      - key: kword:chiiki
+        text: "地域"
+        kana: "ちいき"
+        reading: "chiiki"
+        meaning: "oblasť, región"
+      - key: kword:toshi
+        text: "都市"
+        kana: "とし"
+        reading: "toshi"
+        meaning: "veľkomesto"
+      - key: kword:jinko
+        text: "人口"
+        kana: "じんこう"
+        reading: "jinkō"
+        meaning: "počet obyvateľov"
+      - key: kword:kotoba
+        text: "言葉"
+        kana: "ことば"
+        reading: "kotoba"
+        meaning: "slovo; jazyk"
+      - key: kword:gaikokujin
+        text: "外国人"
+        kana: "がいこくじん"
+        reading: "gaikokujin"
+        meaning: "cudzinec"
+  - id: "people"
+    title: "Ľudia"
+    note: "息子 (むすこ) má výnimočné čítanie. 年寄り píše okurigana り na konci."
+    items:
+      - key: kword:joshi
+        text: "上司"
+        kana: "じょうし"
+        reading: "jōshi"
+        meaning: "nadriadený"
+      - key: kword:buka
+        text: "部下"
+        kana: "ぶか"
+        reading: "buka"
+        meaning: "podriadený"
+      - key: kword:doryo
+        text: "同僚"
+        kana: "どうりょう"
+        reading: "dōryō"
+        meaning: "kolega"
+      - key: kword:oya
+        text: "親"
+        kana: "おや"
+        reading: "oya"
+        meaning: "rodič"
+      - key: kword:musuko
+        text: "息子"
+        kana: "むすこ"
+        reading: "musuko"
+        meaning: "syn"
+      - key: kword:musume
+        text: "娘"
+        kana: "むすめ"
+        reading: "musume"
+        meaning: "dcéra"
+      - key: kword:fufu
+        text: "夫婦"
+        kana: "ふうふ"
+        reading: "fūfu"
+        meaning: "manželia"
+      - key: kword:jumin
+        text: "住民"
+        kana: "じゅうみん"
+        reading: "jūmin"
+        meaning: "obyvateľ"
+      - key: kword:wakamono
+        text: "若者"
+        kana: "わかもの"
+        reading: "wakamono"
+        meaning: "mladí ľudia"
+      - key: kword:toshiyori
+        text: "年寄り"
+        kana: "としより"
+        reading: "toshiyori"
+        meaning: "starý človek"
+  - id: "verbs"
+    title: "Slovesá"
+    note: "育てる (vychovať) × 育つ (vyrásť) a 受ける (podstúpiť skúšku) × 受かる (prejsť): rovnaké kanji, iné okurigana."
+    items:
+      - key: kword:kanjiru
+        text: "感じる"
+        kana: "かんじる"
+        reading: "kanjiru"
+        meaning: "cítiť, vnímať"
+      - key: kword:kuraberu
+        text: "比べる"
+        kana: "くらべる"
+        reading: "kuraberu"
+        meaning: "porovnať"
+      - key: kword:erabu
+        text: "選ぶ"
+        kana: "えらぶ"
+        reading: "erabu"
+        meaning: "vybrať si"
+      - key: kword:tamesu
+        text: "試す"
+        kana: "ためす"
+        reading: "tamesu"
+        meaning: "vyskúšať"
+      - key: kword:sakeru
+        text: "避ける"
+        kana: "さける"
+        reading: "sakeru"
+        meaning: "vyhnúť sa"
+      - key: kword:mamoru
+        text: "守る"
+        kana: "まもる"
+        reading: "mamoru"
+        meaning: "dodržať; chrániť"
+      - key: kword:yaburu
+        text: "破る"
+        kana: "やぶる"
+        reading: "yaburu"
+        meaning: "porušiť; roztrhnúť"
+      - key: kword:ushinau
+        text: "失う"
+        kana: "うしなう"
+        reading: "ushinau"
+        meaning: "stratiť"
+      - key: kword:sodateru
+        text: "育てる"
+        kana: "そだてる"
+        reading: "sodateru"
+        meaning: "vychovať, vypestovať"
+      - key: kword:sodatsu
+        text: "育つ"
+        kana: "そだつ"
+        reading: "sodatsu"
+        meaning: "vyrásť"
+      - key: kword:kakusu
+        text: "隠す"
+        kana: "かくす"
+        reading: "kakusu"
+        meaning: "skryť"
+      - key: kword:nigeru
+        text: "逃げる"
+        kana: "にげる"
+        reading: "nigeru"
+        meaning: "utiecť"
+      - key: kword:odoroku
+        text: "驚く"
+        kana: "おどろく"
+        reading: "odoroku"
+        meaning: "prekvapiť sa, zľaknúť sa"
+      - key: kword:nayamu
+        text: "悩む"
+        kana: "なやむ"
+        reading: "nayamu"
+        meaning: "trápiť sa (nad niečím)"
+      - key: kword:omoidasu
+        text: "思い出す"
+        kana: "おもいだす"
+        reading: "omoidasu"
+        meaning: "spomenúť si"
+      - key: kword:hanashiau
+        text: "話し合う"
+        kana: "はなしあう"
+        reading: "hanashiau"
+        meaning: "prediskutovať"
+      - key: kword:ukeru
+        text: "受ける"
+        kana: "うける"
+        reading: "ukeru"
+        meaning: "podstúpiť (skúšku); dostať"
+      - key: kword:ukaru
+        text: "受かる"
+        kana: "うかる"
+        reading: "ukaru"
+        meaning: "prejsť (skúškou)"
+      - key: kword:tasukaru
+        text: "助かる"
+        kana: "たすかる"
+        reading: "tasukaru"
+        meaning: "byť zachránený; pomôže to"
+      - key: kword:sagaru
+        text: "下がる"
+        kana: "さがる"
+        reading: "sagaru"
+        meaning: "klesnúť"
+      - key: kword:watasu
+        text: "渡す"
+        kana: "わたす"
+        reading: "watasu"
+        meaning: "odovzdať"
+      - key: kword:todoku
+        text: "届く"
+        kana: "とどく"
+        reading: "todoku"
+        meaning: "prísť, byť doručený"
+  - id: "life"
+    title: "Škola a každý deň"
+    items:
+      - key: kword:otera
+        text: "お寺"
+        kana: "おてら"
+        reading: "otera"
+        meaning: "budhistický chrám"
+      - key: kword:bijutsukan
+        text: "美術館"
+        kana: "びじゅつかん"
+        reading: "bijutsukan"
+        meaning: "múzeum umenia, galéria"
+      - key: kword:jugyo
+        text: "授業"
+        kana: "じゅぎょう"
+        reading: "jugyō"
+        meaning: "vyučovacia hodina"
+      - key: kword:ningyo
+        text: "人形"
+        kana: "にんぎょう"
+        reading: "ningyō"
+        meaning: "bábika"
+      - key: kword:benri
+        text: "便利"
+        kana: "べんり"
+        reading: "benri"
+        meaning: "praktický, pohodlný"
+      - key: kword:jiyu
+        text: "自由"
+        kana: "じゆう"
+        reading: "jiyū"
+        meaning: "voľný, slobodný"
+      - key: kword:shiai
+        text: "試合"
+        kana: "しあい"
+        reading: "shiai"
+        meaning: "zápas"
+      - key: kword:chushi
+        text: "中止"
+        kana: "ちゅうし"
+        reading: "chūshi"
+        meaning: "zrušenie"
+      - key: kword:totsuzen
+        text: "突然"
+        kana: "とつぜん"
+        reading: "totsuzen"
+        meaning: "náhle"
+      - key: kword:kesshite
+        text: "決して"
+        kana: "けっして"
+        reading: "kesshite"
+        meaning: "nikdy (so záporom)"
+      - key: kword:mattaku
+        text: "全く"
+        kana: "まったく"
+        reading: "mattaku"
+        meaning: "úplne; (so záporom) vôbec"
+      - key: kword:ichiban
+        text: "一番"
+        kana: "いちばん"
+        reading: "ichiban"
+        meaning: "najviac; prvý"
+      - key: kword:juyo
+        text: "重要"
+        kana: "じゅうよう"
+        reading: "jūyō"
+        meaning: "dôležitý"
+      - key: kword:tokui
+        text: "得意"
+        kana: "とくい"
+        reading: "tokui"
+        meaning: "byť dobrý v (niečom)"
+      - key: kword:nigate
+        text: "苦手"
+        kana: "にがて"
+        reading: "nigate"
+        meaning: "slabá stránka, nemať rád"
+      - key: kword:futsu
+        text: "普通"
+        kana: "ふつう"
+        reading: "futsū"
+        meaning: "obyčajný, bežný"
