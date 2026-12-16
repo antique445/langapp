@@ -176,6 +176,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n4-verb-forms",
         "kanji-n4-1",
         "kanji-words-2",
+        "texts-2",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -329,3 +330,13 @@ def test_kanji_words_second_part():
         assert all(char in known_kanji for char in item.text if "\u4e00" <= char <= "\u9fff")
         original = language.items["vocab:" + item.key.split(":", 1)[1]].item
         assert item.kana == original.text and item.meaning == original.meaning
+
+
+def test_texts_with_kanji():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["texts-2"]
+    assert len(deck.groups) == 8
+    item = language.items["text2:library-2"].item
+    assert item.text == "図書館 で 食べ物 を 食べては いけません。"
+    assert item.kana == "としょかん で たべもの を たべては いけません。"
+    assert item.reading == "Toshokan de tabemono o tabete wa ikemasen."
