@@ -1,0 +1,256 @@
+# Počúvanie B2, 1. časť: rozhovory a debata. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí, `note` = rečník. Kľúč položky (key) je trvalý: nemeň ho.
+id: es-b2-listening
+title: "Počúvanie B2 – rozhovory"
+description: "Debata o turizme, sťažnosť v hoteli, prezradené prekvapenie, zmena kariéry a dobrovoľník. Najprv len počúvaš, text uvidíš až po otázkach."
+level: B2
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "tourism"
+    title: "Debata v rádiu: turizmus"
+    note: "Moderátorka sa pýta dvoch hostí na masový turizmus v Barcelone."
+    glossary:
+      - { text: "el turismo masivo", meaning: "masový turizmus" }
+      - { text: "los vecinos", meaning: "obyvatelia, susedia" }
+      - { text: "los pisos turísticos", meaning: "byty na krátkodobý prenájom pre turistov" }
+      - { text: "subir los precios", meaning: "zvyšovať ceny" }
+      - { text: "los ingresos", meaning: "príjmy" }
+      - { text: "regular", meaning: "regulovať" }
+      - { text: "encontrar un equilibrio", meaning: "nájsť rovnováhu" }
+    questions:
+      - question: "Aký názor má obyvateľka?"
+        options: ["je za obmedzenie turizmu", "je proti obmedzeniu", "je jej to jedno", "chce viac turistov"]
+        answer: "je za obmedzenie turizmu"
+      - question: "Prečo sa obyvatelia museli odsťahovať?"
+        options: ["nájmy príliš stúpli", "je tam hluk", "zatvorili obchody", "nie je tam práca"]
+        answer: "nájmy príliš stúpli"
+      - question: "Aký argument má hotelier?"
+        options: ["turizmus dáva prácu tisícom ľudí", "turisti sú milí", "je to tradícia", "mesto je veľké"]
+        answer: "turizmus dáva prácu tisícom ľudí"
+      - question: "Čo navrhuje obyvateľka?"
+        options: ["aby úrad reguloval byty pre turistov", "zakázať turistov", "postaviť hotely", "zvýšiť dane"]
+        answer: "aby úrad reguloval byty pre turistov"
+    items:
+      - key: "listen-b2:tourism-1"
+        text: "Hoy hablamos del turismo masivo. ¿Está usted a favor o en contra de limitarlo?"
+        meaning: "Dnes hovoríme o masovom turizme. Ste za alebo proti jeho obmedzeniu?"
+        note: "Moderátorka"
+      - key: "listen-b2:tourism-2"
+        text: "Estoy a favor. En mi barrio, casi todos los pisos se han convertido en pisos turísticos."
+        meaning: "Som za. V mojej štvrti sa skoro všetky byty zmenili na byty pre turistov."
+        note: "Obyvateľka"
+      - key: "listen-b2:tourism-3"
+        text: "Los alquileres han subido tanto que muchos vecinos han tenido que irse."
+        meaning: "Nájmy tak stúpli, že mnohí obyvatelia sa museli odsťahovať."
+        note: "Obyvateľka"
+      - key: "listen-b2:tourism-4"
+        text: "Entiendo su postura, pero no hay que olvidar que el turismo da trabajo a miles de personas."
+        meaning: "Rozumiem vášmu postoju, ale netreba zabúdať, že turizmus dáva prácu tisícom ľudí."
+        note: "Hotelier"
+      - key: "listen-b2:tourism-5"
+        text: "Si no hubiera turistas, muchos restaurantes y tiendas tendrían que cerrar."
+        meaning: "Keby neboli turisti, mnohé reštaurácie a obchody by museli zatvoriť."
+        note: "Hotelier"
+      - key: "listen-b2:tourism-6"
+        text: "¿Y qué solución proponen?"
+        meaning: "A aké riešenie navrhujete?"
+        note: "Moderátorka"
+      - key: "listen-b2:tourism-7"
+        text: "Que el ayuntamiento regule los pisos turísticos. Tenemos que encontrar un equilibrio."
+        meaning: "Aby mestský úrad reguloval byty pre turistov. Musíme nájsť rovnováhu."
+        note: "Obyvateľka"
+  - id: "hotel-complaint"
+    title: "Sťažnosť v hoteli"
+    note: "Hosť sa sťažuje na recepcii."
+    glossary:
+      - { text: "el aire acondicionado", meaning: "klimatizácia" }
+      - { text: "no hemos pegado ojo", meaning: "nezažmúrili sme oko" }
+      - { text: "el técnico", meaning: "technik" }
+      - { text: "cambiar de habitación", meaning: "presťahovať sa do inej izby" }
+      - { text: "como compensación", meaning: "ako náhradu" }
+      - { text: "el desayuno gratis", meaning: "raňajky zadarmo" }
+    questions:
+      - question: "Čo sa pokazilo?"
+        options: ["klimatizácia", "sprcha", "televízor", "výťah"]
+        answer: "klimatizácia"
+      - question: "Prečo je hosť nahnevaný aj na recepciu?"
+        options: ["v noci nikto nezdvihol telefón", "boli neslušní", "účtovali mu viac", "stratili jeho kufor"]
+        answer: "v noci nikto nezdvihol telefón"
+      - question: "Čo hotel ponúkne?"
+        options: ["inú izbu a raňajky zadarmo", "vrátenie peňazí", "noc zadarmo", "nič"]
+        answer: "inú izbu a raňajky zadarmo"
+    items:
+      - key: "listen-b2:hotel-complaint-1"
+        text: "Buenos días. Quería quejarme: anoche se nos estropeó el aire acondicionado."
+        meaning: "Dobrý deň. Chcel by som sa sťažovať: včera večer sa nám pokazila klimatizácia."
+        note: "Hosť"
+      - key: "listen-b2:hotel-complaint-2"
+        text: "Hacía tanto calor que no hemos pegado ojo en toda la noche."
+        meaning: "Bolo také teplo, že sme celú noc nezažmúrili oko."
+        note: "Hosť"
+      - key: "listen-b2:hotel-complaint-3"
+        text: "Lo siento muchísimo. ¿Por qué no nos llamó anoche?"
+        meaning: "Veľmi ma to mrzí. Prečo ste nám v noci nezavolali?"
+        note: "Recepčná"
+      - key: "listen-b2:hotel-complaint-4"
+        text: "Llamamos dos veces, pero nadie contestó. Si alguien hubiera contestado, no estaría tan enfadado."
+        meaning: "Volali sme dvakrát, ale nikto to nezdvihol. Keby to bol niekto zdvihol, nebol by som taký nahnevaný."
+        note: "Hosť"
+      - key: "listen-b2:hotel-complaint-5"
+        text: "Tiene toda la razón. Le cambiamos ahora mismo de habitación."
+        meaning: "Máte úplnú pravdu. Hneď vás presťahujeme do inej izby."
+        note: "Recepčná"
+      - key: "listen-b2:hotel-complaint-6"
+        text: "Y como compensación, el desayuno de mañana será gratis."
+        meaning: "A ako náhradu budú zajtrajšie raňajky zadarmo."
+        note: "Recepčná"
+      - key: "listen-b2:hotel-complaint-7"
+        text: "Se lo agradezco."
+        meaning: "Ďakujem vám."
+        note: "Hosť"
+  - id: "gaffe"
+    title: "Pokazil som to"
+    note: "Dvaja kamaráti v kaviarni (meter la pata, como si, se me escapó)."
+    glossary:
+      - { text: "se me escapó", meaning: "ušlo mi to (povedal som to omylom)" }
+      - { text: "la fiesta sorpresa", meaning: "prekvapenie, oslava s prekvapením" }
+      - { text: "disimular", meaning: "predstierať, tváriť sa" }
+      - { text: "no pasa nada", meaning: "nič sa nedeje" }
+      - { text: "¿en serio?", meaning: "naozaj?" }
+    questions:
+      - question: "Čo urobil Álvaro?"
+        options: ["prezradil oslavu s prekvapením", "zabudol na narodeniny", "stratil darček", "pohádal sa s Laurou"]
+        answer: "prezradil oslavu s prekvapením"
+      - question: "Ako dlho oslavu pripravujú?"
+        options: ["mesiac", "týždeň", "rok", "dva dni"]
+        answer: "mesiac"
+      - question: "Ako reagovala Laura?"
+        options: ["tvárila sa, že ničomu nerozumie", "nahnevala sa", "rozplakala sa", "poďakovala sa"]
+        answer: "tvárila sa, že ničomu nerozumie"
+      - question: "Čo žiada Nuria?"
+        options: ["aby už nepovedal ani slovo", "aby sa Laure ospravedlnil", "aby oslavu zrušil", "aby kúpil darček"]
+        answer: "aby už nepovedal ani slovo"
+    items:
+      - key: "listen-b2:gaffe-1"
+        text: "Tío, he metido la pata hasta el fondo."
+        meaning: "Kamoš, totálne som to pokazil."
+        note: "Álvaro"
+      - key: "listen-b2:gaffe-2"
+        text: "¿Qué ha pasado?"
+        meaning: "Čo sa stalo?"
+        note: "Nuria"
+      - key: "listen-b2:gaffe-3"
+        text: "Le he contado a Laura lo de su fiesta sorpresa. Se me escapó sin querer."
+        meaning: "Prezradil som Laure tú oslavu s prekvapením. Ušlo mi to nechtiac."
+        note: "Álvaro"
+      - key: "listen-b2:gaffe-4"
+        text: "¿En serio? ¡Llevamos un mes preparándola!"
+        meaning: "Naozaj? Veď ju pripravujeme už mesiac!"
+        note: "Nuria"
+      - key: "listen-b2:gaffe-5"
+        text: "Lo sé. Me miró como si no entendiera nada, así que quizás no se dio cuenta."
+        meaning: "Viem. Pozrela sa na mňa, ako keby ničomu nerozumela, takže si to možno nevšimla."
+        note: "Álvaro"
+      - key: "listen-b2:gaffe-6"
+        text: "Bueno, no pasa nada. Si lo sabe, que disimule. ¡Pero a partir de ahora, ni una palabra!"
+        meaning: "No, nič sa nedeje. Ak to vie, nech sa tvári, že nie. Ale odteraz ani slovo!"
+        note: "Nuria"
+  - id: "career"
+    title: "Zmena kariéry"
+    note: "Dve kolegyne hovoria o práci (llevar + -ando, si + -ra, ponerse las pilas)."
+    glossary:
+      - { text: "estar quemado", meaning: "byť vyhorený" }
+      - { text: "dar el paso", meaning: "urobiť ten krok" }
+      - { text: "arriesgado", meaning: "riskantný" }
+      - { text: "la enfermería", meaning: "ošetrovateľstvo" }
+      - { text: "hoy en día", meaning: "v dnešnej dobe" }
+      - { text: "mientras", meaning: "zatiaľ čo, kým" }
+    questions:
+      - question: "Ako dlho pracuje Elena v banke?"
+        options: ["desať rokov", "päť rokov", "dva roky", "dvadsať rokov"]
+        answer: "desať rokov"
+      - question: "Čo by chcela študovať?"
+        options: ["ošetrovateľstvo", "medicínu", "ekonómiu", "jazyky"]
+        answer: "ošetrovateľstvo"
+      - question: "Čo jej radí Marta?"
+        options: ["aby to skúsila ešte tento rok", "aby zostala v banke", "aby si našla inú banku", "aby počkala"]
+        answer: "aby to skúsila ešte tento rok"
+    items:
+      - key: "listen-b2:career-1"
+        text: "Llevo diez años trabajando en el banco y estoy un poco quemada."
+        meaning: "V banke pracujem už desať rokov a som trochu vyhorená."
+        note: "Elena"
+      - key: "listen-b2:career-2"
+        text: "¿Y por qué no cambias de trabajo?"
+        meaning: "A prečo nezmeníš prácu?"
+        note: "Marta"
+      - key: "listen-b2:career-3"
+        text: "Me gustaría estudiar enfermería, pero me da miedo dar el paso. Es arriesgado."
+        meaning: "Rada by som študovala ošetrovateľstvo, ale bojím sa urobiť ten krok. Je to riskantné."
+        note: "Elena"
+      - key: "listen-b2:career-4"
+        text: "Si yo estuviera en tu lugar, lo haría. Hoy en día hay muchas enfermeras que estudian mientras trabajan."
+        meaning: "Keby som bola na tvojom mieste, urobila by som to. Dnes veľa sestier študuje popri práci."
+        note: "Marta"
+      - key: "listen-b2:career-5"
+        text: "Tienes razón. Si no lo intento ahora, quizás me arrepienta toda la vida."
+        meaning: "Máš pravdu. Ak to neskúsim teraz, možno to budem ľutovať celý život."
+        note: "Elena"
+      - key: "listen-b2:career-6"
+        text: "¡Pues ponte las pilas y matricúlate este año!"
+        meaning: "Tak zaber a zapíš sa ešte tento rok!"
+        note: "Marta"
+  - id: "volunteer"
+    title: "Dobrovoľník"
+    note: "Rozhovor s dobrovoľníkom v potravinovej banke."
+    glossary:
+      - { text: "el banco de alimentos", meaning: "potravinová banka" }
+      - { text: "repartir", meaning: "rozdávať" }
+      - { text: "las familias necesitadas", meaning: "rodiny v núdzi" }
+      - { text: "satisfacción", meaning: "uspokojenie" }
+      - { text: "al principio", meaning: "spočiatku" }
+      - { text: "animar", meaning: "povzbudiť" }
+    questions:
+      - question: "Ako dlho je dobrovoľníkom?"
+        options: ["tri roky", "tri mesiace", "rok", "desať rokov"]
+        answer: "tri roky"
+      - question: "Kedy tam chodí?"
+        options: ["každú sobotu", "každý deň", "cez víkendy raz za mesiac", "v piatok večer"]
+        answer: "každú sobotu"
+      - question: "Prečo začal?"
+        options: ["po odchode do dôchodku sa cítil zbytočný", "musel", "kvôli škole", "pre peniaze"]
+        answer: "po odchode do dôchodku sa cítil zbytočný"
+      - question: "Čo si myslí?"
+        options: ["keby každý trochu pomohol, spoločnosť by bola spravodlivejšia", "dobrovoľníctvo je ťažké", "nikto nepomáha", "je to strata času"]
+        answer: "keby každý trochu pomohol, spoločnosť by bola spravodlivejšia"
+    items:
+      - key: "listen-b2:volunteer-1"
+        text: "¿Cuánto tiempo lleva haciendo voluntariado aquí?"
+        meaning: "Ako dlho tu už pracujete ako dobrovoľník?"
+        note: "Novinárka"
+      - key: "listen-b2:volunteer-2"
+        text: "Llevo tres años viniendo todos los sábados al banco de alimentos."
+        meaning: "Už tri roky sem chodím každú sobotu do potravinovej banky."
+        note: "Dobrovoľník"
+      - key: "listen-b2:volunteer-3"
+        text: "¿Y qué hace exactamente?"
+        meaning: "A čo presne robíte?"
+        note: "Novinárka"
+      - key: "listen-b2:volunteer-4"
+        text: "Ordenamos la comida que dona la gente y la repartimos entre familias necesitadas."
+        meaning: "Triedime jedlo, ktoré ľudia darujú, a rozdávame ho rodinám v núdzi."
+        note: "Dobrovoľník"
+      - key: "listen-b2:volunteer-5"
+        text: "¿Por qué empezó?"
+        meaning: "Prečo ste začali?"
+        note: "Novinárka"
+      - key: "listen-b2:volunteer-6"
+        text: "Cuando me jubilé, me sentía inútil. Un amigo me animó a venir y desde entonces no he parado."
+        meaning: "Keď som odišiel do dôchodku, cítil som sa zbytočný. Kamarát ma povzbudil, aby som prišiel, a odvtedy som neprestal."
+        note: "Dobrovoľník"
+      - key: "listen-b2:volunteer-7"
+        text: "Si todos ayudáramos un poco, la sociedad sería mucho más justa."
+        meaning: "Keby sme všetci trochu pomohli, spoločnosť by bola oveľa spravodlivejšia."
+        note: "Dobrovoľník"
