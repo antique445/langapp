@@ -30,6 +30,7 @@ decks:
   - vocab/n5-more.yaml
   - grammar/n5-more.yaml
   - texts/n5-first-texts.yaml
+  - texts/n5-listening.yaml
   - kanji/n5.yaml
   - vocab/n5-kanji-words.yaml
   - vocab/n4-verbs.yaml

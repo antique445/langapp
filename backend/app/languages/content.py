@@ -103,6 +103,9 @@ class Group(BaseModel):
         default=[], description="Texty: nové slová, ktoré ešte neboli v slovíčkach."
     )
     questions: list[Question] = Field(default=[], description="Texty: otázky na porozumenie.")
+    listening: bool = Field(
+        default=False, description="Text sa najprv len počúva (preberá sa z balíčka)."
+    )
     items: list[Item]
 
 
@@ -114,6 +117,10 @@ class Deck(BaseModel):
     kind: Kind = "characters"
     skills: list[Skill]
     strokes: str | None = Field(default=None, description="JSON súbor s ťahmi (voliteľné).")
+    listening: bool = Field(
+        default=False,
+        description="Texty na počúvanie: rozhovor najprv len zaznie, text sa ukáže po otázkach.",
+    )
     extra_strokes: str = Field(
         default="", description="Ďalšie znaky, ktorých ťahy sa stiahnu (napr. malé ゃ, ー)."
     )
@@ -136,6 +143,7 @@ def load_deck(path: Path) -> tuple[Deck, dict[str, list[str]]]:
 
     keys: set[str] = set()
     for group in deck.groups:
+        group.listening = deck.listening
         for item in group.items:
             if item.key in keys:
                 raise ValueError(f"{path}: duplicitný kľúč položky '{item.key}'")

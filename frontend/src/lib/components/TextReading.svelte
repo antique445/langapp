@@ -18,6 +18,7 @@
 		lang,
 		locale,
 		spaced = false,
+		questionsDone = false,
 		onfinish
 	}: {
 		group: Group;
@@ -25,6 +26,8 @@
 		locale: string;
 		/** Píše jazyk slová oddelene medzerami (latinka)? */
 		spaced?: boolean;
+		/** Otázky už boli zodpovedané (počúvanie): na konci len Dokončiť. */
+		questionsDone?: boolean;
 		onfinish: () => void;
 	} = $props();
 
@@ -124,7 +127,7 @@
 	{/if}
 
 	<nav class="buttons">
-		{#if questions.length}
+		{#if questions.length && !questionsDone}
 			<button type="button" class="primary" onclick={startQuestions}>
 				{t('text.toQuestions')}
 			</button>

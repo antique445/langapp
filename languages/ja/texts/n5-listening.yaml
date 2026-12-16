@@ -1,0 +1,379 @@
+# Počúvanie N5: krátke rozhovory. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí (medzery oddeľujú slová), `note` = rečník.
+# `glossary` = nové slová, `questions` = otázky na porozumenie (answer musí byť medzi options).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-listening
+title: "Počúvanie N5 – rozhovory"
+description: "Krátke rozhovory z bežných situácií (obchod, cesta, reštaurácia, zoznámenie, telefón). Najprv len počúvaš, text uvidíš až po otázkach."
+level: N5
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "shop"
+    title: "V obchode s ovocím"
+    note: "Zákazník kupuje ovocie. Sleduj cenu a množstvo."
+    glossary:
+      - { text: "いらっしゃいませ", reading: "irasshaimase", meaning: "vitajte (pozdrav v obchode)" }
+      - { text: "ください", reading: "kudasai", meaning: "prosím (dajte mi)" }
+      - { text: "さんびゃく", reading: "sanbyaku", meaning: "tristo" }
+    questions:
+      - question: "Čo si zákazník kupuje?"
+        options: ["jablká", "chlieb", "ryby", "vajcia"]
+        answer: "jablká"
+      - question: "Koľko stojí jedno?"
+        options: ["100 jenov", "300 jenov", "200 jenov", "50 jenov"]
+        answer: "100 jenov"
+      - question: "Koľko kusov kúpi?"
+        options: ["tri", "jeden", "dva", "štyri"]
+        answer: "tri"
+    items:
+      - key: listen:shop-1
+        text: "いらっしゃいませ。"
+        reading: "Irasshaimase."
+        meaning: "Vitajte."
+        note: "Predavač"
+      - key: listen:shop-2
+        text: "すみません、 この りんご は いくら です か。"
+        reading: "Sumimasen, kono ringo wa ikura desu ka."
+        meaning: "Prepáčte, koľko stojí toto jablko?"
+        note: "Zákazník"
+      - key: listen:shop-3
+        text: "ひとつ ひゃく えん です。"
+        reading: "Hitotsu hyaku en desu."
+        meaning: "Jedno stojí sto jenov."
+        note: "Predavač"
+      - key: listen:shop-4
+        text: "じゃ、 みっつ ください。"
+        reading: "Ja, mittsu kudasai."
+        meaning: "Tak mi dajte tri."
+        note: "Zákazník"
+      - key: listen:shop-5
+        text: "さんびゃく えん です。"
+        reading: "Sanbyaku en desu."
+        meaning: "Tristo jenov."
+        note: "Predavač"
+      - key: listen:shop-6
+        text: "はい。 ありがとう ございます。"
+        reading: "Hai. Arigatō gozaimasu."
+        meaning: "Nech sa páči. Ďakujem."
+        note: "Zákazník"
+  - id: "way"
+    title: "Kde je banka?"
+    note: "Turista sa pýta na cestu."
+    glossary:
+      - { text: "ちかい", reading: "chikai", meaning: "blízky" }
+      - { text: "いいえ", reading: "iie", meaning: "to nič (odpoveď na poďakovanie)" }
+    questions:
+      - question: "Čo hľadá turista?"
+        options: ["banku", "stanicu", "nemocnicu", "reštauráciu"]
+        answer: "banku"
+      - question: "Kde to je?"
+        options: ["pred stanicou", "za stanicou", "vedľa školy", "v parku"]
+        answer: "pred stanicou"
+      - question: "Je stanica ďaleko?"
+        options: ["nie, je blízko", "áno, je ďaleko", "pán to nevie", "je na druhej strane mesta"]
+        answer: "nie, je blízko"
+    items:
+      - key: listen:way-1
+        text: "すみません。 ぎんこう は どこ です か。"
+        reading: "Sumimasen. Ginkō wa doko desu ka."
+        meaning: "Prepáčte, kde je banka?"
+        note: "Turista"
+      - key: listen:way-2
+        text: "ぎんこう です か。 えき の まえ に あります。"
+        reading: "Ginkō desu ka. Eki no mae ni arimasu."
+        meaning: "Banka? Je pred stanicou."
+        note: "Pán"
+      - key: listen:way-3
+        text: "えき は ここ から ちかい です か。"
+        reading: "Eki wa koko kara chikai desu ka."
+        meaning: "Je stanica odtiaľto blízko?"
+        note: "Turista"
+      - key: listen:way-4
+        text: "はい、 ちかい です。 あそこ です。"
+        reading: "Hai, chikai desu. Asoko desu."
+        meaning: "Áno, je blízko. Tamto."
+        note: "Pán"
+      - key: listen:way-5
+        text: "ありがとう ございます。"
+        reading: "Arigatō gozaimasu."
+        meaning: "Ďakujem."
+        note: "Turista"
+      - key: listen:way-6
+        text: "いいえ。"
+        reading: "Iie."
+        meaning: "Niet za čo."
+        note: "Pán"
+  - id: "restaurant"
+    title: "V reštaurácii"
+    note: "Hosť si objednáva pitie a jedlo."
+    glossary:
+      - { text: "ください", reading: "kudasai", meaning: "prosím (dajte mi)" }
+      - { text: "たべもの", reading: "tabemono", meaning: "jedlo" }
+      - { text: "わかりました", reading: "wakarimashita", meaning: "rozumiem, dobre" }
+    questions:
+      - question: "Čo si hosť dá na pitie?"
+        options: ["kávu", "čaj", "pivo", "džús"]
+        answer: "kávu"
+      - question: "Čo si dá na jedlo?"
+        options: ["rybu", "mäso", "ryžu", "chlieb"]
+        answer: "rybu"
+      - question: "Aké jedlá čašník ponúka?"
+        options: ["rybu a mäso", "ryžu a polievku", "chlieb a vajcia", "ovocie a sladkosti"]
+        answer: "rybu a mäso"
+    items:
+      - key: listen:restaurant-1
+        text: "いらっしゃいませ。 なに を のみます か。"
+        reading: "Irasshaimase. Nani o nomimasu ka."
+        meaning: "Vitajte. Čo si dáte na pitie?"
+        note: "Čašník"
+      - key: listen:restaurant-2
+        text: "コーヒー を ください。"
+        reading: "Kōhī o kudasai."
+        meaning: "Kávu, prosím."
+        note: "Hosť"
+      - key: listen:restaurant-3
+        text: "たべもの は さかな と にく が あります。"
+        reading: "Tabemono wa sakana to niku ga arimasu."
+        meaning: "Z jedla máme rybu a mäso."
+        note: "Čašník"
+      - key: listen:restaurant-4
+        text: "じゃ、 さかな を ください。"
+        reading: "Ja, sakana o kudasai."
+        meaning: "Tak rybu, prosím."
+        note: "Hosť"
+      - key: listen:restaurant-5
+        text: "はい、 わかりました。"
+        reading: "Hai, wakarimashita."
+        meaning: "Dobre, rozumiem."
+        note: "Čašník"
+  - id: "meeting"
+    title: "Zoznámenie"
+    note: "Dvaja ľudia sa stretnú prvý raz."
+    glossary:
+      - { text: "はじめまして", reading: "hajimemashite", meaning: "teší ma (pri prvom stretnutí)" }
+      - { text: "アンナ", reading: "Anna", meaning: "Anna (meno)" }
+      - { text: "そう です か", reading: "sō desu ka", meaning: "aha, naozaj?" }
+    questions:
+      - question: "Čím je Anna?"
+        options: ["študentka", "učiteľka", "lekárka", "predavačka"]
+        answer: "študentka"
+      - question: "Čím je Tanaka?"
+        options: ["učiteľ", "študent", "lekár", "predavač"]
+        answer: "učiteľ"
+      - question: "Poznajú sa už?"
+        options: ["nie, stretli sa prvý raz", "áno, sú kamaráti", "áno, sú súrodenci", "áno, pracujú spolu"]
+        answer: "nie, stretli sa prvý raz"
+    items:
+      - key: listen:meeting-1
+        text: "はじめまして。 たなか です。"
+        reading: "Hajimemashite. Tanaka desu."
+        meaning: "Teší ma. Som Tanaka."
+        note: "Tanaka"
+      - key: listen:meeting-2
+        text: "はじめまして。 アンナ です。 よろしく おねがいします。"
+        reading: "Hajimemashite. Anna desu. Yoroshiku onegaishimasu."
+        meaning: "Teší ma. Som Anna. Teší ma."
+        note: "Anna"
+      - key: listen:meeting-3
+        text: "アンナさん は がくせい です か。"
+        reading: "Anna-san wa gakusei desu ka."
+        meaning: "Anna, ste študentka?"
+        note: "Tanaka"
+      - key: listen:meeting-4
+        text: "はい、 がくせい です。 たなかさん は？"
+        reading: "Hai, gakusei desu. Tanaka-san wa?"
+        meaning: "Áno, som študentka. A vy, pán Tanaka?"
+        note: "Anna"
+      - key: listen:meeting-5
+        text: "わたし は せんせい です。"
+        reading: "Watashi wa sensei desu."
+        meaning: "Ja som učiteľ."
+        note: "Tanaka"
+      - key: listen:meeting-6
+        text: "そう です か。"
+        reading: "Sō desu ka."
+        meaning: "Aha, naozaj?"
+        note: "Anna"
+  - id: "weekend"
+    title: "Plány na víkend"
+    note: "Miki pozýva Kena na výlet."
+    glossary:
+      - { text: "みき", reading: "Miki", meaning: "Miki (meno)" }
+      - { text: "けん", reading: "Ken", meaning: "Ken (meno)" }
+      - { text: "ね", reading: "ne", meaning: "však (na konci vety)" }
+      - { text: "なんじ", reading: "nanji", meaning: "koľko hodín, o koľkej" }
+      - { text: "じゅうじ", reading: "jūji", meaning: "10 hodín" }
+      - { text: "じゃ また", reading: "ja mata", meaning: "tak zatiaľ" }
+    questions:
+      - question: "Kedy má Ken čas?"
+        options: ["v sobotu", "v nedeľu", "v piatok", "dnes večer"]
+        answer: "v sobotu"
+      - question: "Kam pôjdu?"
+        options: ["do parku", "do kina", "do reštaurácie", "do knižnice"]
+        answer: "do parku"
+      - question: "Kde a kedy sa stretnú?"
+        options: ["o 10:00 na stanici", "o 10:00 v parku", "o 2:00 na stanici", "o 12:00 pred školou"]
+        answer: "o 10:00 na stanici"
+    items:
+      - key: listen:weekend-1
+        text: "けんさん、 しゅうまつ は ひま です か。"
+        reading: "Ken-san, shūmatsu wa hima desu ka."
+        meaning: "Ken, máš cez víkend čas?"
+        note: "Miki"
+      - key: listen:weekend-2
+        text: "どようび は ひま です。"
+        reading: "Doyōbi wa hima desu."
+        meaning: "V sobotu mám čas."
+        note: "Ken"
+      - key: listen:weekend-3
+        text: "いっしょ に こうえん に いきませんか。"
+        reading: "Issho ni kōen ni ikimasen ka."
+        meaning: "Nepôjdeme spolu do parku?"
+        note: "Miki"
+      - key: listen:weekend-4
+        text: "いい です ね。 なんじ に あいましょう か。"
+        reading: "Ii desu ne. Nanji ni aimashō ka."
+        meaning: "To znie dobre. O koľkej sa stretneme?"
+        note: "Ken"
+      - key: listen:weekend-5
+        text: "じゅうじ に えき で あいましょう。"
+        reading: "Jūji ni eki de aimashō."
+        meaning: "Stretnime sa o desiatej na stanici."
+        note: "Miki"
+      - key: listen:weekend-6
+        text: "はい、 じゃ また。"
+        reading: "Hai, ja mata."
+        meaning: "Dobre, tak zatiaľ."
+        note: "Ken"
+  - id: "weather"
+    title: "Aké je počasie?"
+    note: "Syn sa ráno pýta mamy na počasie."
+    glossary:
+      - { text: "よ", reading: "yo", meaning: "predsa, veru (na konci vety, keď niečo oznamujeme)" }
+    questions:
+      - question: "Aké je dnes počasie?"
+        options: ["zima a sneží", "teplo", "prší", "horúco"]
+        answer: "zima a sneží"
+      - question: "Čo si syn oblečie?"
+        options: ["kabát", "košeľu", "sukňu", "šaty"]
+        answer: "kabát"
+      - question: "Kedy pôjde do parku?"
+        options: ["zajtra", "dnes", "v nedeľu", "večer"]
+        answer: "zajtra"
+    items:
+      - key: listen:weather-1
+        text: "きょう は さむい です か。"
+        reading: "Kyō wa samui desu ka."
+        meaning: "Je dnes zima?"
+        note: "Syn"
+      - key: listen:weather-2
+        text: "はい、 とても さむい です。 ゆき です よ。"
+        reading: "Hai, totemo samui desu. Yuki desu yo."
+        meaning: "Áno, veľká zima. Sneží."
+        note: "Mama"
+      - key: listen:weather-3
+        text: "じゃ、 コート を きます。"
+        reading: "Ja, kōto o kimasu."
+        meaning: "Tak si oblečiem kabát."
+        note: "Syn"
+      - key: listen:weather-4
+        text: "あした は あたたかい です よ。"
+        reading: "Ashita wa atatakai desu yo."
+        meaning: "Zajtra bude teplo."
+        note: "Mama"
+      - key: listen:weather-5
+        text: "そう です か。 じゃ、 あした こうえん に いきます。"
+        reading: "Sō desu ka. Ja, ashita kōen ni ikimasu."
+        meaning: "Naozaj? Tak zajtra pôjdem do parku."
+        note: "Syn"
+  - id: "phone"
+    title: "Kde si?"
+    note: "Taro a Mari sa majú stretnúť a volajú si."
+    glossary:
+      - { text: "もしもし", reading: "moshimoshi", meaning: "haló (do telefónu)" }
+      - { text: "たろう", reading: "Tarō", meaning: "Taro (meno)" }
+      - { text: "いま いきます", reading: "ima ikimasu", meaning: "už idem" }
+    questions:
+      - question: "Kde je Mari?"
+        options: ["na stanici", "v reštaurácii", "doma", "v parku"]
+        answer: "na stanici"
+      - question: "Kde čaká Taro?"
+        options: ["pred reštauráciou", "na stanici", "v obchode", "v škole"]
+        answer: "pred reštauráciou"
+      - question: "Čo Mari povie?"
+        options: ["prepáč, už idem", "nemám čas", "som chorá", "prídem zajtra"]
+        answer: "prepáč, už idem"
+    items:
+      - key: listen:phone-1
+        text: "もしもし、 まりさん？ いま どこ です か。"
+        reading: "Moshimoshi, Mari-san? Ima doko desu ka."
+        meaning: "Haló, Mari? Kde si teraz?"
+        note: "Taro"
+      - key: listen:phone-2
+        text: "いま えき に います。"
+        reading: "Ima eki ni imasu."
+        meaning: "Teraz som na stanici."
+        note: "Mari"
+      - key: listen:phone-3
+        text: "わたし は レストラン の まえ に います。"
+        reading: "Watashi wa resutoran no mae ni imasu."
+        meaning: "Ja som pred reštauráciou."
+        note: "Taro"
+      - key: listen:phone-4
+        text: "すみません。 いま いきます。"
+        reading: "Sumimasen. Ima ikimasu."
+        meaning: "Prepáč. Už idem."
+        note: "Mari"
+      - key: listen:phone-5
+        text: "はい。"
+        reading: "Hai."
+        meaning: "Dobre."
+        note: "Taro"
+  - id: "family"
+    title: "Rodina"
+    note: "Sato sa pýta Reny na jej rodinu."
+    glossary:
+      - { text: "さとう", reading: "Satō", meaning: "Sato (meno)" }
+      - { text: "レナ", reading: "rena", meaning: "Rena (meno)" }
+      - { text: "よにん", reading: "yonin", meaning: "štyria ľudia" }
+      - { text: "なんさい", reading: "nansai", meaning: "koľko rokov" }
+      - { text: "さい", reading: "sai", meaning: "rok (veku)" }
+      - { text: "ひとりっこ", reading: "hitorikko", meaning: "jedináčik" }
+    questions:
+      - question: "Koľkočlenná je Renina rodina?"
+        options: ["štvorčlenná", "trojčlenná", "päťčlenná", "dvojčlenná"]
+        answer: "štvorčlenná"
+      - question: "Koľko rokov má jej brat?"
+        options: ["15", "12", "20", "5"]
+        answer: "15"
+      - question: "Má Sato súrodencov?"
+        options: ["nie, je jedináčik", "áno, brata", "áno, sestru", "áno, dvoch bratov"]
+        answer: "nie, je jedináčik"
+    items:
+      - key: listen:family-1
+        text: "レナさん の かぞく は なんにん です か。"
+        reading: "Rena-san no kazoku wa nannin desu ka."
+        meaning: "Rena, koľkočlennú máš rodinu?"
+        note: "Sato"
+      - key: listen:family-2
+        text: "よにん です。 ちち と はは と おとうと が います。"
+        reading: "Yonin desu. Chichi to haha to otōto ga imasu."
+        meaning: "Štvorčlennú. Mám otca, mamu a mladšieho brata."
+        note: "Rena"
+      - key: listen:family-3
+        text: "おとうとさん は なんさい です か。"
+        reading: "Otōtosan wa nansai desu ka."
+        meaning: "Koľko má brat rokov?"
+        note: "Sato"
+      - key: listen:family-4
+        text: "じゅうご さい です。"
+        reading: "Jūgo sai desu."
+        meaning: "Pätnásť."
+        note: "Rena"
+      - key: listen:family-5
+        text: "そう です か。 わたし は ひとりっこ です。"
+        reading: "Sō desu ka. Watashi wa hitorikko desu."
+        meaning: "Aha. Ja som jedináčik."
+        note: "Sato"

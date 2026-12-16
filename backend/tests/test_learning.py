@@ -170,6 +170,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-more",
         "n5-grammar-more",
         "n5-texts",
+        "n5-listening",
         "kanji-n5",
         "n5-kanji-words",
         "n4-verbs",
@@ -391,3 +392,19 @@ def test_n4_third_part():
     # Podstatné meno so する sa v latinke píše oddelene, koncové う slovesa nie je ō.
     assert language.items["grammar:te-oku-2"].item.reading.endswith("renshū shite okimasu")
     assert language.items["vocab:omo"].item.reading == "omou"
+
+
+def test_listening_deck(logged_in):
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["n5-listening"]
+    assert deck.listening and deck.kind == "texts" and len(deck.groups) == 8
+    for group in deck.groups:
+        # Rozhovor: každá replika má rečníka, k textu patria otázky.
+        assert group.listening and group.questions
+        assert all(item.note for item in group.items), group.id
+    data = logged_in.get("/api/languages/ja/decks/n5-listening/groups/shop").json()
+    assert data["listening"] is True
+    # Text na počúvanie sa v prehľade lekcií vopred neprezrádza.
+    decks = logged_in.get("/api/languages/ja/decks").json()
+    listening = next(deck for deck in decks if deck["id"] == "n5-listening")
+    assert listening["groups"][0]["preview"] == "🎧"

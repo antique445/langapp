@@ -136,5 +136,14 @@
 	"exercise.typeWord": "Napíš: „{meaning}“",
 	"exercise.typeHere": "Sem napíš odpoveď",
 	"exercise.accents": "Takmer! Pozor na diakritiku: {answer}",
-	"exercise.wrongPlain": "Nesprávne. {text} = {meaning}."
+	"exercise.wrongPlain": "Nesprávne. {text} = {meaning}.",
+	"listen.play": "Prehrať rozhovor",
+	"listen.slow": "Pomaly",
+	"listen.stop": "Zastaviť",
+	"listen.line": "Replika {n} z {total}",
+	"listen.speakers": "Hovoria: {speakers}",
+	"listen.hint": "Vypočuj si rozhovor, kľudne aj viackrát, a potom odpovedz na otázky. Text uvidíš až po odpovediach.",
+	"listen.questionsIntro": "Odpovedz na otázky. Rozhovor si môžeš prehrať znova.",
+	"listen.showTranscript": "Ukázať prepis rozhovoru",
+	"listen.transcriptIntro": "Správne odpovede: {correct} z {total}. Teraz si prečítaj, čo zaznelo, a vypočuj si vety jednotlivo."
 }

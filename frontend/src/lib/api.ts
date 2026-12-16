@@ -112,6 +112,8 @@ export interface Group {
 	glossary: Example[];
 	/** Texty: otázky na porozumenie. */
 	questions: Question[];
+	/** Text na počúvanie: najprv len zvuk a otázky, text až potom. */
+	listening: boolean;
 	items: Item[];
 }
 

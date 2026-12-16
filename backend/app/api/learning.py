@@ -56,6 +56,8 @@ def _preview(group: Group) -> str:
     """Krátka ukážka obsahu lekcie: gramatický vzor, znaky oddelené medzerou, slová čiarkou."""
     if group.pattern:
         return group.pattern
+    if group.listening:
+        return "🎧"  # text na počúvanie sa vopred neprezrádza
     if group.items and group.items[0].kind == "texts":
         first = "".join(group.items[0].text.split())
         return first if len(first) <= 16 else first[:16] + "…"

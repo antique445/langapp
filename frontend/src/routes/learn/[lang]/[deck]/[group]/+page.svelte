@@ -13,6 +13,7 @@
 	import PronunciationCheck from '#lib/components/PronunciationCheck.svelte';
 	import SpeakButton from '#lib/components/SpeakButton.svelte';
 	import StrokeAnimation from '#lib/components/StrokeAnimation.svelte';
+	import ListeningText from '#lib/components/ListeningText.svelte';
 	import TextReading from '#lib/components/TextReading.svelte';
 	import WritingPad from '#lib/components/WritingPad.svelte';
 	import { lessonExercises, type Exercise as ExerciseData } from '#lib/exercises.ts';
@@ -88,10 +89,14 @@
 {:else}
 	<h1>{group.title}</h1>
 	{#if voiceMissing}
-		<p class="warning">{t('speech.noVoice', { language: language?.name ?? lang })}</p>
+		<p class="warning">
+			{t('speech.noVoice', { language: (language?.name ?? lang).toLocaleLowerCase('sk') })}
+		</p>
 	{/if}
 
-	{#if phase === 'intro' && isText}
+	{#if phase === 'intro' && isText && group.listening}
+		<ListeningText {group} {lang} {locale} {spaced} onfinish={() => void finish()} />
+	{:else if phase === 'intro' && isText}
 		<TextReading {group} {lang} {locale} {spaced} onfinish={() => void finish()} />
 	{:else if phase === 'intro'}
 		<p class="muted">
@@ -368,7 +373,10 @@
 		color: #fff;
 	}
 
+	/* a.primary má vyššiu špecifickosť ako .primary, preto farby zopakujeme. */
 	a.primary {
 		color: #fff;
+		background: #1f883d;
+		border-color: #1f883d;
 	}
 </style>
