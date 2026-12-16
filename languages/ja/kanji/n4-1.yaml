@@ -1,0 +1,880 @@
+# Kanji JLPT N4, 1. časť – znaky s čítaniami, významom a poradím ťahov.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+# onyomi = čínske čítania (katakana), kunyomi = japonské čítania (hiragana, okurigana v zátvorke).
+# Prvý príklad sa používa pri počúvaní: zaznie slovo a hľadá sa kanji, ktoré obsahuje.
+# Poradie ťahov je v n4-1.strokes.json (KanjiVG, CC BY-SA 3.0), viď ATTRIBUTION.md.
+id: kanji-n4-1
+title: "Kanji N4 – 1. časť"
+description: "94 kanji N4: rodina, čas, telo, farby, príroda, mesto, doprava, škola, slovesá, vlastnosti, jedlo a práca."
+level: N4
+kind: kanji
+strokes: n4-1.strokes.json
+skills: [reading, listening, writing]
+groups:
+  - id: family
+    title: "Rodina"
+    items:
+      - key: "kanji:家"
+        text: "家"
+        reading: "ka, ke / ie, uchi, ya"
+        meaning: "dom; rodina"
+        onyomi: ["カ", "ケ"]
+        kunyomi: ["いえ", "うち", "や"]
+        examples:
+          - { text: "家族", reading: "kazoku", meaning: "rodina" }
+          - { text: "家", reading: "ie", meaning: "dom" }
+      - key: "kanji:族"
+        text: "族"
+        reading: "zoku"
+        meaning: "kmeň, rod"
+        onyomi: ["ゾク"]
+        kunyomi: []
+        examples:
+          - { text: "家族", reading: "kazoku", meaning: "rodina" }
+          - { text: "民族", reading: "minzoku", meaning: "národ" }
+      - key: "kanji:兄"
+        text: "兄"
+        reading: "kei, kyō / ani"
+        meaning: "starší brat"
+        onyomi: ["ケイ", "キョウ"]
+        kunyomi: ["あに"]
+        examples:
+          - { text: "兄", reading: "ani", meaning: "(môj) starší brat" }
+          - { text: "兄弟", reading: "kyōdai", meaning: "súrodenci" }
+      - key: "kanji:姉"
+        text: "姉"
+        reading: "shi / ane"
+        meaning: "staršia sestra"
+        onyomi: ["シ"]
+        kunyomi: ["あね"]
+        examples:
+          - { text: "姉", reading: "ane", meaning: "(moja) staršia sestra" }
+          - { text: "お姉さん", reading: "onēsan", meaning: "staršia sestra (cudzia)" }
+      - key: "kanji:弟"
+        text: "弟"
+        reading: "dai, tei / otōto"
+        meaning: "mladší brat"
+        onyomi: ["ダイ", "テイ"]
+        kunyomi: ["おとうと"]
+        examples:
+          - { text: "弟", reading: "otōto", meaning: "mladší brat" }
+          - { text: "兄弟", reading: "kyōdai", meaning: "súrodenci" }
+      - key: "kanji:妹"
+        text: "妹"
+        reading: "mai / imōto"
+        meaning: "mladšia sestra"
+        onyomi: ["マイ"]
+        kunyomi: ["いもうと"]
+        examples:
+          - { text: "妹", reading: "imōto", meaning: "mladšia sestra" }
+          - { text: "姉妹", reading: "shimai", meaning: "sestry" }
+      - key: "kanji:親"
+        text: "親"
+        reading: "shin / oya, shita(shii)"
+        meaning: "rodič; blízky"
+        onyomi: ["シン"]
+        kunyomi: ["おや", "した(しい)"]
+        examples:
+          - { text: "両親", reading: "ryōshin", meaning: "rodičia" }
+          - { text: "親", reading: "oya", meaning: "rodič" }
+      - key: "kanji:主"
+        text: "主"
+        reading: "shu / nushi, omo"
+        meaning: "pán; hlavný"
+        onyomi: ["シュ"]
+        kunyomi: ["ぬし", "おも"]
+        examples:
+          - { text: "主人", reading: "shujin", meaning: "manžel; majiteľ" }
+          - { text: "主に", reading: "omoni", meaning: "hlavne" }
+  - id: time
+    title: "Časti dňa a ročné obdobia"
+    items:
+      - key: "kanji:曜"
+        text: "曜"
+        reading: "yō"
+        meaning: "deň v týždni"
+        onyomi: ["ヨウ"]
+        kunyomi: []
+        examples:
+          - { text: "日曜日", reading: "nichiyōbi", meaning: "nedeľa" }
+          - { text: "何曜日", reading: "nan'yōbi", meaning: "aký deň (v týždni)" }
+      - key: "kanji:朝"
+        text: "朝"
+        reading: "chō / asa"
+        meaning: "ráno"
+        onyomi: ["チョウ"]
+        kunyomi: ["あさ"]
+        examples:
+          - { text: "朝", reading: "asa", meaning: "ráno" }
+          - { text: "毎朝", reading: "maiasa", meaning: "každé ráno" }
+      - key: "kanji:昼"
+        text: "昼"
+        reading: "chū / hiru"
+        meaning: "poludnie; deň"
+        onyomi: ["チュウ"]
+        kunyomi: ["ひる"]
+        examples:
+          - { text: "昼", reading: "hiru", meaning: "poludnie" }
+          - { text: "昼ご飯", reading: "hirugohan", meaning: "obed" }
+      - key: "kanji:夜"
+        text: "夜"
+        reading: "ya / yoru, yo"
+        meaning: "noc"
+        onyomi: ["ヤ"]
+        kunyomi: ["よる", "よ"]
+        examples:
+          - { text: "夜", reading: "yoru", meaning: "noc, večer" }
+          - { text: "今夜", reading: "kon'ya", meaning: "dnes v noci" }
+      - key: "kanji:夕"
+        text: "夕"
+        reading: "seki / yū"
+        meaning: "večer"
+        onyomi: ["セキ"]
+        kunyomi: ["ゆう"]
+        examples:
+          - { text: "夕方", reading: "yūgata", meaning: "podvečer" }
+          - { text: "夕飯", reading: "yūhan", meaning: "večera" }
+      - key: "kanji:晩"
+        text: "晩"
+        reading: "ban"
+        meaning: "večer"
+        onyomi: ["バン"]
+        kunyomi: []
+        examples:
+          - { text: "今晩", reading: "konban", meaning: "dnes večer" }
+          - { text: "晩ご飯", reading: "bangohan", meaning: "večera" }
+      - key: "kanji:春"
+        text: "春"
+        reading: "shun / haru"
+        meaning: "jar"
+        onyomi: ["シュン"]
+        kunyomi: ["はる"]
+        examples:
+          - { text: "春", reading: "haru", meaning: "jar" }
+          - { text: "春休み", reading: "haruyasumi", meaning: "jarné prázdniny" }
+      - key: "kanji:夏"
+        text: "夏"
+        reading: "ka / natsu"
+        meaning: "leto"
+        onyomi: ["カ"]
+        kunyomi: ["なつ"]
+        examples:
+          - { text: "夏", reading: "natsu", meaning: "leto" }
+          - { text: "夏休み", reading: "natsuyasumi", meaning: "letné prázdniny" }
+      - key: "kanji:秋"
+        text: "秋"
+        reading: "shū / aki"
+        meaning: "jeseň"
+        onyomi: ["シュウ"]
+        kunyomi: ["あき"]
+        examples:
+          - { text: "秋", reading: "aki", meaning: "jeseň" }
+      - key: "kanji:冬"
+        text: "冬"
+        reading: "tō / fuyu"
+        meaning: "zima (ročné obdobie)"
+        onyomi: ["トウ"]
+        kunyomi: ["ふゆ"]
+        examples:
+          - { text: "冬", reading: "fuyu", meaning: "zima" }
+          - { text: "冬休み", reading: "fuyuyasumi", meaning: "zimné prázdniny" }
+  - id: body
+    title: "Telo a zdravie"
+    items:
+      - key: "kanji:体"
+        text: "体"
+        reading: "tai / karada"
+        meaning: "telo"
+        onyomi: ["タイ"]
+        kunyomi: ["からだ"]
+        examples:
+          - { text: "体", reading: "karada", meaning: "telo" }
+          - { text: "体育", reading: "taiiku", meaning: "telesná výchova" }
+      - key: "kanji:頭"
+        text: "頭"
+        reading: "tō, zu / atama"
+        meaning: "hlava"
+        onyomi: ["トウ", "ズ"]
+        kunyomi: ["あたま"]
+        examples:
+          - { text: "頭", reading: "atama", meaning: "hlava" }
+          - { text: "頭痛", reading: "zutsū", meaning: "bolesť hlavy" }
+      - key: "kanji:顔"
+        text: "顔"
+        reading: "gan / kao"
+        meaning: "tvár"
+        onyomi: ["ガン"]
+        kunyomi: ["かお"]
+        examples:
+          - { text: "顔", reading: "kao", meaning: "tvár" }
+          - { text: "笑顔", reading: "egao", meaning: "úsmev" }
+      - key: "kanji:病"
+        text: "病"
+        reading: "byō / ya(mu)"
+        meaning: "choroba"
+        onyomi: ["ビョウ"]
+        kunyomi: ["や(む)"]
+        examples:
+          - { text: "病気", reading: "byōki", meaning: "choroba" }
+          - { text: "病院", reading: "byōin", meaning: "nemocnica" }
+      - key: "kanji:院"
+        text: "院"
+        reading: "in"
+        meaning: "inštitúcia, ústav"
+        onyomi: ["イン"]
+        kunyomi: []
+        examples:
+          - { text: "病院", reading: "byōin", meaning: "nemocnica" }
+          - { text: "入院", reading: "nyūin", meaning: "hospitalizácia" }
+      - key: "kanji:医"
+        text: "医"
+        reading: "i"
+        meaning: "lekár; liečenie"
+        onyomi: ["イ"]
+        kunyomi: []
+        examples:
+          - { text: "医者", reading: "isha", meaning: "lekár" }
+          - { text: "医学", reading: "igaku", meaning: "medicína" }
+      - key: "kanji:元"
+        text: "元"
+        reading: "gen, gan / moto"
+        meaning: "pôvod, začiatok"
+        onyomi: ["ゲン", "ガン"]
+        kunyomi: ["もと"]
+        examples:
+          - { text: "元気", reading: "genki", meaning: "zdravý, v pohode" }
+          - { text: "元日", reading: "ganjitsu", meaning: "Nový rok (1. január)" }
+  - id: colors
+    title: "Farby"
+    note: "Farby na -い majú okuriganu い: 赤い, 青い, 黒い."
+    items:
+      - key: "kanji:赤"
+        text: "赤"
+        reading: "seki / aka, aka(i)"
+        meaning: "červený"
+        onyomi: ["セキ"]
+        kunyomi: ["あか", "あか(い)"]
+        examples:
+          - { text: "赤い", reading: "akai", meaning: "červený" }
+          - { text: "赤ちゃん", reading: "akachan", meaning: "bábätko" }
+      - key: "kanji:青"
+        text: "青"
+        reading: "sei / ao, ao(i)"
+        meaning: "modrý"
+        onyomi: ["セイ"]
+        kunyomi: ["あお", "あお(い)"]
+        examples:
+          - { text: "青い", reading: "aoi", meaning: "modrý" }
+          - { text: "青空", reading: "aozora", meaning: "modrá obloha" }
+      - key: "kanji:黒"
+        text: "黒"
+        reading: "koku / kuro, kuro(i)"
+        meaning: "čierny"
+        onyomi: ["コク"]
+        kunyomi: ["くろ", "くろ(い)"]
+        examples:
+          - { text: "黒い", reading: "kuroi", meaning: "čierny" }
+          - { text: "黒板", reading: "kokuban", meaning: "tabuľa (v triede)" }
+      - key: "kanji:色"
+        text: "色"
+        reading: "shoku, shiki / iro"
+        meaning: "farba"
+        onyomi: ["ショク", "シキ"]
+        kunyomi: ["いろ"]
+        examples:
+          - { text: "色", reading: "iro", meaning: "farba" }
+          - { text: "何色", reading: "naniiro", meaning: "aká farba" }
+  - id: nature
+    title: "Príroda"
+    items:
+      - key: "kanji:風"
+        text: "風"
+        reading: "fū, fu / kaze"
+        meaning: "vietor"
+        onyomi: ["フウ", "フ"]
+        kunyomi: ["かぜ"]
+        examples:
+          - { text: "風", reading: "kaze", meaning: "vietor" }
+          - { text: "台風", reading: "taifū", meaning: "tajfún" }
+      - key: "kanji:雪"
+        text: "雪"
+        reading: "setsu / yuki"
+        meaning: "sneh"
+        onyomi: ["セツ"]
+        kunyomi: ["ゆき"]
+        examples:
+          - { text: "雪", reading: "yuki", meaning: "sneh" }
+          - { text: "大雪", reading: "ōyuki", meaning: "silné sneženie" }
+      - key: "kanji:海"
+        text: "海"
+        reading: "kai / umi"
+        meaning: "more"
+        onyomi: ["カイ"]
+        kunyomi: ["うみ"]
+        examples:
+          - { text: "海", reading: "umi", meaning: "more" }
+          - { text: "海外", reading: "kaigai", meaning: "zahraničie" }
+      - key: "kanji:地"
+        text: "地"
+        reading: "chi, ji"
+        meaning: "zem, pôda"
+        onyomi: ["チ", "ジ"]
+        kunyomi: []
+        examples:
+          - { text: "地図", reading: "chizu", meaning: "mapa" }
+          - { text: "地下鉄", reading: "chikatetsu", meaning: "metro" }
+      - key: "kanji:林"
+        text: "林"
+        reading: "rin / hayashi"
+        meaning: "háj"
+        onyomi: ["リン"]
+        kunyomi: ["はやし"]
+        examples:
+          - { text: "林", reading: "hayashi", meaning: "háj" }
+      - key: "kanji:森"
+        text: "森"
+        reading: "shin / mori"
+        meaning: "les"
+        onyomi: ["シン"]
+        kunyomi: ["もり"]
+        examples:
+          - { text: "森", reading: "mori", meaning: "les" }
+  - id: town
+    title: "Mesto a budovy"
+    items:
+      - key: "kanji:町"
+        text: "町"
+        reading: "chō / machi"
+        meaning: "mestečko, štvrť"
+        onyomi: ["チョウ"]
+        kunyomi: ["まち"]
+        examples:
+          - { text: "町", reading: "machi", meaning: "mesto, mestečko" }
+          - { text: "町長", reading: "chōchō", meaning: "starosta" }
+      - key: "kanji:村"
+        text: "村"
+        reading: "son / mura"
+        meaning: "dedina"
+        onyomi: ["ソン"]
+        kunyomi: ["むら"]
+        examples:
+          - { text: "村", reading: "mura", meaning: "dedina" }
+      - key: "kanji:京"
+        text: "京"
+        reading: "kyō, kei"
+        meaning: "hlavné mesto"
+        onyomi: ["キョウ", "ケイ"]
+        kunyomi: []
+        examples:
+          - { text: "東京", reading: "tōkyō", meaning: "Tokio" }
+          - { text: "京都", reading: "kyōto", meaning: "Kjóto" }
+      - key: "kanji:都"
+        text: "都"
+        reading: "to, tsu / miyako"
+        meaning: "metropola"
+        onyomi: ["ト", "ツ"]
+        kunyomi: ["みやこ"]
+        examples:
+          - { text: "京都", reading: "kyōto", meaning: "Kjóto" }
+          - { text: "都合", reading: "tsugō", meaning: "vhodnosť (časová)" }
+      - key: "kanji:館"
+        text: "館"
+        reading: "kan"
+        meaning: "budova, sála"
+        onyomi: ["カン"]
+        kunyomi: []
+        examples:
+          - { text: "図書館", reading: "toshokan", meaning: "knižnica" }
+          - { text: "映画館", reading: "eigakan", meaning: "kino" }
+      - key: "kanji:図"
+        text: "図"
+        reading: "zu, to"
+        meaning: "nákres, plán"
+        onyomi: ["ズ", "ト"]
+        kunyomi: []
+        examples:
+          - { text: "地図", reading: "chizu", meaning: "mapa" }
+          - { text: "図書館", reading: "toshokan", meaning: "knižnica" }
+      - key: "kanji:屋"
+        text: "屋"
+        reading: "oku / ya"
+        meaning: "obchod; strecha"
+        onyomi: ["オク"]
+        kunyomi: ["や"]
+        examples:
+          - { text: "本屋", reading: "hon'ya", meaning: "kníhkupectvo" }
+          - { text: "部屋", reading: "heya", meaning: "izba" }
+      - key: "kanji:堂"
+        text: "堂"
+        reading: "dō"
+        meaning: "sála, hala"
+        onyomi: ["ドウ"]
+        kunyomi: []
+        examples:
+          - { text: "食堂", reading: "shokudō", meaning: "jedáleň" }
+  - id: movement
+    title: "Pohyb a doprava"
+    items:
+      - key: "kanji:自"
+        text: "自"
+        reading: "ji, shi / mizuka(ra)"
+        meaning: "sám"
+        onyomi: ["ジ", "シ"]
+        kunyomi: ["みずか(ら)"]
+        examples:
+          - { text: "自転車", reading: "jitensha", meaning: "bicykel" }
+          - { text: "自分", reading: "jibun", meaning: "sám, seba" }
+      - key: "kanji:転"
+        text: "転"
+        reading: "ten / koro(bu)"
+        meaning: "otáčať sa"
+        onyomi: ["テン"]
+        kunyomi: ["ころ(ぶ)"]
+        examples:
+          - { text: "運転", reading: "unten", meaning: "šoférovanie" }
+          - { text: "自転車", reading: "jitensha", meaning: "bicykel" }
+      - key: "kanji:動"
+        text: "動"
+        reading: "dō / ugo(ku)"
+        meaning: "hýbať sa"
+        onyomi: ["ドウ"]
+        kunyomi: ["うご(く)"]
+        examples:
+          - { text: "動く", reading: "ugoku", meaning: "hýbať sa" }
+          - { text: "自動車", reading: "jidōsha", meaning: "automobil" }
+      - key: "kanji:走"
+        text: "走"
+        reading: "sō / hashi(ru)"
+        meaning: "bežať"
+        onyomi: ["ソウ"]
+        kunyomi: ["はし(る)"]
+        examples:
+          - { text: "走る", reading: "hashiru", meaning: "bežať" }
+      - key: "kanji:歩"
+        text: "歩"
+        reading: "ho, po / aru(ku)"
+        meaning: "kráčať"
+        onyomi: ["ホ", "ポ"]
+        kunyomi: ["ある(く)"]
+        examples:
+          - { text: "歩く", reading: "aruku", meaning: "kráčať" }
+          - { text: "散歩", reading: "sanpo", meaning: "prechádzka" }
+      - key: "kanji:止"
+        text: "止"
+        reading: "shi / to(maru), to(meru)"
+        meaning: "zastaviť"
+        onyomi: ["シ"]
+        kunyomi: ["と(まる)", "と(める)"]
+        examples:
+          - { text: "止まる", reading: "tomaru", meaning: "zastaviť (sa)" }
+          - { text: "中止", reading: "chūshi", meaning: "zrušenie" }
+      - key: "kanji:乗"
+        text: "乗"
+        reading: "jō / no(ru)"
+        meaning: "nastúpiť, viezť sa"
+        onyomi: ["ジョウ"]
+        kunyomi: ["の(る)"]
+        examples:
+          - { text: "乗る", reading: "noru", meaning: "nastúpiť, ísť (dopravou)" }
+          - { text: "乗車", reading: "jōsha", meaning: "nástup do vozidla" }
+      - key: "kanji:送"
+        text: "送"
+        reading: "sō / oku(ru)"
+        meaning: "poslať"
+        onyomi: ["ソウ"]
+        kunyomi: ["おく(る)"]
+        examples:
+          - { text: "送る", reading: "okuru", meaning: "poslať" }
+          - { text: "放送", reading: "hōsō", meaning: "vysielanie" }
+  - id: school
+    title: "Škola a štúdium"
+    items:
+      - key: "kanji:習"
+        text: "習"
+        reading: "shū / nara(u)"
+        meaning: "učiť sa"
+        onyomi: ["シュウ"]
+        kunyomi: ["なら(う)"]
+        examples:
+          - { text: "習う", reading: "narau", meaning: "učiť sa (od niekoho)" }
+          - { text: "練習", reading: "renshū", meaning: "cvičenie, tréning" }
+      - key: "kanji:勉"
+        text: "勉"
+        reading: "ben"
+        meaning: "úsilie"
+        onyomi: ["ベン"]
+        kunyomi: []
+        examples:
+          - { text: "勉強", reading: "benkyō", meaning: "štúdium" }
+      - key: "kanji:教"
+        text: "教"
+        reading: "kyō / oshi(eru)"
+        meaning: "učiť"
+        onyomi: ["キョウ"]
+        kunyomi: ["おし(える)"]
+        examples:
+          - { text: "教える", reading: "oshieru", meaning: "učiť (niekoho)" }
+          - { text: "教室", reading: "kyōshitsu", meaning: "trieda" }
+      - key: "kanji:室"
+        text: "室"
+        reading: "shitsu"
+        meaning: "miestnosť"
+        onyomi: ["シツ"]
+        kunyomi: []
+        examples:
+          - { text: "教室", reading: "kyōshitsu", meaning: "trieda" }
+          - { text: "会議室", reading: "kaigishitsu", meaning: "zasadačka" }
+      - key: "kanji:問"
+        text: "問"
+        reading: "mon / to(u)"
+        meaning: "otázka"
+        onyomi: ["モン"]
+        kunyomi: ["と(う)"]
+        examples:
+          - { text: "質問", reading: "shitsumon", meaning: "otázka" }
+          - { text: "問題", reading: "mondai", meaning: "problém, úloha" }
+      - key: "kanji:題"
+        text: "題"
+        reading: "dai"
+        meaning: "téma, nadpis"
+        onyomi: ["ダイ"]
+        kunyomi: []
+        examples:
+          - { text: "宿題", reading: "shukudai", meaning: "domáca úloha" }
+          - { text: "問題", reading: "mondai", meaning: "problém, úloha" }
+      - key: "kanji:答"
+        text: "答"
+        reading: "tō / kota(eru), kota(e)"
+        meaning: "odpoveď"
+        onyomi: ["トウ"]
+        kunyomi: ["こた(える)", "こた(え)"]
+        examples:
+          - { text: "答え", reading: "kotae", meaning: "odpoveď" }
+          - { text: "答える", reading: "kotaeru", meaning: "odpovedať" }
+      - key: "kanji:研"
+        text: "研"
+        reading: "ken / to(gu)"
+        meaning: "brúsiť; skúmať"
+        onyomi: ["ケン"]
+        kunyomi: ["と(ぐ)"]
+        examples:
+          - { text: "研究", reading: "kenkyū", meaning: "výskum" }
+      - key: "kanji:究"
+        text: "究"
+        reading: "kyū / kiwa(meru)"
+        meaning: "skúmať do hĺbky"
+        onyomi: ["キュウ"]
+        kunyomi: ["きわ(める)"]
+        examples:
+          - { text: "研究", reading: "kenkyū", meaning: "výskum" }
+      - key: "kanji:英"
+        text: "英"
+        reading: "ei"
+        meaning: "vynikajúci; Anglicko"
+        onyomi: ["エイ"]
+        kunyomi: []
+        examples:
+          - { text: "英語", reading: "eigo", meaning: "angličtina" }
+  - id: verbs
+    title: "Slovesá"
+    note: "Kanji tvorí kmeň slovesa, koncovka je hiraganou: 帰る, 帰ります."
+    items:
+      - key: "kanji:起"
+        text: "起"
+        reading: "ki / o(kiru), o(kosu)"
+        meaning: "vstať; zobudiť"
+        onyomi: ["キ"]
+        kunyomi: ["お(きる)", "お(こす)"]
+        examples:
+          - { text: "起きる", reading: "okiru", meaning: "vstať" }
+      - key: "kanji:帰"
+        text: "帰"
+        reading: "ki / kae(ru)"
+        meaning: "vrátiť sa"
+        onyomi: ["キ"]
+        kunyomi: ["かえ(る)"]
+        examples:
+          - { text: "帰る", reading: "kaeru", meaning: "vrátiť sa (domov)" }
+          - { text: "帰国", reading: "kikoku", meaning: "návrat do vlasti" }
+      - key: "kanji:待"
+        text: "待"
+        reading: "tai / ma(tsu)"
+        meaning: "čakať"
+        onyomi: ["タイ"]
+        kunyomi: ["ま(つ)"]
+        examples:
+          - { text: "待つ", reading: "matsu", meaning: "čakať" }
+          - { text: "招待", reading: "shōtai", meaning: "pozvanie" }
+      - key: "kanji:持"
+        text: "持"
+        reading: "ji / mo(tsu)"
+        meaning: "držať, mať"
+        onyomi: ["ジ"]
+        kunyomi: ["も(つ)"]
+        examples:
+          - { text: "持つ", reading: "motsu", meaning: "držať, mať pri sebe" }
+          - { text: "気持ち", reading: "kimochi", meaning: "pocit" }
+      - key: "kanji:使"
+        text: "使"
+        reading: "shi / tsuka(u)"
+        meaning: "používať"
+        onyomi: ["シ"]
+        kunyomi: ["つか(う)"]
+        examples:
+          - { text: "使う", reading: "tsukau", meaning: "používať" }
+          - { text: "大使館", reading: "taishikan", meaning: "veľvyslanectvo" }
+      - key: "kanji:作"
+        text: "作"
+        reading: "saku, sa / tsuku(ru)"
+        meaning: "robiť, tvoriť"
+        onyomi: ["サク", "サ"]
+        kunyomi: ["つく(る)"]
+        examples:
+          - { text: "作る", reading: "tsukuru", meaning: "robiť, variť" }
+          - { text: "作文", reading: "sakubun", meaning: "sloh" }
+      - key: "kanji:開"
+        text: "開"
+        reading: "kai / a(keru), hira(ku)"
+        meaning: "otvoriť"
+        onyomi: ["カイ"]
+        kunyomi: ["あ(ける)", "ひら(く)"]
+        examples:
+          - { text: "開ける", reading: "akeru", meaning: "otvoriť" }
+          - { text: "開く", reading: "hiraku", meaning: "otvoriť sa" }
+      - key: "kanji:知"
+        text: "知"
+        reading: "chi / shi(ru)"
+        meaning: "vedieť, poznať"
+        onyomi: ["チ"]
+        kunyomi: ["し(る)"]
+        examples:
+          - { text: "知る", reading: "shiru", meaning: "dozvedieť sa" }
+          - { text: "知識", reading: "chishiki", meaning: "vedomosti" }
+      - key: "kanji:思"
+        text: "思"
+        reading: "shi / omo(u)"
+        meaning: "myslieť"
+        onyomi: ["シ"]
+        kunyomi: ["おも(う)"]
+        examples:
+          - { text: "思う", reading: "omou", meaning: "myslieť si" }
+          - { text: "思い出", reading: "omoide", meaning: "spomienka" }
+      - key: "kanji:住"
+        text: "住"
+        reading: "jū / su(mu)"
+        meaning: "bývať"
+        onyomi: ["ジュウ"]
+        kunyomi: ["す(む)"]
+        examples:
+          - { text: "住む", reading: "sumu", meaning: "bývať" }
+          - { text: "住所", reading: "jūsho", meaning: "adresa" }
+  - id: adjectives
+    title: "Vlastnosti"
+    items:
+      - key: "kanji:早"
+        text: "早"
+        reading: "sō / haya(i)"
+        meaning: "skorý, rýchly"
+        onyomi: ["ソウ"]
+        kunyomi: ["はや(い)"]
+        examples:
+          - { text: "早い", reading: "hayai", meaning: "skorý" }
+          - { text: "早く", reading: "hayaku", meaning: "skoro, rýchlo" }
+      - key: "kanji:近"
+        text: "近"
+        reading: "kin / chika(i)"
+        meaning: "blízky"
+        onyomi: ["キン"]
+        kunyomi: ["ちか(い)"]
+        examples:
+          - { text: "近い", reading: "chikai", meaning: "blízky" }
+          - { text: "近所", reading: "kinjo", meaning: "susedstvo" }
+      - key: "kanji:遠"
+        text: "遠"
+        reading: "en / tō(i)"
+        meaning: "ďaleký"
+        onyomi: ["エン"]
+        kunyomi: ["とお(い)"]
+        examples:
+          - { text: "遠い", reading: "tōi", meaning: "ďaleký" }
+          - { text: "遠足", reading: "ensoku", meaning: "výlet" }
+      - key: "kanji:重"
+        text: "重"
+        reading: "jū, chō / omo(i)"
+        meaning: "ťažký"
+        onyomi: ["ジュウ", "チョウ"]
+        kunyomi: ["おも(い)"]
+        examples:
+          - { text: "重い", reading: "omoi", meaning: "ťažký" }
+          - { text: "体重", reading: "taijū", meaning: "telesná hmotnosť" }
+      - key: "kanji:明"
+        text: "明"
+        reading: "mei, myō / aka(rui), a(keru)"
+        meaning: "svetlý, jasný"
+        onyomi: ["メイ", "ミョウ"]
+        kunyomi: ["あか(るい)", "あ(ける)"]
+        examples:
+          - { text: "明るい", reading: "akarui", meaning: "svetlý; veselý" }
+          - { text: "説明", reading: "setsumei", meaning: "vysvetlenie" }
+      - key: "kanji:広"
+        text: "広"
+        reading: "kō / hiro(i)"
+        meaning: "priestranný"
+        onyomi: ["コウ"]
+        kunyomi: ["ひろ(い)"]
+        examples:
+          - { text: "広い", reading: "hiroi", meaning: "priestranný" }
+          - { text: "広島", reading: "hiroshima", meaning: "Hirošima" }
+      - key: "kanji:短"
+        text: "短"
+        reading: "tan / mijika(i)"
+        meaning: "krátky"
+        onyomi: ["タン"]
+        kunyomi: ["みじか(い)"]
+        examples:
+          - { text: "短い", reading: "mijikai", meaning: "krátky" }
+      - key: "kanji:悪"
+        text: "悪"
+        reading: "aku / waru(i)"
+        meaning: "zlý"
+        onyomi: ["アク"]
+        kunyomi: ["わる(い)"]
+        examples:
+          - { text: "悪い", reading: "warui", meaning: "zlý" }
+      - key: "kanji:強"
+        text: "強"
+        reading: "kyō / tsuyo(i)"
+        meaning: "silný"
+        onyomi: ["キョウ"]
+        kunyomi: ["つよ(い)"]
+        examples:
+          - { text: "強い", reading: "tsuyoi", meaning: "silný" }
+          - { text: "勉強", reading: "benkyō", meaning: "štúdium" }
+      - key: "kanji:弱"
+        text: "弱"
+        reading: "jaku / yowa(i)"
+        meaning: "slabý"
+        onyomi: ["ジャク"]
+        kunyomi: ["よわ(い)"]
+        examples:
+          - { text: "弱い", reading: "yowai", meaning: "slabý" }
+  - id: food
+    title: "Jedlo"
+    items:
+      - key: "kanji:飯"
+        text: "飯"
+        reading: "han / meshi"
+        meaning: "varená ryža; jedlo"
+        onyomi: ["ハン"]
+        kunyomi: ["めし"]
+        examples:
+          - { text: "ご飯", reading: "gohan", meaning: "ryža; jedlo" }
+          - { text: "朝ご飯", reading: "asagohan", meaning: "raňajky" }
+      - key: "kanji:肉"
+        text: "肉"
+        reading: "niku"
+        meaning: "mäso"
+        onyomi: ["ニク"]
+        kunyomi: []
+        examples:
+          - { text: "肉", reading: "niku", meaning: "mäso" }
+          - { text: "牛肉", reading: "gyūniku", meaning: "hovädzie mäso" }
+      - key: "kanji:茶"
+        text: "茶"
+        reading: "cha, sa"
+        meaning: "čaj"
+        onyomi: ["チャ", "サ"]
+        kunyomi: []
+        examples:
+          - { text: "お茶", reading: "ocha", meaning: "zelený čaj" }
+          - { text: "茶色", reading: "chairo", meaning: "hnedá" }
+      - key: "kanji:料"
+        text: "料"
+        reading: "ryō"
+        meaning: "poplatok; materiál"
+        onyomi: ["リョウ"]
+        kunyomi: []
+        examples:
+          - { text: "料理", reading: "ryōri", meaning: "jedlo; varenie" }
+          - { text: "料金", reading: "ryōkin", meaning: "poplatok" }
+      - key: "kanji:理"
+        text: "理"
+        reading: "ri"
+        meaning: "rozum, logika"
+        onyomi: ["リ"]
+        kunyomi: []
+        examples:
+          - { text: "料理", reading: "ryōri", meaning: "jedlo; varenie" }
+          - { text: "無理", reading: "muri", meaning: "nemožné" }
+      - key: "kanji:味"
+        text: "味"
+        reading: "mi / aji"
+        meaning: "chuť"
+        onyomi: ["ミ"]
+        kunyomi: ["あじ"]
+        examples:
+          - { text: "味", reading: "aji", meaning: "chuť" }
+          - { text: "意味", reading: "imi", meaning: "význam" }
+  - id: work
+    title: "Práca a svet"
+    items:
+      - key: "kanji:仕"
+        text: "仕"
+        reading: "shi, ji / tsuka(eru)"
+        meaning: "slúžiť"
+        onyomi: ["シ", "ジ"]
+        kunyomi: ["つか(える)"]
+        examples:
+          - { text: "仕事", reading: "shigoto", meaning: "práca" }
+      - key: "kanji:事"
+        text: "事"
+        reading: "ji / koto"
+        meaning: "vec, záležitosť"
+        onyomi: ["ジ"]
+        kunyomi: ["こと"]
+        examples:
+          - { text: "仕事", reading: "shigoto", meaning: "práca" }
+          - { text: "食事", reading: "shokuji", meaning: "jedlo, stolovanie" }
+      - key: "kanji:員"
+        text: "員"
+        reading: "in"
+        meaning: "člen, zamestnanec"
+        onyomi: ["イン"]
+        kunyomi: []
+        examples:
+          - { text: "会社員", reading: "kaishain", meaning: "zamestnanec firmy" }
+          - { text: "店員", reading: "ten'in", meaning: "predavač" }
+      - key: "kanji:場"
+        text: "場"
+        reading: "jō / ba"
+        meaning: "miesto"
+        onyomi: ["ジョウ"]
+        kunyomi: ["ば"]
+        examples:
+          - { text: "場所", reading: "basho", meaning: "miesto" }
+          - { text: "会場", reading: "kaijō", meaning: "miesto konania" }
+      - key: "kanji:物"
+        text: "物"
+        reading: "butsu, motsu / mono"
+        meaning: "vec"
+        onyomi: ["ブツ", "モツ"]
+        kunyomi: ["もの"]
+        examples:
+          - { text: "買い物", reading: "kaimono", meaning: "nákupy" }
+          - { text: "動物", reading: "dōbutsu", meaning: "zviera" }
+      - key: "kanji:世"
+        text: "世"
+        reading: "se, sei / yo"
+        meaning: "svet; generácia"
+        onyomi: ["セ", "セイ"]
+        kunyomi: ["よ"]
+        examples:
+          - { text: "世界", reading: "sekai", meaning: "svet" }
+      - key: "kanji:界"
+        text: "界"
+        reading: "kai"
+        meaning: "svet, hranica"
+        onyomi: ["カイ"]
+        kunyomi: []
+        examples:
+          - { text: "世界", reading: "sekai", meaning: "svet" }

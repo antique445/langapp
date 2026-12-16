@@ -1,0 +1,418 @@
+# Slovíčka v kanji, 3. časť: známe slová zapísané kanji N5 a N4 (1. a 2. časť).
+# `text` = zápis s kanji, `kana` = čítanie kanou; `reading` a `meaning` sú prevzaté zo slovíčok.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: kanji-words-3
+title: "Slovíčka v kanji – 3. časť"
+description: "Známe slová v bežnom zápise s kanji N4: práca, štúdium, obchod, cestovanie, voľný čas, slovesá a opis."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "people-work"
+    title: "Ľudia a práca"
+    note: "会社員 = 会社 (firma) + 員 (člen). Podobne 店員 = 店 (obchod) + 員."
+    items:
+      - key: kword:watashi
+        text: "私"
+        kana: "わたし"
+        reading: "watashi"
+        meaning: "ja"
+      - key: kword:jibun
+        text: "自分"
+        kana: "じぶん"
+        reading: "jibun"
+        meaning: "sám, seba"
+      - key: kword:ryoshin
+        text: "両親"
+        kana: "りょうしん"
+        reading: "ryōshin"
+        meaning: "rodičia"
+      - key: kword:isha
+        text: "医者"
+        kana: "いしゃ"
+        reading: "isha"
+        meaning: "lekár"
+      - key: kword:tenin
+        text: "店員"
+        kana: "てんいん"
+        reading: "ten'in"
+        meaning: "predavač(ka)"
+      - key: kword:kaishain
+        text: "会社員"
+        kana: "かいしゃいん"
+        reading: "kaishain"
+        meaning: "zamestnanec firmy"
+      - key: kword:shigoto
+        text: "仕事"
+        kana: "しごと"
+        reading: "shigoto"
+        meaning: "práca"
+      - key: kword:hataraku
+        text: "働く"
+        kana: "はたらく"
+        reading: "hataraku"
+        meaning: "pracovať"
+      - key: kword:kojo
+        text: "工場"
+        kana: "こうじょう"
+        reading: "kōjō"
+        meaning: "továreň"
+      - key: kword:yoji
+        text: "用事"
+        kana: "ようじ"
+        reading: "yōji"
+        meaning: "vybavovačka, povinnosť"
+  - id: "study"
+    title: "Štúdium"
+    items:
+      - key: kword:kanji
+        text: "漢字"
+        kana: "かんじ"
+        reading: "kanji"
+        meaning: "kanji"
+      - key: kword:moji
+        text: "文字"
+        kana: "もじ"
+        reading: "moji"
+        meaning: "písmeno, znak"
+      - key: kword:hatsuon
+        text: "発音"
+        kana: "はつおん"
+        reading: "hatsuon"
+        meaning: "výslovnosť"
+      - key: kword:sakubun
+        text: "作文"
+        kana: "さくぶん"
+        reading: "sakubun"
+        meaning: "sloh, slohová práca"
+      - key: kword:iken
+        text: "意見"
+        kana: "いけん"
+        reading: "iken"
+        meaning: "názor"
+      - key: kword:imi
+        text: "意味"
+        kana: "いみ"
+        reading: "imi"
+        meaning: "význam"
+      - key: kword:setsumei
+        text: "説明"
+        kana: "せつめい"
+        reading: "setsumei"
+        meaning: "vysvetlenie"
+      - key: kword:shitsumon
+        text: "質問"
+        kana: "しつもん"
+        reading: "shitsumon"
+        meaning: "otázka"
+      - key: kword:kotae
+        text: "答え"
+        kana: "こたえ"
+        reading: "kotae"
+        meaning: "odpoveď"
+      - key: kword:shiken
+        text: "試験"
+        kana: "しけん"
+        reading: "shiken"
+        meaning: "skúška, test"
+  - id: "shopping"
+    title: "Obchod a veci"
+    note: "お土産 sa číta おみやげ, hoci jeho kanji majú iné čítania (výnimočné čítanie). 着る a 着物 majú to isté kanji 着 (obliecť)."
+    items:
+      - key: kword:uru
+        text: "売る"
+        kana: "うる"
+        reading: "uru"
+        meaning: "predávať"
+      - key: kword:uriba
+        text: "売り場"
+        kana: "うりば"
+        reading: "uriba"
+        meaning: "oddelenie (v obchode)"
+      - key: kword:shinamono
+        text: "品物"
+        kana: "しなもの"
+        reading: "shinamono"
+        meaning: "tovar"
+      - key: kword:ginko
+        text: "銀行"
+        kana: "ぎんこう"
+        reading: "ginkō"
+        meaning: "banka"
+      - key: kword:tokei
+        text: "時計"
+        kana: "とけい"
+        reading: "tokei"
+        meaning: "hodinky; hodiny"
+      - key: kword:fuku
+        text: "服"
+        kana: "ふく"
+        reading: "fuku"
+        meaning: "oblečenie"
+      - key: kword:yofuku
+        text: "洋服"
+        kana: "ようふく"
+        reading: "yōfuku"
+        meaning: "oblečenie (západné)"
+      - key: kword:kimono
+        text: "着物"
+        kana: "きもの"
+        reading: "kimono"
+        meaning: "kimono"
+      - key: kword:kiru
+        text: "着る"
+        kana: "きる"
+        reading: "kiru"
+        meaning: "obliecť si (vrchný kus)"
+      - key: kword:tegami
+        text: "手紙"
+        kana: "てがみ"
+        reading: "tegami"
+        meaning: "list"
+      - key: kword:kami
+        text: "紙"
+        kana: "かみ"
+        reading: "kami"
+        meaning: "papier"
+      - key: kword:omiyage
+        text: "お土産"
+        kana: "おみやげ"
+        reading: "omiyage"
+        meaning: "suvenír, darček z cesty"
+  - id: "travel"
+    title: "Cestovanie a pohyb"
+    note: "通る (prejsť) a 通う (dochádzať) majú rovnaké kanji 通, líšia sa okurigana."
+    items:
+      - key: kword:ryoko
+        text: "旅行"
+        kana: "りょこう"
+        reading: "ryokō"
+        meaning: "cesta, výlet"
+      - key: kword:ryokosuru
+        text: "旅行する"
+        kana: "りょこうする"
+        reading: "ryokō suru"
+        meaning: "cestovať"
+      - key: kword:chizu
+        text: "地図"
+        kana: "ちず"
+        reading: "chizu"
+        meaning: "mapa"
+      - key: kword:shuppatsusuru
+        text: "出発する"
+        kana: "しゅっぱつする"
+        reading: "shuppatsu suru"
+        meaning: "odísť, vyraziť"
+      - key: kword:tsuku
+        text: "着く"
+        kana: "つく"
+        reading: "tsuku"
+        meaning: "doraziť, prísť"
+      - key: kword:tooru
+        text: "通る"
+        kana: "とおる"
+        reading: "tōru"
+        meaning: "prejsť (popri, cez)"
+      - key: kword:kayou
+        text: "通う"
+        kana: "かよう"
+        reading: "kayou"
+        meaning: "dochádzať (pravidelne)"
+      - key: kword:isogu
+        text: "急ぐ"
+        kana: "いそぐ"
+        reading: "isogu"
+        meaning: "ponáhľať sa"
+      - key: kword:susumu
+        text: "進む"
+        kana: "すすむ"
+        reading: "susumu"
+        meaning: "ísť vpred, napredovať"
+      - key: kword:hakobu
+        text: "運ぶ"
+        kana: "はこぶ"
+        reading: "hakobu"
+        meaning: "niesť, prenášať"
+      - key: kword:untensuru
+        text: "運転する"
+        kana: "うんてんする"
+        reading: "unten suru"
+        meaning: "šoférovať"
+  - id: "free-time"
+    title: "Voľný čas"
+    items:
+      - key: kword:tanoshii
+        text: "楽しい"
+        kana: "たのしい"
+        reading: "tanoshii"
+        meaning: "príjemný, zábavný"
+      - key: kword:uta
+        text: "歌"
+        kana: "うた"
+        reading: "uta"
+        meaning: "pieseň"
+      - key: kword:utau
+        text: "歌う"
+        kana: "うたう"
+        reading: "utau"
+        meaning: "spievať"
+      - key: kword:ongaku
+        text: "音楽"
+        kana: "おんがく"
+        reading: "ongaku"
+        meaning: "hudba"
+      - key: kword:eiga
+        text: "映画"
+        kana: "えいが"
+        reading: "eiga"
+        meaning: "film"
+      - key: kword:shashin
+        text: "写真"
+        kana: "しゃしん"
+        reading: "shashin"
+        meaning: "fotka"
+  - id: "nature"
+    title: "Zvieratá a príroda"
+    items:
+      - key: kword:inu
+        text: "犬"
+        kana: "いぬ"
+        reading: "inu"
+        meaning: "pes"
+      - key: kword:tori
+        text: "鳥"
+        kana: "とり"
+        reading: "tori"
+        meaning: "vták"
+      - key: kword:ushi
+        text: "牛"
+        kana: "うし"
+        reading: "ushi"
+        meaning: "krava"
+      - key: kword:dobutsu
+        text: "動物"
+        kana: "どうぶつ"
+        reading: "dōbutsu"
+        meaning: "zviera"
+      - key: kword:hikari
+        text: "光"
+        kana: "ひかり"
+        reading: "hikari"
+        meaning: "svetlo"
+      - key: kword:kokoro
+        text: "心"
+        kana: "こころ"
+        reading: "kokoro"
+        meaning: "srdce, duša"
+      - key: kword:chikara
+        text: "力"
+        kana: "ちから"
+        reading: "chikara"
+        meaning: "sila"
+  - id: "verbs"
+    title: "Slovesá"
+    note: "始まる (začať sa) × 始める (začať niečo): rovnaké kanji, iné okurigana."
+    items:
+      - key: kword:hajimaru
+        text: "始まる"
+        kana: "はじまる"
+        reading: "hajimaru"
+        meaning: "začať sa"
+      - key: kword:owaru
+        text: "終わる"
+        kana: "おわる"
+        reading: "owaru"
+        meaning: "skončiť sa"
+      - key: kword:hajimeru
+        text: "始める"
+        kana: "はじめる"
+        reading: "hajimeru"
+        meaning: "začať (niečo)"
+      - key: kword:yasumu
+        text: "休む"
+        kana: "やすむ"
+        reading: "yasumu"
+        meaning: "odpočívať; vynechať (školu)"
+      - key: kword:kasu
+        text: "貸す"
+        kana: "かす"
+        reading: "kasu"
+        meaning: "požičať (niekomu)"
+      - key: kword:kariru
+        text: "借りる"
+        kana: "かりる"
+        reading: "kariru"
+        meaning: "požičať si"
+      - key: kword:mitsukeru
+        text: "見つける"
+        kana: "みつける"
+        reading: "mitsukeru"
+        meaning: "nájsť"
+      - key: kword:kangaeru
+        text: "考える"
+        kana: "かんがえる"
+        reading: "kangaeru"
+        meaning: "premýšľať"
+      - key: kword:atsumeru
+        text: "集める"
+        kana: "あつめる"
+        reading: "atsumeru"
+        meaning: "zbierať"
+      - key: kword:tateru
+        text: "建てる"
+        kana: "たてる"
+        reading: "tateru"
+        meaning: "stavať"
+      - key: kword:hiku
+        text: "引く"
+        kana: "ひく"
+        reading: "hiku"
+        meaning: "ťahať (かぜ を ひく = prechladnúť)"
+      - key: kword:kiru-cut
+        text: "切る"
+        kana: "きる"
+        reading: "kiru"
+        meaning: "krájať, strihať"
+      - key: kword:shinu
+        text: "死ぬ"
+        kana: "しぬ"
+        reading: "shinu"
+        meaning: "zomrieť"
+  - id: "describing"
+    title: "Opis a čas"
+    items:
+      - key: kword:hikui
+        text: "低い"
+        kana: "ひくい"
+        reading: "hikui"
+        meaning: "nízky"
+      - key: kword:onaji
+        text: "同じ"
+        kana: "おなじ"
+        reading: "onaji"
+        meaning: "rovnaký"
+      - key: kword:tokubetsu
+        text: "特別"
+        kana: "とくべつ"
+        reading: "tokubetsu"
+        meaning: "zvláštny, výnimočný"
+      - key: kword:tokuni
+        text: "特に"
+        kana: "とくに"
+        reading: "tokuni"
+        meaning: "najmä"
+      - key: kword:tadashii
+        text: "正しい"
+        kana: "ただしい"
+        reading: "tadashii"
+        meaning: "správny"
+      - key: kword:kyonen
+        text: "去年"
+        kana: "きょねん"
+        reading: "kyonen"
+        meaning: "minulý rok"
+      - key: kword:byoki
+        text: "病気"
+        kana: "びょうき"
+        reading: "byōki"
+        meaning: "choroba; chorý"
