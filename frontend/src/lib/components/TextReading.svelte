@@ -8,7 +8,7 @@
 	import { t } from '#lib/i18n.ts';
 	import { loadPronunciation, pronunciation } from '#lib/pronunciation.svelte.ts';
 	import { shuffle } from '#lib/random.ts';
-	import { displayText } from '#lib/text.ts';
+	import { displayText, sentenceTiles } from '#lib/text.ts';
 	import Choice from './Choice.svelte';
 	import PronunciationCheck from './PronunciationCheck.svelte';
 	import SpeakButton from './SpeakButton.svelte';
@@ -20,6 +20,7 @@
 		onfinish
 	}: { group: Group; lang: string; locale: string; onfinish: () => void } = $props();
 
+	let showKana = $state(false);
 	let showReading = $state(false);
 	let showMeaning = $state(false);
 	/** Vety, pri ktorých si používateľ rozbalil preklad. */
@@ -27,6 +28,8 @@
 	let phase = $state<'read' | 'questions'>('read');
 	let answers = $state<(boolean | null)[]>([]);
 
+	/** Texty s kanji majú pri vetách aj zápis kanou. */
+	const hasKana = $derived(group.items.some((item) => item.kana));
 	const fullText = $derived(group.items.map((item) => displayText(item)).join(''));
 	// Možnosti sa zamiešajú raz, aby sa pri prekreslení nepresúvali.
 	const questions = $derived(
@@ -49,6 +52,9 @@
 
 	<div class="toolbar">
 		<SpeakButton text={fullText} {locale} label={t('text.readAll')} />
+		{#if hasKana}
+			<label><input type="checkbox" bind:checked={showKana} /> {t('text.showKana')}</label>
+		{/if}
 		<label><input type="checkbox" bind:checked={showReading} /> {t('text.showReading')}</label>
 		<label><input type="checkbox" bind:checked={showMeaning} /> {t('text.showMeaning')}</label>
 	</div>
@@ -67,6 +73,9 @@
 					>
 						{displayText(item)}
 					</button>
+					{#if showKana && item.kana}
+						<p class="kana" {lang}>{sentenceTiles(item.kana).join('')}</p>
+					{/if}
 					{#if showReading}<p class="reading">{item.reading}</p>{/if}
 					{#if showMeaning || opened[item.key]}<p class="meaning">{item.meaning}</p>{/if}
 				</div>
@@ -194,6 +203,12 @@
 		cursor: pointer;
 		color: inherit;
 		overflow-wrap: anywhere;
+	}
+
+	.kana {
+		margin: 0.1rem 0 0;
+		font-size: 1.1rem;
+		color: #57606a;
 	}
 
 	.reading,
