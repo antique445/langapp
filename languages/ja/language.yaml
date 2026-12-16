@@ -48,3 +48,6 @@ decks:
   - texts/texts-3.yaml
   - vocab/n4-words-4.yaml
   - grammar/n4-grammar-4.yaml
+  - kanji/n4-3.yaml
+  - vocab/kanji-words-4.yaml
+  - texts/texts-4.yaml

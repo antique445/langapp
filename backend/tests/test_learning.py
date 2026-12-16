@@ -188,6 +188,9 @@ def test_second_batch_of_vocabulary_and_grammar():
         "texts-3",
         "n4-words-4",
         "n4-grammar-4",
+        "kanji-n4-3",
+        "kanji-words-4",
+        "texts-4",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -472,3 +475,31 @@ def test_n4_fourth_part():
     assert reading == "nihongo ga hanaseru yō ni narimashita"
     # Každé slovíčko sa dá písať: ťahy má každý znak.
     assert all(item.char_strokes for item in words)
+
+
+def test_kanji_n4_third_part_words_and_texts():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["kanji-n4-3"]
+    items = [item for group in deck.groups for item in group.items]
+    assert len(items) == 71
+    for item in items:
+        assert item.char_strokes and item.examples, item.key
+        assert item.text in item.examples[0].text, item.key
+    known = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1", "kanji-n4-2", "kanji-n4-3")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    words = [item for group in language.decks["kanji-words-4"].groups for item in group.items]
+    assert len(words) == 80
+    for item in words:
+        assert item.kana and item.char_strokes, item.key
+        assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+    texts = language.decks["texts-4"]
+    assert len(texts.groups) == 8
+    for group in texts.groups:
+        assert group.questions
+        for item in group.items:
+            assert item.kana and len(item.text.split()) == len(item.kana.split()), item.key
+            assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
