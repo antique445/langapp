@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from pathlib import Path
+from typing import Literal
 
 import yaml
 from pydantic import BaseModel, Field
@@ -35,6 +36,18 @@ class LanguageInfo(BaseModel):
     speech_locale: str | None = Field(
         default=None, description="Locale pre rozpoznávanie a syntézu reči, napr. 'ja-JP'."
     )
+    word_spacing: bool = Field(
+        default=True,
+        description="Píšu sa slová oddelene medzerami? (japončina nie, vety sú bez medzier)",
+    )
+    writing: Literal["strokes", "typing"] = Field(
+        default="strokes",
+        description="Ako sa píšu slovíčka: ťahmi znakov (japončina) alebo na klávesnici (latinka).",
+    )
+    keyboard: list[str] = Field(
+        default=[], description="Znaky navyše pri písaní na klávesnici, napr. á, ñ, ¿."
+    )
+    order: int = Field(default=100, description="Poradie jazyka na prehľade (menšie = vyššie).")
     decks: list[str] = Field(default=[], exclude=True, description="Cesty k balíčkom obsahu.")
 
 
@@ -67,8 +80,10 @@ class Language:
                             f"{info.code}: kľúč '{item.key}' je vo viacerých balíčkoch"
                         )
                     self.items[item.key] = ItemRef(deck, group, item)
-        for deck in self.decks.values():
-            attach_char_strokes(deck, strokes)
+        # Ťahy sa pripájajú len jazykom, ktoré sa píšu ťahmi; latinka sa píše na klávesnici.
+        if info.writing == "strokes":
+            for deck in self.decks.values():
+                attach_char_strokes(deck, strokes)
 
 
 class LanguageRegistry:
@@ -87,7 +102,10 @@ class LanguageRegistry:
             self._languages[info.code] = Language(info, manifest.parent)
 
     def all(self) -> list[LanguageInfo]:
-        return [language.info for language in self._languages.values()]
+        languages = sorted(
+            self._languages.values(), key=lambda lang: (lang.info.order, lang.info.code)
+        )
+        return [language.info for language in languages]
 
     def get(self, code: str) -> LanguageInfo | None:
         language = self._languages.get(code)
