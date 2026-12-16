@@ -186,6 +186,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n4-listening",
         "kanji-words-3",
         "texts-3",
+        "n4-words-4",
+        "n4-grammar-4",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -451,3 +453,22 @@ def test_kanji_words_and_texts_third_part():
         for item in group.items:
             assert item.kana and len(item.text.split()) == len(item.kana.split()), item.key
             assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+
+
+def test_n4_fourth_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    words = [item for group in language.decks["n4-words-4"].groups for item in group.items]
+    assert len(words) == 96
+    # Rovnaký zápis kanou, iné slovo: kľúč ich rozlišuje.
+    assert language.items["vocab:hashi-bridge"].item.kanji == "橋"
+    assert language.items["vocab:hashi-chopsticks"].item.kanji == "箸"
+    assert language.items["vocab:shinpaisuru"].item.reading == "shinpai suru"
+    grammar = language.decks["n4-grammar-4"]
+    assert len(grammar.groups) == 10
+    assert sum(len(group.items) for group in grammar.groups) == 66
+    for group in grammar.groups:
+        assert group.pattern and group.explanation, group.id
+    reading = language.items["grammar:you-ni-4"].item.reading
+    assert reading == "nihongo ga hanaseru yō ni narimashita"
+    # Každé slovíčko sa dá písať: ťahy má každý znak.
+    assert all(item.char_strokes for item in words)
