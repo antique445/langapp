@@ -1,0 +1,479 @@
+# Slovíčka JLPT N5, 4. časť: rodina, telo, farby, počasie, oblečenie, doma, čas, prídavné mená, slovesá.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n5-more
+title: "Slovíčka N5 – rodina, telo, počasie"
+description: "Rodina, telo, farby, počasie a ročné obdobia, oblečenie, domácnosť, časové výrazy a ďalšie slovesá."
+level: N5
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "family"
+    title: "Rodina"
+    note: "O vlastnej rodine sa hovorí skromne (ちち, はは, あに), o cudzej a pri oslovení zdvorilo (おとうさん, おかあさん, おにいさん)."
+    items:
+      - key: vocab:kazoku
+        text: "かぞく"
+        reading: "kazoku"
+        meaning: "rodina"
+        kanji: "家族"
+      - key: vocab:otosan
+        text: "おとうさん"
+        reading: "otōsan"
+        meaning: "otec (cudzí; oslovenie)"
+        kanji: "お父さん"
+      - key: vocab:okasan
+        text: "おかあさん"
+        reading: "okāsan"
+        meaning: "mama (cudzia; oslovenie)"
+        kanji: "お母さん"
+      - key: vocab:ani
+        text: "あに"
+        reading: "ani"
+        meaning: "(môj) starší brat"
+        kanji: "兄"
+      - key: vocab:ane
+        text: "あね"
+        reading: "ane"
+        meaning: "(moja) staršia sestra"
+        kanji: "姉"
+      - key: vocab:ototo
+        text: "おとうと"
+        reading: "otōto"
+        meaning: "mladší brat"
+        kanji: "弟"
+      - key: vocab:imoto
+        text: "いもうと"
+        reading: "imōto"
+        meaning: "mladšia sestra"
+        kanji: "妹"
+      - key: vocab:kyodai
+        text: "きょうだい"
+        reading: "kyōdai"
+        meaning: "súrodenci"
+        kanji: "兄弟"
+      - key: vocab:oniisan
+        text: "おにいさん"
+        reading: "oniisan"
+        meaning: "starší brat (cudzí; oslovenie)"
+        kanji: "お兄さん"
+      - key: vocab:onesan
+        text: "おねえさん"
+        reading: "onēsan"
+        meaning: "staršia sestra (cudzia; oslovenie)"
+        kanji: "お姉さん"
+  - id: "body"
+    title: "Telo"
+    items:
+      - key: vocab:karada
+        text: "からだ"
+        reading: "karada"
+        meaning: "telo"
+        kanji: "体"
+      - key: vocab:atama
+        text: "あたま"
+        reading: "atama"
+        meaning: "hlava"
+        kanji: "頭"
+      - key: vocab:kao
+        text: "かお"
+        reading: "kao"
+        meaning: "tvár"
+        kanji: "顔"
+      - key: vocab:me
+        text: "め"
+        reading: "me"
+        meaning: "oko"
+        kanji: "目"
+      - key: vocab:mimi
+        text: "みみ"
+        reading: "mimi"
+        meaning: "ucho"
+        kanji: "耳"
+      - key: vocab:kuchi
+        text: "くち"
+        reading: "kuchi"
+        meaning: "ústa"
+        kanji: "口"
+      - key: vocab:te
+        text: "て"
+        reading: "te"
+        meaning: "ruka"
+        kanji: "手"
+      - key: vocab:ashi
+        text: "あし"
+        reading: "ashi"
+        meaning: "noha"
+        kanji: "足"
+      - key: vocab:onaka
+        text: "おなか"
+        reading: "onaka"
+        meaning: "brucho"
+        kanji: "お腹"
+      - key: vocab:ha
+        text: "は"
+        reading: "ha"
+        meaning: "zub"
+        kanji: "歯"
+  - id: "colors"
+    title: "Farby"
+    note: "Farby na -い sú prídavné mená (あかい くるま). みどり a ちゃいろ sú podstatné mená: みどり の くるま."
+    items:
+      - key: vocab:iro
+        text: "いろ"
+        reading: "iro"
+        meaning: "farba"
+        kanji: "色"
+      - key: vocab:akai
+        text: "あかい"
+        reading: "akai"
+        meaning: "červený"
+        kanji: "赤い"
+      - key: vocab:aoi
+        text: "あおい"
+        reading: "aoi"
+        meaning: "modrý"
+        kanji: "青い"
+      - key: vocab:shiroi
+        text: "しろい"
+        reading: "shiroi"
+        meaning: "biely"
+        kanji: "白い"
+      - key: vocab:kuroi
+        text: "くろい"
+        reading: "kuroi"
+        meaning: "čierny"
+        kanji: "黒い"
+      - key: vocab:kiiroi
+        text: "きいろい"
+        reading: "kiiroi"
+        meaning: "žltý"
+        kanji: "黄色い"
+      - key: vocab:midori
+        text: "みどり"
+        reading: "midori"
+        meaning: "zelená"
+        kanji: "緑"
+      - key: vocab:chairo
+        text: "ちゃいろ"
+        reading: "chairo"
+        meaning: "hnedá"
+        kanji: "茶色"
+      - key: vocab:naniiro
+        text: "なにいろ"
+        reading: "naniiro"
+        meaning: "aká farba"
+        kanji: "何色"
+      - key: vocab:pinku
+        text: "ピンク"
+        reading: "pinku"
+        meaning: "ružová"
+  - id: "weather"
+    title: "Počasie a ročné obdobia"
+    items:
+      - key: vocab:tenki
+        text: "てんき"
+        reading: "tenki"
+        meaning: "počasie"
+        kanji: "天気"
+      - key: vocab:hare
+        text: "はれ"
+        reading: "hare"
+        meaning: "jasno, slnečno"
+        kanji: "晴れ"
+      - key: vocab:kumori
+        text: "くもり"
+        reading: "kumori"
+        meaning: "zamračené"
+        kanji: "曇り"
+      - key: vocab:yuki
+        text: "ゆき"
+        reading: "yuki"
+        meaning: "sneh"
+        kanji: "雪"
+      - key: vocab:kaze
+        text: "かぜ"
+        reading: "kaze"
+        meaning: "vietor"
+        kanji: "風"
+      - key: vocab:haru
+        text: "はる"
+        reading: "haru"
+        meaning: "jar"
+        kanji: "春"
+      - key: vocab:natsu
+        text: "なつ"
+        reading: "natsu"
+        meaning: "leto"
+        kanji: "夏"
+      - key: vocab:aki
+        text: "あき"
+        reading: "aki"
+        meaning: "jeseň"
+        kanji: "秋"
+      - key: vocab:fuyu
+        text: "ふゆ"
+        reading: "fuyu"
+        meaning: "zima (ročné obdobie)"
+        kanji: "冬"
+      - key: vocab:kisetsu
+        text: "きせつ"
+        reading: "kisetsu"
+        meaning: "ročné obdobie"
+        kanji: "季節"
+  - id: "clothes"
+    title: "Oblečenie"
+    note: "Obliecť si vrchný kus = きる, spodný kus a topánky = はく (príde neskôr)."
+    items:
+      - key: vocab:fuku
+        text: "ふく"
+        reading: "fuku"
+        meaning: "oblečenie"
+        kanji: "服"
+      - key: vocab:shatsu
+        text: "シャツ"
+        reading: "shatsu"
+        meaning: "košeľa, tričko"
+      - key: vocab:zubon
+        text: "ズボン"
+        reading: "zubon"
+        meaning: "nohavice"
+      - key: vocab:sukato
+        text: "スカート"
+        reading: "sukāto"
+        meaning: "sukňa"
+      - key: vocab:kutsu
+        text: "くつ"
+        reading: "kutsu"
+        meaning: "topánky"
+        kanji: "靴"
+      - key: vocab:kutsushita
+        text: "くつした"
+        reading: "kutsushita"
+        meaning: "ponožky"
+        kanji: "靴下"
+      - key: vocab:boshi
+        text: "ぼうし"
+        reading: "bōshi"
+        meaning: "čiapka, klobúk"
+        kanji: "帽子"
+      - key: vocab:megane
+        text: "めがね"
+        reading: "megane"
+        meaning: "okuliare"
+        kanji: "眼鏡"
+      - key: vocab:koto
+        text: "コート"
+        reading: "kōto"
+        meaning: "kabát"
+      - key: vocab:kiru
+        text: "きる"
+        reading: "kiru"
+        meaning: "obliecť si (vrchný kus)"
+        kanji: "着る"
+  - id: "home"
+    title: "Doma"
+    items:
+      - key: vocab:daidokoro
+        text: "だいどころ"
+        reading: "daidokoro"
+        meaning: "kuchyňa"
+        kanji: "台所"
+      - key: vocab:furo
+        text: "ふろ"
+        reading: "furo"
+        meaning: "kúpeľ, vaňa"
+        kanji: "風呂"
+      - key: vocab:beddo
+        text: "ベッド"
+        reading: "beddo"
+        meaning: "posteľ"
+      - key: vocab:reizoko
+        text: "れいぞうこ"
+        reading: "reizōko"
+        meaning: "chladnička"
+        kanji: "冷蔵庫"
+      - key: vocab:kagi
+        text: "かぎ"
+        reading: "kagi"
+        meaning: "kľúč"
+        kanji: "鍵"
+      - key: vocab:niwa
+        text: "にわ"
+        reading: "niwa"
+        meaning: "záhrada"
+        kanji: "庭"
+      - key: vocab:kaidan
+        text: "かいだん"
+        reading: "kaidan"
+        meaning: "schody"
+        kanji: "階段"
+      - key: vocab:genkan
+        text: "げんかん"
+        reading: "genkan"
+        meaning: "vchod, predsieň"
+        kanji: "玄関"
+      - key: vocab:denki
+        text: "でんき"
+        reading: "denki"
+        meaning: "svetlo; elektrina"
+        kanji: "電気"
+      - key: vocab:teburu
+        text: "テーブル"
+        reading: "tēburu"
+        meaning: "stôl (jedálenský)"
+  - id: "time-words"
+    title: "Čas: mesiace a roky"
+    items:
+      - key: vocab:sengetsu
+        text: "せんげつ"
+        reading: "sengetsu"
+        meaning: "minulý mesiac"
+        kanji: "先月"
+      - key: vocab:kongetsu
+        text: "こんげつ"
+        reading: "kongetsu"
+        meaning: "tento mesiac"
+        kanji: "今月"
+      - key: vocab:raigetsu
+        text: "らいげつ"
+        reading: "raigetsu"
+        meaning: "budúci mesiac"
+        kanji: "来月"
+      - key: vocab:kyonen
+        text: "きょねん"
+        reading: "kyonen"
+        meaning: "minulý rok"
+        kanji: "去年"
+      - key: vocab:rainen
+        text: "らいねん"
+        reading: "rainen"
+        meaning: "budúci rok"
+        kanji: "来年"
+      - key: vocab:kesa
+        text: "けさ"
+        reading: "kesa"
+        meaning: "dnes ráno"
+        kanji: "今朝"
+      - key: vocab:konban
+        text: "こんばん"
+        reading: "konban"
+        meaning: "dnes večer"
+        kanji: "今晩"
+      - key: vocab:yugata
+        text: "ゆうがた"
+        reading: "yūgata"
+        meaning: "podvečer"
+        kanji: "夕方"
+      - key: vocab:maiasa
+        text: "まいあさ"
+        reading: "maiasa"
+        meaning: "každé ráno"
+        kanji: "毎朝"
+      - key: vocab:maiban
+        text: "まいばん"
+        reading: "maiban"
+        meaning: "každý večer"
+        kanji: "毎晩"
+  - id: "adjectives-2"
+    title: "Prídavné mená a príslovky"
+    items:
+      - key: vocab:nagai
+        text: "ながい"
+        reading: "nagai"
+        meaning: "dlhý"
+        kanji: "長い"
+      - key: vocab:mijikai
+        text: "みじかい"
+        reading: "mijikai"
+        meaning: "krátky"
+        kanji: "短い"
+      - key: vocab:omoi
+        text: "おもい"
+        reading: "omoi"
+        meaning: "ťažký (váhou)"
+        kanji: "重い"
+      - key: vocab:karui
+        text: "かるい"
+        reading: "karui"
+        meaning: "ľahký (váhou)"
+        kanji: "軽い"
+      - key: vocab:akarui
+        text: "あかるい"
+        reading: "akarui"
+        meaning: "svetlý; veselý"
+        kanji: "明るい"
+      - key: vocab:kurai
+        text: "くらい"
+        reading: "kurai"
+        meaning: "tmavý"
+        kanji: "暗い"
+      - key: vocab:hiroi
+        text: "ひろい"
+        reading: "hiroi"
+        meaning: "priestranný, široký"
+        kanji: "広い"
+      - key: vocab:semai
+        text: "せまい"
+        reading: "semai"
+        meaning: "tesný, úzky"
+        kanji: "狭い"
+      - key: vocab:totemo
+        text: "とても"
+        reading: "totemo"
+        meaning: "veľmi"
+      - key: vocab:sukoshi
+        text: "すこし"
+        reading: "sukoshi"
+        meaning: "trochu"
+        kanji: "少し"
+  - id: "verbs-giving"
+    title: "Slovesá: dávať, požičiavať, začať"
+    note: "あげる = dať (niekomu), もらう = dostať (od niekoho), くれる = dať (mne). かす = požičať (niekomu), かりる = požičať si."
+    items:
+      - key: vocab:furu
+        text: "ふる"
+        reading: "furu"
+        meaning: "padať (dážď, sneh)"
+        kanji: "降る"
+      - key: vocab:noboru
+        text: "のぼる"
+        reading: "noboru"
+        meaning: "vystúpiť (na horu)"
+        kanji: "登る"
+      - key: vocab:hajimaru
+        text: "はじまる"
+        reading: "hajimaru"
+        meaning: "začať sa"
+        kanji: "始まる"
+      - key: vocab:owaru
+        text: "おわる"
+        reading: "owaru"
+        meaning: "skončiť sa"
+        kanji: "終わる"
+      - key: vocab:okuru
+        text: "おくる"
+        reading: "okuru"
+        meaning: "poslať"
+        kanji: "送る"
+      - key: vocab:kasu
+        text: "かす"
+        reading: "kasu"
+        meaning: "požičať (niekomu)"
+        kanji: "貸す"
+      - key: vocab:kariru
+        text: "かりる"
+        reading: "kariru"
+        meaning: "požičať si"
+        kanji: "借りる"
+      - key: vocab:ageru
+        text: "あげる"
+        reading: "ageru"
+        meaning: "dať (niekomu)"
+      - key: vocab:morau
+        text: "もらう"
+        reading: "morau"
+        meaning: "dostať"
+      - key: vocab:kureru
+        text: "くれる"
+        reading: "kureru"
+        meaning: "dať (mne)"
