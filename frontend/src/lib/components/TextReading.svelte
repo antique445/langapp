@@ -8,7 +8,7 @@
 	import { t } from '#lib/i18n.ts';
 	import { loadPronunciation, pronunciation } from '#lib/pronunciation.svelte.ts';
 	import { shuffle } from '#lib/random.ts';
-	import { displayText } from '#lib/text.ts';
+	import { displayText, sentenceTiles } from '#lib/text.ts';
 	import Choice from './Choice.svelte';
 	import PronunciationCheck from './PronunciationCheck.svelte';
 	import SpeakButton from './SpeakButton.svelte';
@@ -17,9 +17,21 @@
 		group,
 		lang,
 		locale,
+		spaced = false,
+		questionsDone = false,
 		onfinish
-	}: { group: Group; lang: string; locale: string; onfinish: () => void } = $props();
+	}: {
+		group: Group;
+		lang: string;
+		locale: string;
+		/** Píše jazyk slová oddelene medzerami (latinka)? */
+		spaced?: boolean;
+		/** Otázky už boli zodpovedané (počúvanie): na konci len Dokončiť. */
+		questionsDone?: boolean;
+		onfinish: () => void;
+	} = $props();
 
+	let showKana = $state(false);
 	let showReading = $state(false);
 	let showMeaning = $state(false);
 	/** Vety, pri ktorých si používateľ rozbalil preklad. */
@@ -27,7 +39,13 @@
 	let phase = $state<'read' | 'questions'>('read');
 	let answers = $state<(boolean | null)[]>([]);
 
-	const fullText = $derived(group.items.map((item) => displayText(item)).join(''));
+	/** Texty s kanji majú pri vetách aj zápis kanou. */
+	const hasKana = $derived(group.items.some((item) => item.kana));
+	/** Latinku (výslovnosť) majú len jazyky, ktoré sa nepíšu latinkou. */
+	const hasReading = $derived(group.items.some((item) => item.reading));
+	const fullText = $derived(
+		group.items.map((item) => displayText(item, spaced)).join(spaced ? ' ' : '')
+	);
 	// Možnosti sa zamiešajú raz, aby sa pri prekreslení nepresúvali.
 	const questions = $derived(
 		group.questions.map((question) => ({ ...question, options: shuffle(question.options) }))
@@ -49,7 +67,12 @@
 
 	<div class="toolbar">
 		<SpeakButton text={fullText} {locale} label={t('text.readAll')} />
-		<label><input type="checkbox" bind:checked={showReading} /> {t('text.showReading')}</label>
+		{#if hasKana}
+			<label><input type="checkbox" bind:checked={showKana} /> {t('text.showKana')}</label>
+		{/if}
+		{#if hasReading}
+			<label><input type="checkbox" bind:checked={showReading} /> {t('text.showReading')}</label>
+		{/if}
 		<label><input type="checkbox" bind:checked={showMeaning} /> {t('text.showMeaning')}</label>
 	</div>
 
@@ -65,12 +88,15 @@
 						title={t('text.tapForMeaning')}
 						onclick={() => (opened[item.key] = !opened[item.key])}
 					>
-						{displayText(item)}
+						{displayText(item, spaced)}
 					</button>
+					{#if showKana && item.kana}
+						<p class="kana" {lang}>{sentenceTiles(item.kana).join('')}</p>
+					{/if}
 					{#if showReading}<p class="reading">{item.reading}</p>{/if}
 					{#if showMeaning || opened[item.key]}<p class="meaning">{item.meaning}</p>{/if}
 				</div>
-				<SpeakButton text={displayText(item)} {locale} />
+				<SpeakButton text={displayText(item, spaced)} {locale} />
 			</div>
 		{/each}
 	</article>
@@ -93,7 +119,7 @@
 			<summary>{t('text.speaking')}</summary>
 			{#each group.items as item (item.key)}
 				<div class="speak-line">
-					<span {lang}>{displayText(item)}</span>
+					<span {lang}>{displayText(item, spaced)}</span>
 					<PronunciationCheck language={lang} itemKey={item.key} />
 				</div>
 			{/each}
@@ -101,7 +127,7 @@
 	{/if}
 
 	<nav class="buttons">
-		{#if questions.length}
+		{#if questions.length && !questionsDone}
 			<button type="button" class="primary" onclick={startQuestions}>
 				{t('text.toQuestions')}
 			</button>
@@ -194,6 +220,12 @@
 		cursor: pointer;
 		color: inherit;
 		overflow-wrap: anywhere;
+	}
+
+	.kana {
+		margin: 0.1rem 0 0;
+		font-size: 1.1rem;
+		color: #57606a;
 	}
 
 	.reading,

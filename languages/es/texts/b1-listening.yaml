@@ -1,0 +1,267 @@
+# Počúvanie B1, 1. časť: rozhovory. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí, `note` = rečník. Kľúč položky (key) je trvalý: nemeň ho.
+id: es-b1-listening
+title: "Počúvanie B1 – rozhovory"
+description: "V lekárni, byt na prenájom, plány na víkend, reklamácia mobilu a správy o búrke. Najprv len počúvaš, text uvidíš až po otázkach."
+level: B1
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "pharmacy"
+    title: "V lekárni"
+    note: "Zákazníčka si kupuje liek na kašeľ."
+    glossary:
+      - { text: "el farmacéutico", meaning: "lekárnik" }
+      - { text: "el jarabe", meaning: "sirup" }
+      - { text: "sin receta", meaning: "bez receptu" }
+      - { text: "cada ocho horas", meaning: "každých osem hodín" }
+      - { text: "la cucharada", meaning: "lyžica (množstvo)" }
+      - { text: "conducir", meaning: "šoférovať" }
+      - { text: "da sueño", meaning: "spôsobuje ospalosť" }
+    questions:
+      - question: "Ako dlho kašle?"
+        options: ["tri dni", "týždeň", "od rána", "mesiac"]
+        answer: "tri dni"
+      - question: "Ako často má brať sirup?"
+        options: ["každých osem hodín", "raz denne", "každé dve hodiny", "len večer"]
+        answer: "každých osem hodín"
+      - question: "Prečo nemá šoférovať?"
+        options: ["sirup uspáva", "má horúčku", "nemá auto", "je unavená"]
+        answer: "sirup uspáva"
+      - question: "Kedy má ísť k lekárovi?"
+        options: ["ak sa do piatich dní nebude cítiť lepšie", "hneď", "zajtra", "ak bude mať horúčku"]
+        answer: "ak sa do piatich dní nebude cítiť lepšie"
+    items:
+      - key: "listen-b1:pharmacy-1"
+        text: "Buenas tardes. Tengo mucha tos desde hace tres días."
+        meaning: "Dobrý deň. Už tri dni veľmi kašlem."
+        note: "Zákazníčka"
+      - key: "listen-b1:pharmacy-2"
+        text: "¿Tiene fiebre?"
+        meaning: "Máte horúčku?"
+        note: "Lekárnik"
+      - key: "listen-b1:pharmacy-3"
+        text: "No, pero me duele un poco la garganta."
+        meaning: "Nie, ale trochu ma bolí hrdlo."
+        note: "Zákazníčka"
+      - key: "listen-b1:pharmacy-4"
+        text: "Le puedo dar este jarabe, no necesita receta. Tome una cucharada cada ocho horas."
+        meaning: "Môžem vám dať tento sirup, nepotrebujete naň recept. Berte jednu lyžicu každých osem hodín."
+        note: "Lekárnik"
+      - key: "listen-b1:pharmacy-5"
+        text: "¿Puedo conducir si lo tomo?"
+        meaning: "Môžem šoférovať, keď ho budem brať?"
+        note: "Zákazníčka"
+      - key: "listen-b1:pharmacy-6"
+        text: "Mejor no, porque da sueño. Y si no se siente mejor en cinco días, vaya al médico."
+        meaning: "Radšej nie, lebo uspáva. A ak sa do piatich dní nebudete cítiť lepšie, choďte k lekárovi."
+        note: "Lekárnik"
+  - id: "flat"
+    title: "Byt na prenájom"
+    note: "Tomás volá majiteľke bytu z inzerátu."
+    glossary:
+      - { text: "el anuncio", meaning: "inzerát" }
+      - { text: "todavía está libre", meaning: "je ešte voľný" }
+      - { text: "los gastos", meaning: "poplatky (voda, elektrina…)" }
+      - { text: "incluidos", meaning: "zahrnuté" }
+      - { text: "la fianza", meaning: "kaucia" }
+      - { text: "verlo", meaning: "pozrieť si ho" }
+    questions:
+      - question: "Koľko spální má byt?"
+        options: ["dve", "jednu", "tri", "štyri"]
+        answer: "dve"
+      - question: "Aké je nájomné?"
+        options: ["800 eur aj s poplatkami", "800 eur bez poplatkov", "600 eur", "1 000 eur"]
+        answer: "800 eur aj s poplatkami"
+      - question: "Prečo sa Tomás pýta na výťah?"
+        options: ["býva s ním stará mama", "má veľa vecí", "má bicykel", "je chorý"]
+        answer: "býva s ním stará mama"
+      - question: "Kedy si pôjde byt pozrieť?"
+        options: ["zajtra o šiestej", "dnes večer", "v sobotu ráno", "o týždeň"]
+        answer: "zajtra o šiestej"
+    items:
+      - key: "listen-b1:flat-1"
+        text: "Hola, llamo por el anuncio del piso. ¿Todavía está libre?"
+        meaning: "Dobrý deň, volám kvôli inzerátu na byt. Je ešte voľný?"
+        note: "Tomás"
+      - key: "listen-b1:flat-2"
+        text: "Sí, todavía está libre. Tiene dos dormitorios y un salón grande."
+        meaning: "Áno, je ešte voľný. Má dve spálne a veľkú obývačku."
+        note: "Majiteľka"
+      - key: "listen-b1:flat-3"
+        text: "¿Cuánto es el alquiler?"
+        meaning: "Aké je nájomné?"
+        note: "Tomás"
+      - key: "listen-b1:flat-4"
+        text: "Ochocientos euros al mes, con los gastos incluidos. Hay que pagar también un mes de fianza."
+        meaning: "Osemsto eur mesačne, aj s poplatkami. Treba zaplatiť aj mesačnú kauciu."
+        note: "Majiteľka"
+      - key: "listen-b1:flat-5"
+        text: "¿Tiene ascensor? Es que mi abuela vive conmigo."
+        meaning: "Je tam výťah? Ide o to, že so mnou býva stará mama."
+        note: "Tomás"
+      - key: "listen-b1:flat-6"
+        text: "Sí, y además tiene calefacción nueva. ¿Quiere verlo mañana a las seis?"
+        meaning: "Áno, a okrem toho má nové kúrenie. Chcete si ho pozrieť zajtra o šiestej?"
+        note: "Majiteľka"
+      - key: "listen-b1:flat-7"
+        text: "Perfecto, allí estaré."
+        meaning: "Výborne, budem tam."
+        note: "Tomás"
+  - id: "plans"
+    title: "Plány na víkend"
+    note: "Elena a Javier sa dohadujú, čo budú robiť."
+    glossary:
+      - { text: "¿te apetece…?", meaning: "máš chuť…?" }
+      - { text: "hacer senderismo", meaning: "ísť na túru" }
+      - { text: "el pronóstico", meaning: "predpoveď počasia" }
+      - { text: "en ese caso", meaning: "v tom prípade" }
+      - { text: "la exposición", meaning: "výstava" }
+      - { text: "te recojo", meaning: "vyzdvihnem ťa" }
+    questions:
+      - question: "Čo chce Elena robiť v sobotu?"
+        options: ["ísť na túru", "ísť do kina", "ísť nakupovať", "zostať doma"]
+        answer: "ísť na túru"
+      - question: "Čo hovorí predpoveď?"
+        options: ["bude pršať", "bude slnečno", "bude snežiť", "bude veterno"]
+        answer: "bude pršať"
+      - question: "Kam pôjdu, ak bude pršať?"
+        options: ["do múzea", "do kina", "do reštaurácie", "k Elene"]
+        answer: "do múzea"
+      - question: "O koľkej ho Elena vyzdvihne?"
+        options: ["o desiatej", "o deviatej", "o jedenástej", "o ôsmej"]
+        answer: "o desiatej"
+    items:
+      - key: "listen-b1:plans-1"
+        text: "¿Te apetece hacer senderismo el sábado?"
+        meaning: "Máš chuť ísť v sobotu na túru?"
+        note: "Elena"
+      - key: "listen-b1:plans-2"
+        text: "Me encantaría, pero el pronóstico dice que va a llover."
+        meaning: "Veľmi rád, ale predpoveď hovorí, že bude pršať."
+        note: "Javier"
+      - key: "listen-b1:plans-3"
+        text: "Bueno, si hace buen tiempo, iremos a la montaña. Si llueve, podemos ir al museo."
+        meaning: "Dobre, ak bude pekne, pôjdeme do hôr. Ak bude pršať, môžeme ísť do múzea."
+        note: "Elena"
+      - key: "listen-b1:plans-4"
+        text: "Vale. Hay una exposición de fotografía que quiero ver."
+        meaning: "Dobre. Je tam výstava fotografií, ktorú chcem vidieť."
+        note: "Javier"
+      - key: "listen-b1:plans-5"
+        text: "Perfecto. Te recojo a las diez en tu casa."
+        meaning: "Výborne. Vyzdvihnem ťa o desiatej u teba doma."
+        note: "Elena"
+      - key: "listen-b1:plans-6"
+        text: "Genial. Ojalá haga sol."
+        meaning: "Super. Kiežby svietilo slnko."
+        note: "Javier"
+  - id: "phone"
+    title: "Reklamácia mobilu"
+    note: "Zákazník vracia v obchode mobil, ktorý nefunguje."
+    glossary:
+      - { text: "hace una semana", meaning: "pred týždňom" }
+      - { text: "se apaga", meaning: "vypína sa" }
+      - { text: "el tique", meaning: "pokladničný blok" }
+      - { text: "la garantía", meaning: "záruka" }
+      - { text: "cambiárselo", meaning: "vymeniť vám ho" }
+      - { text: "el mismo modelo", meaning: "rovnaký model" }
+      - { text: "prefiero", meaning: "radšej chcem" }
+      - { text: "no dura nada", meaning: "nevydrží vôbec nič" }
+    questions:
+      - question: "Kedy kúpil mobil?"
+        options: ["pred týždňom", "včera", "pred mesiacom", "pred rokom"]
+        answer: "pred týždňom"
+      - question: "Aký má mobil problém?"
+        options: ["batéria vydrží veľmi krátko", "nejde obrazovka", "nejde zvuk", "je pomalý"]
+        answer: "batéria vydrží veľmi krátko"
+      - question: "Čo si zákazník vyberie?"
+        options: ["vrátenie peňazí", "nový model", "opravu", "iný mobil"]
+        answer: "vrátenie peňazí"
+    items:
+      - key: "listen-b1:phone-1"
+        text: "Hola. Compré este móvil hace una semana y no funciona bien."
+        meaning: "Dobrý deň. Pred týždňom som si kúpil tento mobil a nefunguje dobre."
+        note: "Zákazník"
+      - key: "listen-b1:phone-2"
+        text: "¿Qué problema tiene?"
+        meaning: "Aký má problém?"
+        note: "Predavačka"
+      - key: "listen-b1:phone-3"
+        text: "La batería no dura nada. La cargo por la noche y a mediodía se apaga."
+        meaning: "Batéria nevydrží vôbec nič. Nabíjam ho v noci a na obed sa vypne."
+        note: "Zákazník"
+      - key: "listen-b1:phone-4"
+        text: "¿Tiene el tique? Todavía está en garantía."
+        meaning: "Máte blok? Ešte je v záruke."
+        note: "Predavačka"
+      - key: "listen-b1:phone-5"
+        text: "Sí, aquí lo tiene."
+        meaning: "Áno, tu je."
+        note: "Zákazník"
+      - key: "listen-b1:phone-6"
+        text: "Puedo cambiárselo por el mismo modelo o devolverle el dinero."
+        meaning: "Môžem vám ho vymeniť za rovnaký model alebo vám vrátiť peniaze."
+        note: "Predavačka"
+      - key: "listen-b1:phone-7"
+        text: "Prefiero que me devuelva el dinero, gracias."
+        meaning: "Radšej mi vráťte peniaze, ďakujem."
+        note: "Zákazník"
+  - id: "news"
+    title: "Videl si správy?"
+    note: "Dvaja susedia hovoria o búrke."
+    glossary:
+      - { text: "¿has visto…?", meaning: "videl si…?" }
+      - { text: "la tormenta", meaning: "búrka" }
+      - { text: "cortado", meaning: "uzavretý" }
+      - { text: "la carretera", meaning: "cesta (mimo mesta)" }
+      - { text: "los bomberos", meaning: "hasiči" }
+      - { text: "menos mal", meaning: "ešte šťastie" }
+      - { text: "herido", meaning: "zranený" }
+      - { text: "ten cuidado", meaning: "daj si pozor" }
+      - { text: "anoche", meaning: "včera v noci" }
+      - { text: "hubo", meaning: "bola (od hay)" }
+      - { text: "se cayeron", meaning: "popadali" }
+    questions:
+      - question: "Čo sa stalo v noci?"
+        options: ["silná búrka", "zemetrasenie", "požiar", "povodeň"]
+        answer: "silná búrka"
+      - question: "Je niekto zranený?"
+        options: ["nie", "áno, jeden človek", "áno, veľa ľudí", "nevedno"]
+        answer: "nie"
+      - question: "Čo je s cestou do dediny?"
+        options: ["je uzavretá", "je opravená", "je nová", "je voľná"]
+        answer: "je uzavretá"
+      - question: "Čo mu Rosa radí?"
+        options: ["pred odchodom si pozrieť správy", "nejsť tam", "zavolať hasičom", "ísť vlakom"]
+        answer: "pred odchodom si pozrieť správy"
+    items:
+      - key: "listen-b1:news-1"
+        text: "¿Has visto las noticias esta mañana?"
+        meaning: "Videl si dnes ráno správy?"
+        note: "Rosa"
+      - key: "listen-b1:news-2"
+        text: "No, ¿qué ha pasado?"
+        meaning: "Nie, čo sa stalo?"
+        note: "Andrés"
+      - key: "listen-b1:news-3"
+        text: "Anoche hubo una tormenta muy fuerte en el norte. Se cayeron muchos árboles."
+        meaning: "V noci bola na severe veľmi silná búrka. Popadalo veľa stromov."
+        note: "Rosa"
+      - key: "listen-b1:news-4"
+        text: "¡Qué horror! ¿Hay alguien herido?"
+        meaning: "To je hrôza! Je niekto zranený?"
+        note: "Andrés"
+      - key: "listen-b1:news-5"
+        text: "Menos mal que no. Pero la carretera del pueblo está cortada y los bomberos están trabajando."
+        meaning: "Ešte šťastie, že nie. Ale cesta do dediny je uzavretá a hasiči pracujú."
+        note: "Rosa"
+      - key: "listen-b1:news-6"
+        text: "Mañana tengo que ir allí por trabajo."
+        meaning: "Zajtra tam musím ísť pracovne."
+        note: "Andrés"
+      - key: "listen-b1:news-7"
+        text: "Pues ten cuidado y mira las noticias antes de salir."
+        meaning: "Tak si daj pozor a pred odchodom si pozri správy."
+        note: "Rosa"
