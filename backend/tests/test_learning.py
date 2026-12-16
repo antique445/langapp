@@ -179,6 +179,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "texts-2",
         "n4-words-2",
         "n4-grammar-2",
+        "kanji-n4-2",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -352,3 +353,24 @@ def test_n4_second_part():
     item = language.items["grammar:tara-1"].item
     assert item.text.split() == ["あめ", "が", "ふったら、", "うち", "に", "います"]
     assert item.reading == "ame ga futtara, uchi ni imasu"
+
+
+def test_kanji_n4_second_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["kanji-n4-2"]
+    items = [item for group in deck.groups for item in group.items]
+    assert len(items) == 70 and deck.level == "N4"
+    earlier = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    for item in items:
+        # Žiadne kanji sa neopakuje z predchádzajúcich balíčkov.
+        assert item.text not in earlier, item.key
+        assert item.meaning and item.strokes, item.key
+        assert item.examples and item.text in item.examples[0].text, item.key
+    # Koncové ッ v čítaní (ガッ) sa v latinke píše ako t.
+    au = language.items["kanji:合"].item
+    assert au.onyomi == ["ゴウ", "ガッ"] and au.reading == "gō, gat / a(u)"
