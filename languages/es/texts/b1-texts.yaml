@@ -1,0 +1,249 @@
+# Čítanie B1, 1. časť: rozprávanie v minulosti, list, text o prírode a rady (konjunktív, kondicionál).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: es-b1-texts
+title: "Čítanie B1"
+description: "Sťahovanie do nového bytu, búrka v horách, list kamarátke, triedenie odpadu a rada pri nespavosti."
+level: B1
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "moving"
+    title: "Nový byt"
+    note: "Text o sťahovaní (indefinido, imperfecto, bývanie)."
+    glossary:
+      - { text: "me mudé", meaning: "presťahoval som sa (od mudarse)" }
+      - { text: "Valencia", meaning: "Valencia (mesto)" }
+      - { text: "la tercera planta", meaning: "tretie poschodie" }
+      - { text: "las cajas", meaning: "škatule" }
+      - { text: "subir", meaning: "vyniesť hore; ísť hore" }
+      - { text: "funcionaba", meaning: "fungoval" }
+      - { text: "ruidoso", meaning: "hlučný" }
+      - { text: "estoy encantado", meaning: "som nadšený" }
+      - { text: "la mudanza", meaning: "sťahovanie" }
+      - { text: "antiguo", meaning: "starý, starobylý" }
+      - { text: "juntos", meaning: "spolu" }
+    questions:
+      - question: "Kde je nový byt?"
+        options: ["v centre Valencie", "na okraji Madridu", "pri mori", "na dedine"]
+        answer: "v centre Valencie"
+      - question: "Prečo museli niesť škatule pešo?"
+        options: ["nefungoval výťah", "budova nemá výťah", "výťah bol malý", "chceli si zacvičiť"]
+        answer: "nefungoval výťah"
+      - question: "Kto mu pomohol?"
+        options: ["susedia", "majiteľ", "rodičia", "kolegovia"]
+        answer: "susedia"
+      - question: "Na ako dlho je zmluva?"
+        options: ["na dva roky", "na rok", "na šesť mesiacov", "na päť rokov"]
+        answer: "na dva roky"
+    items:
+      - key: "text-b1:moving-1"
+        text: "El mes pasado me mudé a un piso nuevo en el centro de Valencia."
+        meaning: "Minulý mesiac som sa presťahoval do nového bytu v centre Valencie."
+      - key: "text-b1:moving-2"
+        text: "Antes vivía en un barrio muy ruidoso y el alquiler era carísimo."
+        meaning: "Predtým som býval vo veľmi hlučnej štvrti a nájomné bolo strašne drahé."
+      - key: "text-b1:moving-3"
+        text: "El piso nuevo está en la tercera planta de un edificio antiguo."
+        meaning: "Nový byt je na treťom poschodí starej budovy."
+      - key: "text-b1:moving-4"
+        text: "El día de la mudanza el ascensor no funcionaba, así que tuvimos que subir todas las cajas a pie."
+        meaning: "V deň sťahovania nefungoval výťah, takže sme museli vyniesť všetky škatule pešo."
+      - key: "text-b1:moving-5"
+        text: "Al final, mis vecinos me ayudaron y luego cenamos juntos."
+        meaning: "Nakoniec mi pomohli susedia a potom sme spolu večerali."
+      - key: "text-b1:moving-6"
+        text: "El dueño es muy simpático y el contrato es de dos años."
+        meaning: "Majiteľ je veľmi milý a zmluva je na dva roky."
+      - key: "text-b1:moving-7"
+        text: "Estoy encantado con mi nueva casa."
+        meaning: "Som zo svojho nového domova nadšený."
+  - id: "storm"
+    title: "Deň, na ktorý nezabudnem"
+    note: "Príbeh v minulosti (imperfecto, indefinido, había + príčastie)."
+    glossary:
+      - { text: "no olvidaré", meaning: "nezabudnem" }
+      - { text: "la excursión", meaning: "výlet" }
+      - { text: "el cielo", meaning: "obloha" }
+      - { text: "la tormenta", meaning: "búrka" }
+      - { text: "refugiarse", meaning: "ukryť sa" }
+      - { text: "la cabaña", meaning: "chata" }
+      - { text: "el pastor", meaning: "pastier" }
+      - { text: "empapados", meaning: "premočení" }
+      - { text: "se había ido", meaning: "odišla, prešla" }
+      - { text: "la chaqueta", meaning: "bunda" }
+      - { text: "el arcoíris", meaning: "dúha" }
+      - { text: "la mochila", meaning: "batoh" }
+    questions:
+      - question: "S kým bol na výlete?"
+        options: ["s bratom", "so sestrou", "s otcom", "sám"]
+        answer: "s bratom"
+      - question: "Aké bolo ráno počasie?"
+        options: ["svietilo slnko", "pršalo", "bola hmla", "snežilo"]
+        answer: "svietilo slnko"
+      - question: "Čo im dal pastier?"
+        options: ["horúci čaj a chlieb so syrom", "suché oblečenie", "polievku", "nič"]
+        answer: "horúci čaj a chlieb so syrom"
+      - question: "Čo si odvtedy vždy berie?"
+        options: ["bundu", "dáždnik", "mapu", "mobil"]
+        answer: "bundu"
+    items:
+      - key: "text-b1:storm-1"
+        text: "Hace dos años hice una excursión a la montaña con mi hermano."
+        meaning: "Pred dvoma rokmi som bol s bratom na výlete v horách."
+      - key: "text-b1:storm-2"
+        text: "Por la mañana hacía sol y el cielo estaba completamente azul."
+        meaning: "Ráno svietilo slnko a obloha bola úplne modrá."
+      - key: "text-b1:storm-3"
+        text: "Mientras subíamos, de repente empezó una tormenta terrible."
+        meaning: "Kým sme stúpali hore, zrazu sa začala strašná búrka."
+      - key: "text-b1:storm-4"
+        text: "No habíamos traído chaquetas, así que llegamos empapados a una pequeña cabaña."
+        meaning: "Nevzali sme si bundy, takže sme do malej chaty dorazili premočení."
+      - key: "text-b1:storm-5"
+        text: "Allí vivía un pastor que nos dio té caliente y pan con queso."
+        meaning: "Býval tam pastier, ktorý nám dal horúci čaj a chlieb so syrom."
+      - key: "text-b1:storm-6"
+        text: "Cuando salimos, la tormenta ya se había ido y vimos un arcoíris enorme."
+        meaning: "Keď sme vyšli von, búrka už prešla a videli sme obrovskú dúhu."
+      - key: "text-b1:storm-7"
+        text: "Desde ese día siempre llevo una chaqueta en la mochila."
+        meaning: "Odvtedy mám v batohu vždy bundu."
+  - id: "letter"
+    title: "List kamarátke"
+    note: "E-mail kamarátke (konjunktív po espero que, ojalá, quiero que)."
+    glossary:
+      - { text: "querida", meaning: "milá (oslovenie v liste)" }
+      - { text: "hace mucho que", meaning: "už dávno" }
+      - { text: "he conseguido", meaning: "podarilo sa mi získať" }
+      - { text: "Sevilla", meaning: "Sevilla (mesto)" }
+      - { text: "vengas", meaning: "prídeš (konjunktív od venir)" }
+      - { text: "la habitación de invitados", meaning: "izba pre hostí" }
+      - { text: "un abrazo", meaning: "objímam (na konci listu)" }
+      - { text: "enseñar", meaning: "ukázať; učiť" }
+      - { text: "marzo", meaning: "marec" }
+    questions:
+      - question: "Akú novinu má Carmen?"
+        options: ["má novú prácu v Seville", "vydáva sa", "čaká dieťa", "kúpila si auto"]
+        answer: "má novú prácu v Seville"
+      - question: "Kedy začína?"
+        options: ["v marci", "v máji", "na jar budúci rok", "zajtra"]
+        answer: "v marci"
+      - question: "Kde je jej nový byt?"
+        options: ["pri rieke", "pri mori", "v centre", "pri stanici"]
+        answer: "pri rieke"
+      - question: "Čo chce, aby Lucía urobila?"
+        options: ["prišla ju na jar navštíviť", "jej pomohla so sťahovaním", "jej zavolala", "jej poslala list"]
+        answer: "prišla ju na jar navštíviť"
+    items:
+      - key: "text-b1:letter-1"
+        text: "Querida Lucía:"
+        meaning: "Milá Lucía,"
+      - key: "text-b1:letter-2"
+        text: "¿Qué tal estás? Hace mucho que no hablamos y espero que estés bien."
+        meaning: "Ako sa máš? Už dlho sme sa nerozprávali a dúfam, že sa máš dobre."
+      - key: "text-b1:letter-3"
+        text: "Tengo una gran noticia: he conseguido un trabajo nuevo en Sevilla."
+        meaning: "Mám veľkú novinu: získala som novú prácu v Seville."
+      - key: "text-b1:letter-4"
+        text: "Empiezo en marzo y ya he alquilado un piso cerca del río."
+        meaning: "Začínam v marci a už som si prenajala byt pri rieke."
+      - key: "text-b1:letter-5"
+        text: "Quiero que vengas a visitarme en primavera, porque tengo una habitación de invitados."
+        meaning: "Chcem, aby si ma na jar prišla navštíviť, pretože mám izbu pre hostí."
+      - key: "text-b1:letter-6"
+        text: "Ojalá puedas venir, así te enseño la ciudad."
+        meaning: "Kiežby si mohla prísť, ukážem ti mesto."
+      - key: "text-b1:letter-7"
+        text: "Un abrazo muy fuerte, Carmen"
+        meaning: "Silno ťa objímam, Carmen"
+  - id: "recycling"
+    title: "Triedime odpad"
+    note: "Text o životnom prostredí (neosobné se, es importante que)."
+    glossary:
+      - { text: "separar", meaning: "triediť, oddeľovať" }
+      - { text: "los contenedores", meaning: "kontajnery" }
+      - { text: "el amarillo", meaning: "žltý (kontajner)" }
+      - { text: "el plástico", meaning: "plast" }
+      - { text: "el papel", meaning: "papier" }
+      - { text: "el vidrio", meaning: "sklo" }
+      - { text: "los restos", meaning: "zvyšky" }
+      - { text: "cada vez más", meaning: "čoraz viac" }
+      - { text: "su propia bolsa", meaning: "vlastná taška" }
+    questions:
+      - question: "Kam ide plast?"
+        options: ["do žltého kontajnera", "do modrého", "do zeleného", "do hnedého"]
+        answer: "do žltého kontajnera"
+      - question: "Kam idú zvyšky jedla?"
+        options: ["do hnedého", "do žltého", "do modrého", "do zeleného"]
+        answer: "do hnedého"
+      - question: "Čo je stále problém vo veľkých mestách?"
+        options: ["znečistenie", "hluk", "doprava", "ceny"]
+        answer: "znečistenie"
+    items:
+      - key: "text-b1:recycling-1"
+        text: "En España se recicla cada vez más."
+        meaning: "V Španielsku sa recykluje čoraz viac."
+      - key: "text-b1:recycling-2"
+        text: "En la calle hay contenedores de diferentes colores para separar la basura."
+        meaning: "Na ulici sú kontajnery rôznych farieb na triedenie odpadu."
+      - key: "text-b1:recycling-3"
+        text: "El plástico va al contenedor amarillo, el papel al azul y el vidrio al verde."
+        meaning: "Plast ide do žltého kontajnera, papier do modrého a sklo do zeleného."
+      - key: "text-b1:recycling-4"
+        text: "Los restos de comida van al marrón."
+        meaning: "Zvyšky jedla idú do hnedého."
+      - key: "text-b1:recycling-5"
+        text: "Mucha gente lleva su propia bolsa al supermercado."
+        meaning: "Veľa ľudí si nosí do supermarketu vlastnú tašku."
+      - key: "text-b1:recycling-6"
+        text: "Sin embargo, la contaminación sigue siendo un problema en las grandes ciudades."
+        meaning: "Napriek tomu je znečistenie vo veľkých mestách stále problém."
+      - key: "text-b1:recycling-7"
+        text: "Es importante que todos cuidemos el medio ambiente."
+        meaning: "Je dôležité, aby sme sa všetci starali o životné prostredie."
+  - id: "advice"
+    title: "Neviem spať"
+    note: "List do poradne a odpoveď (kondicionál, te aconsejo que + konjunktív)."
+    glossary:
+      - { text: "el insomnio", meaning: "nespavosť" }
+      - { text: "doy vueltas en la cama", meaning: "prevaľujem sa v posteli" }
+      - { text: "la cafeína", meaning: "kofeín" }
+      - { text: "la luz azul", meaning: "modré svetlo" }
+      - { text: "relajarse", meaning: "uvoľniť sa" }
+      - { text: "a la misma hora", meaning: "v rovnakom čase" }
+      - { text: "tampoco", meaning: "ani, tiež nie" }
+    questions:
+      - question: "Aký má problém?"
+        options: ["nemôže spať", "bolí ju chrbát", "nemá prácu", "je stále hladná"]
+        answer: "nemôže spať"
+      - question: "Čo jej radia nepiť poobede?"
+        options: ["kávu", "alkohol", "čaj", "džús"]
+        answer: "kávu"
+      - question: "Prečo nemá pozerať do mobilu v posteli?"
+        options: ["kvôli modrému svetlu", "lebo je to drahé", "kvôli hluku", "lebo sa mobil vybije"]
+        answer: "kvôli modrému svetlu"
+      - question: "Čo má urobiť, ak problém pretrvá?"
+        options: ["ísť k lekárovi", "presťahovať sa", "zmeniť prácu", "nič"]
+        answer: "ísť k lekárovi"
+    items:
+      - key: "text-b1:advice-1"
+        text: "Desde hace un mes no puedo dormir bien."
+        meaning: "Už mesiac nemôžem dobre spať."
+      - key: "text-b1:advice-2"
+        text: "Me acuesto a las once, pero doy vueltas en la cama hasta las tres."
+        meaning: "Ležím od jedenástej, ale do tretej sa prevaľujem v posteli."
+      - key: "text-b1:advice-3"
+        text: "Por la mañana estoy muy cansada y no puedo trabajar. ¿Qué puedo hacer?"
+        meaning: "Ráno som veľmi unavená a nemôžem pracovať. Čo môžem robiť?"
+      - key: "text-b1:advice-4"
+        text: "Respuesta: Primero, te aconsejo que no tomes café por la tarde."
+        meaning: "Odpoveď: Najprv ti radím, aby si poobede nepila kávu."
+      - key: "text-b1:advice-5"
+        text: "Tampoco es bueno que mires el móvil en la cama, por la luz azul de la pantalla."
+        meaning: "Nie je dobré ani pozerať v posteli do mobilu, kvôli modrému svetlu z obrazovky."
+      - key: "text-b1:advice-6"
+        text: "Yo en tu lugar, intentaría acostarme siempre a la misma hora."
+        meaning: "Ja na tvojom mieste by som skúsila chodiť spať vždy v rovnakom čase."
+      - key: "text-b1:advice-7"
+        text: "Si el problema sigue, es mejor que vayas al médico."
+        meaning: "Ak problém pretrvá, bude lepšie, keď pôjdeš k lekárovi."

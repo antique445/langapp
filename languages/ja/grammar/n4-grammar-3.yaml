@@ -1,0 +1,238 @@
+# Gramatika smer N4, 3. časť: potenciálny tvar, vôľový tvar, ～つもり, ～そう, ～かもしれません, ～て しまう, ～て おく, ～なければ なりません.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-grammar-3
+title: "Gramatika N4 – 3. časť"
+description: "Viem/môžem (potenciál), poďme (～よう), plány (～つもり), vyzerá (～そう), možno (～かもしれません), ～て しまう, ～て おく a musieť (～なければ なりません)."
+level: N4
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "potential"
+    title: "Viem, môžem: potenciálny tvar"
+    pattern: "～える / ～られる (môcť, vedieť)"
+    explanation: "Potenciálny tvar vyjadruje, že niečo vieme alebo môžeme urobiť. Je kratší ako ～こと が できます.\n\n• Slovesá na -u: koncové -u → -eru: よむ → よめる, はなす → はなせる, とる → とれる.\n• Slovesá na -iru/-eru: る → られる: たべる → たべられる, きる → きられる.\n• Nepravidelné: する → できる, くる → こられる.\n\nPredmet sa často označuje が namiesto を: かんじ が よめます. Potenciálne tvary sa časujú ako slovesá na -eru: よめます, よめません.\n\nひとり で = sám, bez pomoci."
+    items:
+      - key: grammar:potential-1
+        text: "わたし は かんじ が すこし よめます"
+        reading: "watashi wa kanji ga sukoshi yomemasu"
+        meaning: "Viem prečítať zopár kanji."
+      - key: grammar:potential-2
+        text: "たなかさん は えいご が はなせます"
+        reading: "Tanaka-san wa eigo ga hanasemasu"
+        meaning: "Tanaka vie po anglicky."
+      - key: grammar:potential-3
+        text: "ここ では しゃしん が とれます"
+        reading: "koko de wa shashin ga toremasu"
+        meaning: "Tu sa dá fotiť."
+      - key: grammar:potential-4
+        text: "あした は こられます か"
+        reading: "ashita wa koraremasu ka"
+        meaning: "Môžete prísť zajtra?"
+      - key: grammar:potential-5
+        text: "さかな は たべられません"
+        reading: "sakana wa taberaremasen"
+        meaning: "Ryby nemôžem jesť."
+      - key: grammar:potential-6
+        text: "ひとり で きもの が きられません"
+        reading: "hitori de kimono ga kiraremasen"
+        meaning: "Kimono si sám (sama) neoblečiem."
+      - key: grammar:potential-7
+        text: "にほんご で せつめい が できます"
+        reading: "nihongo de setsumei ga dekimasu"
+        meaning: "Viem to vysvetliť po japonsky."
+  - id: "volitional"
+    title: "Poďme: vôľový tvar ～よう"
+    pattern: "～よう / ～おう (poďme; mám v úmysle)"
+    explanation: "Vôľový tvar je neformálna podoba ～ましょう: いこう = poďme.\n\n• Slovesá na -u: -u → -ō: いく → いこう, のむ → のもう, かえる → かえろう, かう → かおう.\n• Slovesá na -iru/-eru: る → よう: たべる → たべよう, みる → みよう.\n• Nepravidelné: する → しよう, くる → こよう.\n\n～よう と おもって います = rozmýšľam, že…, mám v úmysle: らいねん にほん に いこう と おもって います."
+    items:
+      - key: grammar:volitional-1
+        text: "いっしょ に かえろう"
+        reading: "issho ni kaerō"
+        meaning: "Poďme spolu domov."
+      - key: grammar:volitional-2
+        text: "すこし やすもう"
+        reading: "sukoshi yasumō"
+        meaning: "Trochu si oddýchnime."
+      - key: grammar:volitional-3
+        text: "えき まで あるこう"
+        reading: "eki made arukō"
+        meaning: "Poďme na stanicu pešo."
+      - key: grammar:volitional-4
+        text: "らいねん にほん に いこう と おもって います"
+        reading: "rainen nihon ni ikō to omotte imasu"
+        meaning: "Budúci rok mám v úmysle ísť do Japonska."
+      - key: grammar:volitional-5
+        text: "なつ に うみ で およごう と おもって います"
+        reading: "natsu ni umi de oyogō to omotte imasu"
+        meaning: "V lete chcem plávať v mori."
+      - key: grammar:volitional-6
+        text: "こんばん は うち で りょうり を つくろう と おもって います"
+        reading: "konban wa uchi de ryōri o tsukurō to omotte imasu"
+        meaning: "Dnes večer mám v pláne variť doma."
+      - key: grammar:volitional-7
+        text: "あたらしい くるま を かおう と おもって います"
+        reading: "atarashii kuruma o kaō to omotte imasu"
+        meaning: "Rozmýšľam, že si kúpim nové auto."
+  - id: "tsumori"
+    title: "Plán: ～つもり です"
+    pattern: "(slovník. tvar / ～ない) つもり です"
+    explanation: "～つもり です = mám v pláne, zamýšľam. Pred つもり stojí slovníkový tvar: ひっこす つもり です = plánujem sa presťahovať. Zápor: ～ない つもり です = nemám v pláne.\n\nOproti ～よう と おもって います znie つもり pevnejšie: rozhodnutie už padlo.\n\nどこ に も ～ない = nikam; はやく = skoro (príslovka od はやい)."
+    items:
+      - key: grammar:tsumori-1
+        text: "らいげつ ひっこす つもり です"
+        reading: "raigetsu hikkosu tsumori desu"
+        meaning: "Budúci mesiac sa plánujem presťahovať."
+      - key: grammar:tsumori-2
+        text: "しゅうまつ は どこ に も いかない つもり です"
+        reading: "shūmatsu wa doko ni mo ikanai tsumori desu"
+        meaning: "Cez víkend nikam nechcem ísť."
+      - key: grammar:tsumori-3
+        text: "なつ に りょうしん と りょこうする つもり です"
+        reading: "natsu ni ryōshin to ryokō suru tsumori desu"
+        meaning: "V lete plánujem cestovať s rodičmi."
+      - key: grammar:tsumori-4
+        text: "ことし は かんじ を ぜんぶ おぼえる つもり です"
+        reading: "kotoshi wa kanji o zenbu oboeru tsumori desu"
+        meaning: "Tento rok si chcem zapamätať všetky tieto kanji."
+      - key: grammar:tsumori-5
+        text: "あした は はやく おきる つもり です"
+        reading: "ashita wa hayaku okiru tsumori desu"
+        meaning: "Zajtra plánujem vstať skoro."
+  - id: "sou"
+    title: "Vyzerá: ～そう です"
+    pattern: "(kmeň) そう です (vyzerá, že…)"
+    explanation: "～そう です = vyzerá (podľa toho, čo vidím).\n\n• -い prídavné mená bez -い: おいしい → おいしそう, たかい → たかそう. Výnimka: いい → よさそう.\n• -な prídavné mená: げんき → げんきそう.\n• Slovesá: tvar ～ます bez ます: ふります → ふりそう (vyzerá, že bude pršať).\n\nPred podstatným menom: げんきそう な いぬ. Pred slovesom: たのしそう に あそぶ = veselo sa hrať."
+    items:
+      - key: grammar:sou-1
+        text: "この りんご は おいしそう です"
+        reading: "kono ringo wa oishisō desu"
+        meaning: "Toto jablko vyzerá chutne."
+      - key: grammar:sou-2
+        text: "あめ が ふりそう です"
+        reading: "ame ga furisō desu"
+        meaning: "Vyzerá, že bude pršať."
+      - key: grammar:sou-3
+        text: "たなかさん は いそがしそう です"
+        reading: "Tanaka-san wa isogashisō desu"
+        meaning: "Tanaka vyzerá zaneprázdnený."
+      - key: grammar:sou-4
+        text: "その かばん は たかそう です"
+        reading: "sono kaban wa takasō desu"
+        meaning: "Tá taška vyzerá draho."
+      - key: grammar:sou-5
+        text: "こども が たのしそう に あそんで います"
+        reading: "kodomo ga tanoshisō ni asonde imasu"
+        meaning: "Deti sa veselo hrajú."
+      - key: grammar:sou-6
+        text: "げんきそう な いぬ です"
+        reading: "genkisō na inu desu"
+        meaning: "To je čulý pes."
+  - id: "kamoshirenai"
+    title: "Možno: ～かもしれません"
+    pattern: "(neformálny tvar) かもしれません"
+    explanation: "～かもしれません = možno, môže sa stať. Pred ním stojí neformálny tvar: ふる かもしれません. Pri -な prídavných menách a podstatných menách sa だ vynecháva: びょうき かもしれません.\n\nNeformálne: ～かもしれない. Často sa spája s たぶん (asi)."
+    items:
+      - key: grammar:kamoshirenai-1
+        text: "あした は ゆき が ふる かもしれません"
+        reading: "ashita wa yuki ga furu kamoshiremasen"
+        meaning: "Zajtra možno bude snežiť."
+      - key: grammar:kamoshirenai-2
+        text: "でんしゃ が おくれる かもしれません"
+        reading: "densha ga okureru kamoshiremasen"
+        meaning: "Vlak možno bude meškať."
+      - key: grammar:kamoshirenai-3
+        text: "たなかさん は もう かえった かもしれません"
+        reading: "Tanaka-san wa mō kaetta kamoshiremasen"
+        meaning: "Tanaka už možno odišiel domov."
+      - key: grammar:kamoshirenai-4
+        text: "この こたえ は ただしくない かもしれません"
+        reading: "kono kotae wa tadashikunai kamoshiremasen"
+        meaning: "Táto odpoveď možno nie je správna."
+      - key: grammar:kamoshirenai-5
+        text: "かれ は びょうき かもしれません"
+        reading: "kare wa byōki kamoshiremasen"
+        meaning: "Možno je chorý."
+  - id: "te-shimau"
+    title: "Úplne, nanešťastie: ～て しまう"
+    pattern: "～て しまいます (úplne; nanešťastie)"
+    explanation: "～て しまう má dva významy:\n• dokončenie: ぜんぶ たべて しまいました = všetko som zjedol,\n• ľútosť, niečo nechcené: さいふ を なくして しまいました = (nanešťastie) som stratil peňaženku.\n\nV hovorovej reči sa skracuje: ～て しまった → ～ちゃった, ～で しまった → ～じゃった."
+    items:
+      - key: grammar:te-shimau-1
+        text: "でんしゃ の なか に かばん を わすれて しまいました"
+        reading: "densha no naka ni kaban o wasurete shimaimashita"
+        meaning: "Nechal(a) som tašku vo vlaku."
+      - key: grammar:te-shimau-2
+        text: "さいふ を なくして しまいました"
+        reading: "saifu o nakushite shimaimashita"
+        meaning: "Stratil(a) som peňaženku."
+      - key: grammar:te-shimau-3
+        text: "しゅくだい は もう ぜんぶ して しまいました"
+        reading: "shukudai wa mō zenbu shite shimaimashita"
+        meaning: "Úlohu som už celú spravil(a)."
+      - key: grammar:te-shimau-4
+        text: "おかし を ぜんぶ たべて しまいました"
+        reading: "okashi o zenbu tabete shimaimashita"
+        meaning: "Zjedol (zjedla) som všetky sladkosti."
+      - key: grammar:te-shimau-5
+        text: "とけい が こわれて しまいました"
+        reading: "tokei ga kowarete shimaimashita"
+        meaning: "Hodinky sa pokazili."
+      - key: grammar:te-shimau-6
+        text: "みち を まちがえて しまいました"
+        reading: "michi o machigaete shimaimashita"
+        meaning: "Pomýlil(a) som si cestu."
+  - id: "te-oku"
+    title: "Vopred: ～て おく"
+    pattern: "～て おきます (urobiť vopred)"
+    explanation: "～て おく = urobiť niečo vopred (pripraviť sa) alebo to nechať tak. Sloveso おく znamená položiť.\n\n(slovníkový tvar) まえ に = predtým, ako: おきゃくさん が くる まえ に = kým prídu hostia.\n\nV hovorovej reči: ～て おく → ～とく (みて おく → みとく)."
+    items:
+      - key: grammar:te-oku-1
+        text: "りょこう の まえ に ちず を みて おきます"
+        reading: "ryokō no mae ni chizu o mite okimasu"
+        meaning: "Pred cestou si pozriem mapu."
+      - key: grammar:te-oku-2
+        text: "しけん の まえ に かんじ を れんしゅうして おきます"
+        reading: "shiken no mae ni kanji o renshū shite okimasu"
+        meaning: "Pred skúškou si precvičím kanji."
+      - key: grammar:te-oku-3
+        text: "おきゃくさん が くる まえ に へや を そうじして おきます"
+        reading: "okyakusan ga kuru mae ni heya o sōji shite okimasu"
+        meaning: "Kým prídu hostia, upracem izbu."
+      - key: grammar:te-oku-4
+        text: "まど を あけて おきます"
+        reading: "mado o akete okimasu"
+        meaning: "Nechám okno otvorené."
+      - key: grammar:te-oku-5
+        text: "にもつ を へや に はこんで おきます"
+        reading: "nimotsu o heya ni hakonde okimasu"
+        meaning: "Batožinu odnesiem do izby."
+  - id: "nakereba"
+    title: "Musieť, nemusieť"
+    pattern: "～なければ なりません / ～なくても いい です"
+    explanation: "Povinnosť: tvar ～ない bez い + ければ なりません: いかない → いかなければ なりません = musím ísť.\n\nNemusieť: tvar ～ない bez い + くても いい です: いかなくても いい です = nemusíš ísť.\n\nV bežnej reči sa skracuje: ～なければ → ～なきゃ."
+    items:
+      - key: grammar:nakereba-1
+        text: "あした は はやく おきなければ なりません"
+        reading: "ashita wa hayaku okinakereba narimasen"
+        meaning: "Zajtra musím vstať skoro."
+      - key: grammar:nakereba-2
+        text: "くすり を のまなければ なりません"
+        reading: "kusuri o nomanakereba narimasen"
+        meaning: "Musím si vziať liek."
+      - key: grammar:nakereba-3
+        text: "しゅくだい を しなければ なりません"
+        reading: "shukudai o shinakereba narimasen"
+        meaning: "Musím si urobiť úlohu."
+      - key: grammar:nakereba-4
+        text: "にちようび は かいしゃ に いかなくても いい です"
+        reading: "nichiyōbi wa kaisha ni ikanakutemo ii desu"
+        meaning: "V nedeľu nemusím ísť do práce."
+      - key: grammar:nakereba-5
+        text: "ぜんぶ たべなくても いい です"
+        reading: "zenbu tabenakutemo ii desu"
+        meaning: "Nemusíš zjesť všetko."
+      - key: grammar:nakereba-6
+        text: "びょういん に いかなければ なりません か"
+        reading: "byōin ni ikanakereba narimasen ka"
+        meaning: "Musím ísť do nemocnice?"
