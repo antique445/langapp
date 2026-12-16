@@ -1,0 +1,535 @@
+# Slovíčka v kanji, 2. časť: známe slová zapísané kanji N5 a N4 (1. časť).
+# `text` = zápis s kanji, `kana` = čítanie kanou; `reading` a `meaning` sú prevzaté zo slovíčok.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: kanji-words-2
+title: "Slovíčka v kanji – 2. časť"
+description: "Ďalšie známe slová v bežnom zápise s kanji: rodina, telo, farby, počasie, kalendár, jedlo a slovesá."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "family"
+    title: "Rodina"
+    note: "Skromne o vlastnej rodine: 兄, 姉, 弟, 妹. Zdvorilo o cudzej: お兄さん, お姉さん."
+    items:
+      - key: kword:kazoku
+        text: "家族"
+        kana: "かぞく"
+        reading: "kazoku"
+        meaning: "rodina"
+      - key: kword:otosan
+        text: "お父さん"
+        kana: "おとうさん"
+        reading: "otōsan"
+        meaning: "otec (cudzí; oslovenie)"
+      - key: kword:okasan
+        text: "お母さん"
+        kana: "おかあさん"
+        reading: "okāsan"
+        meaning: "mama (cudzia; oslovenie)"
+      - key: kword:ani
+        text: "兄"
+        kana: "あに"
+        reading: "ani"
+        meaning: "(môj) starší brat"
+      - key: kword:ane
+        text: "姉"
+        kana: "あね"
+        reading: "ane"
+        meaning: "(moja) staršia sestra"
+      - key: kword:ototo
+        text: "弟"
+        kana: "おとうと"
+        reading: "otōto"
+        meaning: "mladší brat"
+      - key: kword:imoto
+        text: "妹"
+        kana: "いもうと"
+        reading: "imōto"
+        meaning: "mladšia sestra"
+      - key: kword:kyodai
+        text: "兄弟"
+        kana: "きょうだい"
+        reading: "kyōdai"
+        meaning: "súrodenci"
+      - key: kword:oniisan
+        text: "お兄さん"
+        kana: "おにいさん"
+        reading: "oniisan"
+        meaning: "starší brat (cudzí; oslovenie)"
+      - key: kword:onesan
+        text: "お姉さん"
+        kana: "おねえさん"
+        reading: "onēsan"
+        meaning: "staršia sestra (cudzia; oslovenie)"
+  - id: "body-health"
+    title: "Telo a zdravie"
+    items:
+      - key: kword:karada
+        text: "体"
+        kana: "からだ"
+        reading: "karada"
+        meaning: "telo"
+      - key: kword:atama
+        text: "頭"
+        kana: "あたま"
+        reading: "atama"
+        meaning: "hlava"
+      - key: kword:kao
+        text: "顔"
+        kana: "かお"
+        reading: "kao"
+        meaning: "tvár"
+      - key: kword:me
+        text: "目"
+        kana: "め"
+        reading: "me"
+        meaning: "oko"
+      - key: kword:mimi
+        text: "耳"
+        kana: "みみ"
+        reading: "mimi"
+        meaning: "ucho"
+      - key: kword:kuchi
+        text: "口"
+        kana: "くち"
+        reading: "kuchi"
+        meaning: "ústa"
+      - key: kword:te
+        text: "手"
+        kana: "て"
+        reading: "te"
+        meaning: "ruka"
+      - key: kword:ashi
+        text: "足"
+        kana: "あし"
+        reading: "ashi"
+        meaning: "noha"
+      - key: kword:genki
+        text: "元気"
+        kana: "げんき"
+        reading: "genki"
+        meaning: "zdravý; v pohode"
+      - key: kword:byoin
+        text: "病院"
+        kana: "びょういん"
+        reading: "byōin"
+        meaning: "nemocnica"
+  - id: "colors"
+    title: "Farby"
+    items:
+      - key: kword:iro
+        text: "色"
+        kana: "いろ"
+        reading: "iro"
+        meaning: "farba"
+      - key: kword:akai
+        text: "赤い"
+        kana: "あかい"
+        reading: "akai"
+        meaning: "červený"
+      - key: kword:aoi
+        text: "青い"
+        kana: "あおい"
+        reading: "aoi"
+        meaning: "modrý"
+      - key: kword:shiroi
+        text: "白い"
+        kana: "しろい"
+        reading: "shiroi"
+        meaning: "biely"
+      - key: kword:kuroi
+        text: "黒い"
+        kana: "くろい"
+        reading: "kuroi"
+        meaning: "čierny"
+      - key: kword:chairo
+        text: "茶色"
+        kana: "ちゃいろ"
+        reading: "chairo"
+        meaning: "hnedá"
+      - key: kword:naniiro
+        text: "何色"
+        kana: "なにいろ"
+        reading: "naniiro"
+        meaning: "aká farba"
+  - id: "weather"
+    title: "Počasie a ročné obdobia"
+    items:
+      - key: kword:tenki
+        text: "天気"
+        kana: "てんき"
+        reading: "tenki"
+        meaning: "počasie"
+      - key: kword:yuki
+        text: "雪"
+        kana: "ゆき"
+        reading: "yuki"
+        meaning: "sneh"
+      - key: kword:kaze
+        text: "風"
+        kana: "かぜ"
+        reading: "kaze"
+        meaning: "vietor"
+      - key: kword:haru
+        text: "春"
+        kana: "はる"
+        reading: "haru"
+        meaning: "jar"
+      - key: kword:natsu
+        text: "夏"
+        kana: "なつ"
+        reading: "natsu"
+        meaning: "leto"
+      - key: kword:aki
+        text: "秋"
+        kana: "あき"
+        reading: "aki"
+        meaning: "jeseň"
+      - key: kword:fuyu
+        text: "冬"
+        kana: "ふゆ"
+        reading: "fuyu"
+        meaning: "zima (ročné obdobie)"
+      - key: kword:umi
+        text: "海"
+        kana: "うみ"
+        reading: "umi"
+        meaning: "more"
+  - id: "day"
+    title: "Časti dňa"
+    note: "明日 sa číta あした, hoci jeho kanji majú iné čítania (výnimočné čítanie)."
+    items:
+      - key: kword:ashita
+        text: "明日"
+        kana: "あした"
+        reading: "ashita"
+        meaning: "zajtra"
+      - key: kword:asa
+        text: "朝"
+        kana: "あさ"
+        reading: "asa"
+        meaning: "ráno"
+      - key: kword:hiru
+        text: "昼"
+        kana: "ひる"
+        reading: "hiru"
+        meaning: "poludnie; cez deň"
+      - key: kword:yoru
+        text: "夜"
+        kana: "よる"
+        reading: "yoru"
+        meaning: "večer; noc"
+      - key: kword:kesa
+        text: "今朝"
+        kana: "けさ"
+        reading: "kesa"
+        meaning: "dnes ráno"
+      - key: kword:konban
+        text: "今晩"
+        kana: "こんばん"
+        reading: "konban"
+        meaning: "dnes večer"
+      - key: kword:maiasa
+        text: "毎朝"
+        kana: "まいあさ"
+        reading: "maiasa"
+        meaning: "každé ráno"
+      - key: kword:maiban
+        text: "毎晩"
+        kana: "まいばん"
+        reading: "maiban"
+        meaning: "každý večer"
+  - id: "calendar"
+    title: "Dni a mesiace"
+    items:
+      - key: kword:getsuyobi
+        text: "月曜日"
+        kana: "げつようび"
+        reading: "getsuyōbi"
+        meaning: "pondelok"
+      - key: kword:kayobi
+        text: "火曜日"
+        kana: "かようび"
+        reading: "kayōbi"
+        meaning: "utorok"
+      - key: kword:suiyobi
+        text: "水曜日"
+        kana: "すいようび"
+        reading: "suiyōbi"
+        meaning: "streda"
+      - key: kword:mokuyobi
+        text: "木曜日"
+        kana: "もくようび"
+        reading: "mokuyōbi"
+        meaning: "štvrtok"
+      - key: kword:kinyobi
+        text: "金曜日"
+        kana: "きんようび"
+        reading: "kin'yōbi"
+        meaning: "piatok"
+      - key: kword:doyobi
+        text: "土曜日"
+        kana: "どようび"
+        reading: "doyōbi"
+        meaning: "sobota"
+      - key: kword:nichiyobi
+        text: "日曜日"
+        kana: "にちようび"
+        reading: "nichiyōbi"
+        meaning: "nedeľa"
+      - key: kword:sengetsu
+        text: "先月"
+        kana: "せんげつ"
+        reading: "sengetsu"
+        meaning: "minulý mesiac"
+      - key: kword:kongetsu
+        text: "今月"
+        kana: "こんげつ"
+        reading: "kongetsu"
+        meaning: "tento mesiac"
+      - key: kword:raigetsu
+        text: "来月"
+        kana: "らいげつ"
+        reading: "raigetsu"
+        meaning: "budúci mesiac"
+      - key: kword:rainen
+        text: "来年"
+        kana: "らいねん"
+        reading: "rainen"
+        meaning: "budúci rok"
+  - id: "food"
+    title: "Jedlo"
+    items:
+      - key: kword:ocha
+        text: "お茶"
+        kana: "おちゃ"
+        reading: "ocha"
+        meaning: "(zelený) čaj"
+      - key: kword:gohan
+        text: "ご飯"
+        kana: "ごはん"
+        reading: "gohan"
+        meaning: "varená ryža; jedlo"
+      - key: kword:niku
+        text: "肉"
+        kana: "にく"
+        reading: "niku"
+        meaning: "mäso"
+      - key: kword:asagohan
+        text: "朝ご飯"
+        kana: "あさごはん"
+        reading: "asagohan"
+        meaning: "raňajky"
+      - key: kword:hirugohan
+        text: "昼ご飯"
+        kana: "ひるごはん"
+        reading: "hirugohan"
+        meaning: "obed"
+      - key: kword:bangohan
+        text: "晩ご飯"
+        kana: "ばんごはん"
+        reading: "bangohan"
+        meaning: "večera"
+      - key: kword:ryori
+        text: "料理"
+        kana: "りょうり"
+        reading: "ryōri"
+        meaning: "jedlo; varenie"
+  - id: "places-things"
+    title: "Miesta a veci"
+    items:
+      - key: kword:ie
+        text: "家"
+        kana: "いえ"
+        reading: "ie"
+        meaning: "dom"
+      - key: kword:machi
+        text: "町"
+        kana: "まち"
+        reading: "machi"
+        meaning: "mesto"
+      - key: kword:toshokan
+        text: "図書館"
+        kana: "としょかん"
+        reading: "toshokan"
+        meaning: "knižnica"
+      - key: kword:jitensha
+        text: "自転車"
+        kana: "じてんしゃ"
+        reading: "jitensha"
+        meaning: "bicykel"
+      - key: kword:denki
+        text: "電気"
+        kana: "でんき"
+        reading: "denki"
+        meaning: "svetlo; elektrina"
+      - key: kword:chikaku
+        text: "近く"
+        kana: "ちかく"
+        reading: "chikaku"
+        meaning: "blízko"
+      - key: kword:nihongo
+        text: "日本語"
+        kana: "にほんご"
+        reading: "nihongo"
+        meaning: "japončina"
+      - key: kword:eigo
+        text: "英語"
+        kana: "えいご"
+        reading: "eigo"
+        meaning: "angličtina"
+  - id: "adjectives"
+    title: "Vlastnosti"
+    items:
+      - key: kword:warui
+        text: "悪い"
+        kana: "わるい"
+        reading: "warui"
+        meaning: "zlý"
+      - key: kword:nagai
+        text: "長い"
+        kana: "ながい"
+        reading: "nagai"
+        meaning: "dlhý"
+      - key: kword:mijikai
+        text: "短い"
+        kana: "みじかい"
+        reading: "mijikai"
+        meaning: "krátky"
+      - key: kword:omoi
+        text: "重い"
+        kana: "おもい"
+        reading: "omoi"
+        meaning: "ťažký (váhou)"
+      - key: kword:akarui
+        text: "明るい"
+        kana: "あかるい"
+        reading: "akarui"
+        meaning: "svetlý; veselý"
+      - key: kword:hiroi
+        text: "広い"
+        kana: "ひろい"
+        reading: "hiroi"
+        meaning: "priestranný, široký"
+      - key: kword:sukoshi
+        text: "少し"
+        kana: "すこし"
+        reading: "sukoshi"
+        meaning: "trochu"
+  - id: "verbs-1"
+    title: "Slovesá 1"
+    items:
+      - key: kword:okiru
+        text: "起きる"
+        kana: "おきる"
+        reading: "okiru"
+        meaning: "vstávať"
+      - key: kword:matsu
+        text: "待つ"
+        kana: "まつ"
+        reading: "matsu"
+        meaning: "čakať"
+      - key: kword:kaeru
+        text: "帰る"
+        kana: "かえる"
+        reading: "kaeru"
+        meaning: "vrátiť sa (domov)"
+      - key: kword:benkyo-suru
+        text: "勉強する"
+        kana: "べんきょうする"
+        reading: "benkyō suru"
+        meaning: "učiť sa"
+      - key: kword:tsukuru
+        text: "作る"
+        kana: "つくる"
+        reading: "tsukuru"
+        meaning: "robiť; vyrábať; variť"
+      - key: kword:noru
+        text: "乗る"
+        kana: "のる"
+        reading: "noru"
+        meaning: "nastúpiť; ísť (autobusom…)"
+      - key: kword:okuru
+        text: "送る"
+        kana: "おくる"
+        reading: "okuru"
+        meaning: "poslať"
+      - key: kword:aruku
+        text: "歩く"
+        kana: "あるく"
+        reading: "aruku"
+        meaning: "kráčať, ísť pešo"
+      - key: kword:hashiru
+        text: "走る"
+        kana: "はしる"
+        reading: "hashiru"
+        meaning: "bežať"
+      - key: kword:dekakeru
+        text: "出かける"
+        kana: "でかける"
+        reading: "dekakeru"
+        meaning: "ísť von, vyraziť"
+  - id: "verbs-2"
+    title: "Slovesá 2"
+    items:
+      - key: kword:hairu
+        text: "入る"
+        kana: "はいる"
+        reading: "hairu"
+        meaning: "vojsť; okúpať sa (vo vani)"
+      - key: kword:deru
+        text: "出る"
+        kana: "でる"
+        reading: "deru"
+        meaning: "vyjsť, odísť"
+      - key: kword:tatsu
+        text: "立つ"
+        kana: "たつ"
+        reading: "tatsu"
+        meaning: "postaviť sa, stáť"
+      - key: kword:tsukau
+        text: "使う"
+        kana: "つかう"
+        reading: "tsukau"
+        meaning: "používať"
+      - key: kword:motsu
+        text: "持つ"
+        kana: "もつ"
+        reading: "motsu"
+        meaning: "držať, mať (pri sebe)"
+      - key: kword:akeru
+        text: "開ける"
+        kana: "あける"
+        reading: "akeru"
+        meaning: "otvoriť"
+      - key: kword:oshieru
+        text: "教える"
+        kana: "おしえる"
+        reading: "oshieru"
+        meaning: "učiť (niekoho); povedať (informáciu)"
+      - key: kword:narau
+        text: "習う"
+        kana: "ならう"
+        reading: "narau"
+        meaning: "učiť sa (od niekoho)"
+      - key: kword:sumu
+        text: "住む"
+        kana: "すむ"
+        reading: "sumu"
+        meaning: "bývať"
+      - key: kword:shiru
+        text: "知る"
+        kana: "しる"
+        reading: "shiru"
+        meaning: "dozvedieť sa (しって います = poznať, vedieť)"
+      - key: kword:omo
+        text: "思う"
+        kana: "おもう"
+        reading: "omou"
+        meaning: "myslieť si"
+      - key: kword:wakaru
+        text: "分かる"
+        kana: "わかる"
+        reading: "wakaru"
+        meaning: "rozumieť"

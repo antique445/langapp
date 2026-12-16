@@ -1,0 +1,29 @@
+# Metadáta jazyka. Jadro aplikácie číta iba tento súbor a obsah v tomto priečinku.
+# Španielčina zo Španielska (es-ES): výslovnosť [θ] pri c/z, tvar vosotros, slová ako coche, piso.
+code: es
+name: Španielčina
+native_name: Español
+order: 2
+speech_locale: es-ES
+level_system: CEFR
+levels:
+  - { id: A1, name: CEFR A1 }
+  - { id: A2, name: CEFR A2 }
+  - { id: B1, name: CEFR B1 }
+  - { id: B2, name: CEFR B2 }
+  - { id: C1, name: CEFR C1 }
+  - { id: C2, name: CEFR C2 }
+scripts:
+  - { id: latin, name: Latinka }
+# Slovíčka sa píšu na klávesnici; tlačidlá pridajú znaky, ktoré na slovenskej klávesnici chýbajú.
+writing: typing
+keyboard: [á, é, í, ó, ú, ü, ñ, ¿, ¡]
+# Balíčky obsahu (cesty relatívne k tomuto priečinku), v poradí, v akom sa učia.
+decks:
+  - pronunciation/sounds.yaml
+  - vocab/a1-basics.yaml
+  - grammar/a1-basics.yaml
+  - texts/a1-texts.yaml
+  - texts/a1-listening.yaml
+  - vocab/a1-words-2.yaml
+  - grammar/a1-grammar-2.yaml
