@@ -24,8 +24,16 @@ decks:
   - grammar/n5-verbs.yaml
   - vocab/n5-describing.yaml
   - grammar/n5-adjectives.yaml
+  - vocab/n5-more.yaml
+  - grammar/n5-more.yaml
   - texts/n5-first-texts.yaml
   - kanji/n5.yaml
   - vocab/n5-kanji-words.yaml
   - vocab/n4-verbs.yaml
   - grammar/n4-verb-forms.yaml
+  - kanji/n4-1.yaml
+  - vocab/kanji-words-2.yaml
+  - texts/texts-2.yaml
+  - vocab/n4-words-2.yaml
+  - grammar/n4-grammar-2.yaml
+  - kanji/n4-2.yaml
