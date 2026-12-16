@@ -198,6 +198,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n4-listening-3",
         "kanji-n4-4",
         "kanji-words-5",
+        "n3-words-1",
+        "n3-grammar-1",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -551,3 +553,15 @@ def test_kanji_n4_fourth_part_and_words():
     for item in words:
         assert item.kana and item.char_strokes, item.key
         assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+
+
+def test_n3_first_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    words = [item for group in language.decks["n3-words-1"].groups for item in group.items]
+    assert len(words) == 70 and all(item.char_strokes for item in words)
+    assert language.decks["n3-words-1"].level == "N3"
+    grammar = language.decks["n3-grammar-1"]
+    assert len(grammar.groups) == 10
+    assert sum(len(group.items) for group in grammar.groups) == 43
+    # Príslovky s に sa v latinke píšu oddelene.
+    assert language.items["vocab:tamani"].item.reading == "tama ni"
