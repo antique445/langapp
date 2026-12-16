@@ -5,6 +5,7 @@ Profesionálna viacjazyčná aplikácia na učenie jazykov. Hlavný dôraz je na
 
 ## Jazyky
 - Prvý jazyk: japončina (hiragana, katakana, kanji, gramatika, slovná zásoba, výslovnosť).
+- Druhý jazyk: španielčina zo Španielska (es-ES, tvar vosotros, coche, piso), úrovne CEFR A1 → C2.
 - Ďalšie jazyky pribudnú neskôr. Architektúra musí byť od začiatku viacjazyčná: obsah každého jazyka je oddelený (napr. languages/ja/) a jadro aplikácie nie je viazané na konkrétny jazyk.
 - Rozhranie aplikácie: zatiaľ slovenčina, s možnosťou pridať ďalšie jazyky rozhrania.
 
@@ -82,3 +83,5 @@ langapp/
 - Hodnotenie pri opakovaní je automatické: správne = dobre, zle = znovu; pri písaní 0 chýb = dobre, 1–2 = ťažké, viac = znovu.
 - Ťah pri písaní sa kontroluje porovnaním s KanjiVG (tvar, poloha, smer), viď `frontend/src/lib/strokes.ts`.
 - Hovorenie: prehliadač nahrá hlas (MediaRecorder), prevedie ho na WAV 16 kHz mono (`frontend/src/lib/recorder.ts`) a backend ho pošle do Azure REST API pre krátke nahrávky s hlavičkou `Pronunciation-Assessment` (`backend/app/services/pronunciation.py`). Text na porovnanie je `Item.spoken_text()` (pri kanji prvý príklad). Kľúč je len v `backend/.env` (`LINGUARA_AZURE_SPEECH_KEY`, `LINGUARA_AZURE_SPEECH_REGION`); bez neho je hovorenie skryté. Hovorenie zatiaľ nie je karta FSRS, je to spätná väzba v lekcii a po cvičení.
+- Jazyk v `language.yaml` určuje: `order` (poradie na prehľade), `word_spacing` (japončina `false`: vety bez medzier; latinka `true`), `writing` (`strokes` = ťahmi, `typing` = na klávesnici) a `keyboard` (tlačidlá so znakmi navyše, napr. á, ñ, ¿).
+- Španielčina (`languages/es/`): balíčky výslovnosť (`pronunciation/`), slovíčka a gramatika A1. Podstatné mená sa učia so členom (`el libro`); `reading` sa nepíše. Kľúč slovíčka = `vocab:` + text malými písmenami s pomlčkami (`vocab:la-casa`). Písanie = napísať slovo na klávesnici (`frontend/src/lib/typing.ts`): presne = dobre, len diakritika = ťažké, inak znovu; pri písaní sa nehrá zvuk.

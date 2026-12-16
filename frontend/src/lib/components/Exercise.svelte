@@ -8,7 +8,8 @@
 	Slovíčka a vety (majú význam):
 	- reading:   vidíš slovo/vetu, vyberáš význam,
 	- listening: počuješ slovo/vetu, vyberáš význam,
-	- writing:   slovo píšeš kanou znak po znaku, vetu skladáš z dielikov.
+	- writing:   slovo píšeš kanou znak po znaku, vetu skladáš z dielikov;
+	             v jazykoch v latinke (položka bez ťahov) sa slovo píše na klávesnici.
 	Slovíčka zapísané kanji (majú `kana`):
 	- reading:   vidíš slovo (山), vyberáš čítanie kanou (やま),
 	- listening: počuješ slovo, vyberáš jeho zápis,
@@ -30,6 +31,7 @@
 	import PronunciationCheck from './PronunciationCheck.svelte';
 	import SentenceBuilder from './SentenceBuilder.svelte';
 	import SpeakButton from './SpeakButton.svelte';
+	import WordTyping from './WordTyping.svelte';
 	import WordWriting from './WordWriting.svelte';
 
 	let {
@@ -38,6 +40,8 @@
 		pool,
 		lang,
 		locale,
+		spaced = false,
+		keyboard = [],
 		onresult,
 		onnext
 	}: {
@@ -47,6 +51,10 @@
 		pool: Item[];
 		lang: string;
 		locale: string;
+		/** Píše jazyk slová oddelene medzerami (latinka)? */
+		spaced?: boolean;
+		/** Znaky navyše pri písaní na klávesnici (á, ñ…). */
+		keyboard?: string[];
 		onresult: (result: { correct: boolean; mistakes: number }) => void;
 		onnext: () => void;
 	} = $props();
@@ -58,9 +66,11 @@
 	const isSentence = $derived(item.kind === 'sentences' || item.kind === 'texts');
 	const isWord = $derived(item.kind === 'words' || isSentence);
 	const isKanjiWord = $derived(item.kind === 'words' && !!item.kana);
-	const readingLabel = $derived(item.kana ? `${item.kana}, ${item.reading}` : item.reading);
-	const shown = $derived(displayText(item));
-	const spoken = $derived(spokenText(item));
+	// Slovo bez ťahov sa píše na klávesnici (jazyky v latinke).
+	const isTyped = $derived(!isSentence && item.char_strokes.length === 0);
+	const readingLabel = $derived([item.kana, item.reading].filter((part) => part).join(', '));
+	const shown = $derived(displayText(item, spaced));
+	const spoken = $derived(spokenText(item, spaced));
 	const heard = $derived(isKanji ? item.examples[0] : undefined);
 	const readings = $derived([...item.onyomi, ...item.kunyomi].join('、'));
 	const answerField = $derived(
@@ -146,6 +156,15 @@
 		{#if isSentence}
 			<p class="prompt">{t('exercise.buildSentence', { meaning: item.meaning ?? '' })}</p>
 			<SentenceBuilder text={item.text} {lang} ondone={(ok: boolean) => finish(ok, ok ? 0 : 3)} />
+		{:else if isTyped}
+			<!-- Bez prehrania zvuku: v latinke by výslovnosť prezradila pravopis. -->
+			<p class="prompt">{t('exercise.typeWord', { meaning: item.meaning ?? item.reading })}</p>
+			<WordTyping
+				answer={item.text}
+				{lang}
+				{keyboard}
+				ondone={(mistakes: number) => finish(mistakes <= 2, mistakes)}
+			/>
 		{:else}
 			<p class="prompt">
 				{isKanjiWord
@@ -179,13 +198,16 @@
 					})}
 				{:else if correct}
 					{t('exercise.correct')}
-					{#if isWord}<span {lang}>{shown}</span> ({readingLabel}) = {item.meaning}{/if}
+					{#if isWord}<span {lang}>{shown}</span>
+						{#if readingLabel}({readingLabel}){/if} = {item.meaning}{/if}
 				{:else if isWord}
-					{t('exercise.wrongWord', {
-						text: shown,
-						reading: readingLabel,
-						meaning: item.meaning ?? ''
-					})}
+					{readingLabel
+						? t('exercise.wrongWord', {
+								text: shown,
+								reading: readingLabel,
+								meaning: item.meaning ?? ''
+							})
+						: t('exercise.wrongPlain', { text: shown, meaning: item.meaning ?? '' })}
 				{:else}
 					{t('exercise.wrong', { text: item.text, reading: item.reading })}
 				{/if}

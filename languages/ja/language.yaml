@@ -2,7 +2,10 @@
 code: ja
 name: Japončina
 native_name: 日本語
+order: 1
 speech_locale: ja-JP
+# Japončina nepíše medzery medzi slovami; medzery v obsahu oddeľujú len dieliky viet.
+word_spacing: false
 level_system: JLPT
 levels:
   - { id: N5, name: JLPT N5 }

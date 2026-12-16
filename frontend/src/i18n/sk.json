@@ -59,7 +59,7 @@
 	"strokes.animation": "Poradie ťahov",
 	"strokes.replay": "Prehrať ťahy znova",
 	"speech.play": "Prehrať výslovnosť",
-	"speech.noVoice": "Prehliadač nemá japonský hlas. Použi Chrome alebo Edge, prípadne pridaj japonský hlas vo Windows: Nastavenia → Čas a jazyk → Reč.",
+	"speech.noVoice": "Prehliadač nemá hlas pre jazyk {language}. Použi Chrome alebo Edge, prípadne pridaj hlas vo Windows: Nastavenia → Čas a jazyk → Reč.",
 	"error.load": "Nepodarilo sa načítať údaje.",
 	"exercise.meaning": "Čo znamená toto slovo?",
 	"exercise.listeningMeaning": "Čo počuješ? Vyber význam.",
@@ -132,5 +132,9 @@
 	"text.finish": "Dokončiť",
 	"exercise.kanjiWordReading": "Ako sa číta toto slovo?",
 	"exercise.kanjiWordListening": "Ktoré slovo počuješ?",
-	"exercise.kanjiWordWriting": "Napíš s kanji: „{meaning}“ ({kana})"
+	"exercise.kanjiWordWriting": "Napíš s kanji: „{meaning}“ ({kana})",
+	"exercise.typeWord": "Napíš: „{meaning}“",
+	"exercise.typeHere": "Sem napíš odpoveď",
+	"exercise.accents": "Takmer! Pozor na diakritiku: {answer}",
+	"exercise.wrongPlain": "Nesprávne. {text} = {meaning}."
 }

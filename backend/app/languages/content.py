@@ -17,7 +17,7 @@ from app.models.review import Skill
 
 class Example(BaseModel):
     text: str
-    reading: str
+    reading: str = ""
     meaning: str
 
 
@@ -37,7 +37,9 @@ class Item(BaseModel):
     text: str = Field(
         description="Ako sa položka píše, napr. 'あ'. Vo vetách oddeľujú medzery dieliky."
     )
-    reading: str = Field(description="Výslovnosť v latinke, napr. 'a'.")
+    reading: str = Field(
+        default="", description="Výslovnosť v latinke, napr. 'a' (pri jazykoch v latinke prázdne)."
+    )
     meaning: str | None = Field(default=None, description="Význam v jazyku rozhrania (slovíčka).")
     kanji: str | None = Field(default=None, description="Bežný zápis s kanji, ak existuje.")
     kana: str | None = Field(
@@ -59,16 +61,17 @@ class Item(BaseModel):
         description="Ťahy po znakoch na písanie celej položky (doplní sa pri načítaní jazyka).",
     )
 
-    def spoken_text(self) -> str:
+    def spoken_text(self, word_spacing: bool = False) -> str:
         """Text, ktorý sa vyslovuje (syntéza aj hodnotenie výslovnosti).
 
-        Kanji má viac čítaní, preto sa vyslovuje prvé príkladové slovo;
-        vety sa vyslovujú bez medzier medzi dielikmi.
+        Kanji má viac čítaní, preto sa vyslovuje prvé príkladové slovo.
+        Vety sa vyslovujú bez medzier medzi dielikmi, ak jazyk nepíše
+        slová oddelene (japončina); inak s jednou medzerou medzi slovami.
         """
         if self.kind == "kanji" and self.examples:
             return self.examples[0].text
         if self.kind in ("sentences", "texts"):
-            return "".join(self.text.split())
+            return (" " if word_spacing else "").join(self.text.split())
         return self.text
 
 

@@ -17,8 +17,16 @@
 		group,
 		lang,
 		locale,
+		spaced = false,
 		onfinish
-	}: { group: Group; lang: string; locale: string; onfinish: () => void } = $props();
+	}: {
+		group: Group;
+		lang: string;
+		locale: string;
+		/** Píše jazyk slová oddelene medzerami (latinka)? */
+		spaced?: boolean;
+		onfinish: () => void;
+	} = $props();
 
 	let showKana = $state(false);
 	let showReading = $state(false);
@@ -30,7 +38,11 @@
 
 	/** Texty s kanji majú pri vetách aj zápis kanou. */
 	const hasKana = $derived(group.items.some((item) => item.kana));
-	const fullText = $derived(group.items.map((item) => displayText(item)).join(''));
+	/** Latinku (výslovnosť) majú len jazyky, ktoré sa nepíšu latinkou. */
+	const hasReading = $derived(group.items.some((item) => item.reading));
+	const fullText = $derived(
+		group.items.map((item) => displayText(item, spaced)).join(spaced ? ' ' : '')
+	);
 	// Možnosti sa zamiešajú raz, aby sa pri prekreslení nepresúvali.
 	const questions = $derived(
 		group.questions.map((question) => ({ ...question, options: shuffle(question.options) }))
@@ -55,7 +67,9 @@
 		{#if hasKana}
 			<label><input type="checkbox" bind:checked={showKana} /> {t('text.showKana')}</label>
 		{/if}
-		<label><input type="checkbox" bind:checked={showReading} /> {t('text.showReading')}</label>
+		{#if hasReading}
+			<label><input type="checkbox" bind:checked={showReading} /> {t('text.showReading')}</label>
+		{/if}
 		<label><input type="checkbox" bind:checked={showMeaning} /> {t('text.showMeaning')}</label>
 	</div>
 
@@ -71,7 +85,7 @@
 						title={t('text.tapForMeaning')}
 						onclick={() => (opened[item.key] = !opened[item.key])}
 					>
-						{displayText(item)}
+						{displayText(item, spaced)}
 					</button>
 					{#if showKana && item.kana}
 						<p class="kana" {lang}>{sentenceTiles(item.kana).join('')}</p>
@@ -79,7 +93,7 @@
 					{#if showReading}<p class="reading">{item.reading}</p>{/if}
 					{#if showMeaning || opened[item.key]}<p class="meaning">{item.meaning}</p>{/if}
 				</div>
-				<SpeakButton text={displayText(item)} {locale} />
+				<SpeakButton text={displayText(item, spaced)} {locale} />
 			</div>
 		{/each}
 	</article>
@@ -102,7 +116,7 @@
 			<summary>{t('text.speaking')}</summary>
 			{#each group.items as item (item.key)}
 				<div class="speak-line">
-					<span {lang}>{displayText(item)}</span>
+					<span {lang}>{displayText(item, spaced)}</span>
 					<PronunciationCheck language={lang} itemKey={item.key} />
 				</div>
 			{/each}
