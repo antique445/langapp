@@ -191,6 +191,7 @@ def test_second_batch_of_vocabulary_and_grammar():
         "kanji-n4-3",
         "kanji-words-4",
         "texts-4",
+        "n4-listening-2",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -426,14 +427,19 @@ def test_n4_listening_uses_learned_kanji():
         for group in language.decks[deck_id].groups
         for item in group.items
     }
-    deck = language.decks["n4-listening"]
-    assert deck.listening and len(deck.groups) == 8
-    for group in deck.groups:
-        for item in group.items:
-            assert item.kana and item.note, item.key
-            assert len(item.text.split()) == len(item.kana.split()), item.key
-            unknown = [c for c in item.text if "\u4e00" <= c <= "\u9fff" and c not in known]
-            assert not unknown, (item.key, unknown)
+    for deck_id in ("n4-listening", "n4-listening-2"):
+        deck = language.decks[deck_id]
+        assert deck.listening and len(deck.groups) == 8
+        for group in deck.groups:
+            for item in group.items:
+                assert item.kana and item.note, item.key
+                assert len(item.text.split()) == len(item.kana.split()), item.key
+                unknown = [c for c in item.text if "\u4e00" <= c <= "\u9fff" and c not in known]
+                assert not unknown, (item.key, unknown)
+        # Druhá časť počíta aj s kanji N4 3. časti.
+        known |= {
+            item.text for group in language.decks["kanji-n4-3"].groups for item in group.items
+        }
 
 
 def test_kanji_words_and_texts_third_part():
