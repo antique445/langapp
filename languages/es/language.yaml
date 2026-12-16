@@ -39,3 +39,7 @@ decks:
   - grammar/b1-grammar-2.yaml
   - texts/b1-texts-2.yaml
   - texts/b1-listening-2.yaml
+  - vocab/b2-words.yaml
+  - grammar/b2-grammar.yaml
+  - texts/b2-texts.yaml
+  - texts/b2-listening.yaml
