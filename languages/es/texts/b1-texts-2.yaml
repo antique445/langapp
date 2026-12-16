@@ -1,0 +1,241 @@
+# Čítanie B1, 2. časť: študijný pobyt, doprava v meste, nepriama reč, recept a úvaha (konjunktív imperfekta, si + -ra).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: es-b1-texts-2
+title: "Čítanie B1 – 2. časť"
+description: "Erazmus v Salamanke, autá v centre, spomienky starej mamy, recept na gaspačo a sen o vlastnom kníhkupectve."
+level: B1
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "erasmus"
+    title: "Erazmus v Salamanke"
+    note: "Spomienky na študijný pobyt (minulé časy, cuando + konjunktív)."
+    glossary:
+      - { text: "Salamanca", meaning: "Salamanca (univerzitné mesto)" }
+      - { text: "el semestre", meaning: "semester" }
+      - { text: "compartía", meaning: "zdieľal som (od compartir)" }
+      - { text: "estudiantes de todo el mundo", meaning: "študenti z celého sveta" }
+      - { text: "me costó", meaning: "bolo pre mňa ťažké" }
+      - { text: "acostumbrarse", meaning: "zvyknúť si" }
+      - { text: "volveré", meaning: "vrátim sa" }
+    questions:
+      - question: "Ako dlho študoval v Salamanke?"
+        options: ["jeden semester", "celý rok", "dva roky", "jeden mesiac"]
+        answer: "jeden semester"
+      - question: "Čo bolo spočiatku ťažké?"
+        options: ["rozumieť učiteľom", "nájsť byt", "nájsť kamarátov", "platiť nájom"]
+        answer: "rozumieť učiteľom"
+      - question: "Na čo si ťažko zvykal?"
+        options: ["na neskorú večeru", "na horúčavu", "na jedlo", "na hluk"]
+        answer: "na neskorú večeru"
+      - question: "Čo urobí po štúdiu?"
+        options: ["vráti sa do Španielska hľadať prácu", "zostane doma", "pôjde do Anglicka", "bude ďalej študovať"]
+        answer: "vráti sa do Španielska hľadať prácu"
+    items:
+      - key: "text-b1b:erasmus-1"
+        text: "El año pasado estudié un semestre en Salamanca con una beca Erasmus."
+        meaning: "Minulý rok som jeden semester študoval v Salamanke so štipendiom Erasmus."
+      - key: "text-b1b:erasmus-2"
+        text: "Compartía piso con tres estudiantes de diferentes países."
+        meaning: "Býval som v byte s tromi študentmi z rôznych krajín."
+      - key: "text-b1b:erasmus-3"
+        text: "Al principio me costó entender a los profesores, porque hablaban muy rápido."
+        meaning: "Spočiatku som ťažko rozumel učiteľom, pretože hovorili veľmi rýchlo."
+      - key: "text-b1b:erasmus-4"
+        text: "También me costó acostumbrarme a cenar a las diez de la noche."
+        meaning: "Ťažko som si zvykal aj na večeru o desiatej večer."
+      - key: "text-b1b:erasmus-5"
+        text: "A pesar de todo, aprobé todas las asignaturas y mejoré mucho mi español."
+        meaning: "Napriek všetkému som urobil všetky predmety a veľmi som sa zlepšil v španielčine."
+      - key: "text-b1b:erasmus-6"
+        text: "Echo de menos a mis amigos de allí."
+        meaning: "Chýbajú mi tamojší kamaráti."
+      - key: "text-b1b:erasmus-7"
+        text: "Cuando termine la carrera, volveré a España a buscar trabajo."
+        meaning: "Keď dokončím štúdium, vrátim sa do Španielska hľadať si prácu."
+  - id: "traffic"
+    title: "Autá v centre?"
+    note: "Názorový text o doprave v meste (a pesar de, por lo tanto, trpný rod)."
+    glossary:
+      - { text: "peatonal", meaning: "pešia (zóna)" }
+      - { text: "la medida", meaning: "opatrenie" }
+      - { text: "los comerciantes", meaning: "obchodníci" }
+      - { text: "al principio", meaning: "spočiatku" }
+      - { text: "el aire", meaning: "vzduch" }
+      - { text: "en bicicleta", meaning: "na bicykli" }
+      - { text: "el carril bici", meaning: "cyklotrasa" }
+      - { text: "tener vida", meaning: "byť živý (o mieste)" }
+      - { text: "estar de acuerdo", meaning: "súhlasiť" }
+    questions:
+      - question: "Čo sa stalo pred dvoma rokmi?"
+        options: ["centrum uzavreli pre autá", "otvorili nové metro", "postavili parkovisko", "zrušili autobusy"]
+        answer: "centrum uzavreli pre autá"
+      - question: "Prečo sa obchodníci sťažovali?"
+        options: ["báli sa, že príde menej zákazníkov", "bolo veľa hluku", "museli platiť pokuty", "nemohli parkovať"]
+        answer: "báli sa, že príde menej zákazníkov"
+      - question: "Čo je teraz v centre lepšie?"
+        options: ["menej hluku a čistejší vzduch", "viac áut", "lacnejšie obchody", "viac parkovísk"]
+        answer: "menej hluku a čistejší vzduch"
+      - question: "Aký názor má autor?"
+        options: ["bolo to dobré opatrenie", "bola to chyba", "nevie", "je mu to jedno"]
+        answer: "bolo to dobré opatrenie"
+    items:
+      - key: "text-b1b:traffic-1"
+        text: "Hace dos años, el centro de mi ciudad fue cerrado a los coches."
+        meaning: "Pred dvoma rokmi bolo centrum môjho mesta uzavreté pre autá."
+      - key: "text-b1b:traffic-2"
+        text: "Al principio, muchos comerciantes se quejaron, porque pensaban que vendrían menos clientes."
+        meaning: "Spočiatku sa mnohí obchodníci sťažovali, pretože si mysleli, že príde menej zákazníkov."
+      - key: "text-b1b:traffic-3"
+        text: "Sin embargo, ahora el centro tiene más vida que antes."
+        meaning: "Teraz je však v centre viac života ako predtým."
+      - key: "text-b1b:traffic-4"
+        text: "Hay menos ruido, el aire está más limpio y la gente pasea tranquilamente."
+        meaning: "Je tu menej hluku, vzduch je čistejší a ľudia sa pokojne prechádzajú."
+      - key: "text-b1b:traffic-5"
+        text: "Además, se han construido nuevos carriles bici, y cada vez más personas van al trabajo en bicicleta."
+        meaning: "Okrem toho sa postavili nové cyklotrasy a čoraz viac ľudí chodí do práce na bicykli."
+      - key: "text-b1b:traffic-6"
+        text: "Por lo tanto, creo que fue una buena medida, aunque no todos estén de acuerdo."
+        meaning: "Preto si myslím, že to bolo dobré opatrenie, hoci nie všetci súhlasia."
+  - id: "grandmother"
+    title: "Čo mi rozprávala stará mama"
+    note: "Spomienky v nepriamej reči (dijo que…, me contaba que…)."
+    glossary:
+      - { text: "la guerra", meaning: "vojna" }
+      - { text: "contaba", meaning: "rozprávala (od contar)" }
+      - { text: "trabajaba en el campo", meaning: "pracovala na poli" }
+      - { text: "la luz eléctrica", meaning: "elektrina, elektrické svetlo" }
+      - { text: "caminaba", meaning: "chodila (pešo)" }
+      - { text: "los kilómetros", meaning: "kilometre" }
+      - { text: "aprovechar", meaning: "využiť" }
+      - { text: "Andalucía", meaning: "Andalúzia" }
+      - { text: "pobre", meaning: "chudobný" }
+      - { text: "las oportunidades", meaning: "príležitosti" }
+    questions:
+      - question: "Kde sa narodila stará mama?"
+        options: ["v malej dedine v Andalúzii", "v Madride", "v Barcelone", "pri mori v Galícii"]
+        answer: "v malej dedine v Andalúzii"
+      - question: "Čo u nich doma dlho nebolo?"
+        options: ["elektrina", "voda", "televízor", "kuchyňa"]
+        answer: "elektrina"
+      - question: "Ako chodila do školy?"
+        options: ["päť kilometrov pešo", "autobusom", "na bicykli", "nechodila do školy"]
+        answer: "päť kilometrov pešo"
+      - question: "Čo chcela pre vnuka?"
+        options: ["aby využil príležitosti", "aby pracoval na poli", "aby sa presťahoval na dedinu", "aby sa oženil"]
+        answer: "aby využil príležitosti"
+    items:
+      - key: "text-b1b:grandmother-1"
+        text: "Mi abuela nació en un pueblo pequeño de Andalucía, poco después de la guerra."
+        meaning: "Moja stará mama sa narodila v malej andalúzskej dedine krátko po vojne."
+      - key: "text-b1b:grandmother-2"
+        text: "Me contaba que su familia era muy pobre y que todos trabajaban en el campo."
+        meaning: "Rozprávala mi, že jej rodina bola veľmi chudobná a že všetci pracovali na poli."
+      - key: "text-b1b:grandmother-3"
+        text: "Decía que en su casa no había luz eléctrica hasta que ella tuvo diez años."
+        meaning: "Hovorila, že u nich doma nebola elektrina, kým nemala desať rokov."
+      - key: "text-b1b:grandmother-4"
+        text: "También me dijo que caminaba cinco kilómetros todos los días para ir a la escuela."
+        meaning: "Povedala mi tiež, že každý deň chodila päť kilometrov pešo do školy."
+      - key: "text-b1b:grandmother-5"
+        text: "Siempre me preguntaba si estudiaba mucho."
+        meaning: "Vždy sa ma pýtala, či sa veľa učím."
+      - key: "text-b1b:grandmother-6"
+        text: "Quería que aprovechara las oportunidades que ella no había tenido."
+        meaning: "Chcela, aby som využil príležitosti, ktoré ona nemala."
+  - id: "gazpacho"
+    title: "Recept: gazpacho"
+    note: "Studená paradajková polievka z Andalúzie (neosobné se, kuchyňa)."
+    glossary:
+      - { text: "el gazpacho", meaning: "gaspačo (studená zeleninová polievka)" }
+      - { text: "el pepino", meaning: "uhorka" }
+      - { text: "el pimiento", meaning: "paprika" }
+      - { text: "el vinagre", meaning: "ocot" }
+      - { text: "la batidora", meaning: "mixér" }
+      - { text: "triturar", meaning: "rozmixovať" }
+      - { text: "fresquito", meaning: "pekne vychladený" }
+      - { text: "el pan duro", meaning: "starý (tvrdý) chlieb" }
+      - { text: "un diente de ajo", meaning: "strúčik cesnaku" }
+      - { text: "añadir", meaning: "pridať" }
+      - { text: "el aceite de oliva", meaning: "olivový olej" }
+      - { text: "no hace falta", meaning: "netreba" }
+      - { text: "servir", meaning: "podávať (se sirve = podáva sa)" }
+    questions:
+      - question: "Aké je gaspačo?"
+        options: ["studená polievka", "teplá polievka", "dezert", "šalát"]
+        answer: "studená polievka"
+      - question: "Čo z tohto nie je v recepte?"
+        options: ["mäso", "uhorka", "cesnak", "chlieb"]
+        answer: "mäso"
+      - question: "Prečo je to jednoduché?"
+        options: ["nič netreba variť", "má málo prísad", "kupuje sa hotové", "robí sa za minútu"]
+        answer: "nič netreba variť"
+      - question: "Ako sa podáva?"
+        options: ["dobre vychladené", "horúce", "s ryžou", "s chlebom zapečené"]
+        answer: "dobre vychladené"
+    items:
+      - key: "text-b1b:gazpacho-1"
+        text: "El gazpacho es una sopa fría muy típica del verano en el sur de España."
+        meaning: "Gaspačo je studená polievka, typická pre leto na juhu Španielska."
+      - key: "text-b1b:gazpacho-2"
+        text: "Primero se lavan y se cortan los tomates, el pepino, el pimiento y un poco de cebolla."
+        meaning: "Najprv sa umyjú a nakrájajú paradajky, uhorka, paprika a trochu cibule."
+      - key: "text-b1b:gazpacho-3"
+        text: "Luego se pone todo en la batidora con un diente de ajo y un poco de pan duro."
+        meaning: "Potom sa všetko dá do mixéra so strúčikom cesnaku a kúskom starého chleba."
+      - key: "text-b1b:gazpacho-4"
+        text: "Se añaden aceite de oliva, vinagre y sal, y se tritura bien."
+        meaning: "Pridá sa olivový olej, ocot a soľ a všetko sa dobre rozmixuje."
+      - key: "text-b1b:gazpacho-5"
+        text: "No hace falta cocinar nada, por eso es muy fácil."
+        meaning: "Nič netreba variť, preto je to veľmi jednoduché."
+      - key: "text-b1b:gazpacho-6"
+        text: "Se guarda en la nevera y se sirve bien fresquito."
+        meaning: "Uloží sa do chladničky a podáva sa dobre vychladené."
+  - id: "dream"
+    title: "Keby som si mohla vybrať"
+    note: "Úvaha o snoch (si + konjunktív imperfekta, kondicionál)."
+    glossary:
+      - { text: "elegir", meaning: "vybrať si" }
+      - { text: "el pueblo costero", meaning: "prímorské mestečko" }
+      - { text: "abriría", meaning: "otvorila by som" }
+      - { text: "la librería", meaning: "kníhkupectvo" }
+      - { text: "el café", meaning: "kaviareň; káva" }
+      - { text: "tranquila", meaning: "pokojná" }
+      - { text: "de momento", meaning: "zatiaľ" }
+      - { text: "del todo", meaning: "úplne" }
+      - { text: "le da miedo", meaning: "desí ho to" }
+      - { text: "algún día", meaning: "raz, niekedy" }
+    questions:
+      - question: "Kde teraz pracuje?"
+        options: ["v kancelárii v Madride", "v kníhkupectve", "v kaviarni", "doma"]
+        answer: "v kancelárii v Madride"
+      - question: "Kde by chcela žiť?"
+        options: ["v prímorskom mestečku na severe", "v Barcelone", "na vidieku na juhu", "v zahraničí"]
+        answer: "v prímorskom mestečku na severe"
+      - question: "Čo by otvorila?"
+        options: ["kníhkupectvo s kaviarňou", "reštauráciu", "hotel", "obchod s oblečením"]
+        answer: "kníhkupectvo s kaviarňou"
+      - question: "Čo teraz robí?"
+        options: ["šetrí", "hľadá dom", "študuje", "nič"]
+        answer: "šetrí"
+    items:
+      - key: "text-b1b:dream-1"
+        text: "Trabajo en una oficina en Madrid y gano un buen sueldo, pero no soy del todo feliz."
+        meaning: "Pracujem v kancelárii v Madride a mám dobrý plat, ale nie som úplne šťastná."
+      - key: "text-b1b:dream-2"
+        text: "Si pudiera elegir, viviría en un pueblo costero del norte."
+        meaning: "Keby som si mohla vybrať, žila by som v prímorskom mestečku na severe."
+      - key: "text-b1b:dream-3"
+        text: "Abriría una pequeña librería con un café, donde la gente pudiera leer tranquila."
+        meaning: "Otvorila by som malé kníhkupectvo s kaviarňou, kde by si ľudia mohli v pokoji čítať."
+      - key: "text-b1b:dream-4"
+        text: "No ganaría tanto dinero como ahora, pero tendría más tiempo para mí."
+        meaning: "Nezarábala by som toľko ako teraz, ale mala by som viac času pre seba."
+      - key: "text-b1b:dream-5"
+        text: "Mi pareja dice que es una buena idea, aunque le da un poco de miedo."
+        meaning: "Môj partner hovorí, že je to dobrý nápad, hoci ho to trochu desí."
+      - key: "text-b1b:dream-6"
+        text: "De momento, estoy ahorrando. Quizás algún día lo haga."
+        meaning: "Zatiaľ šetrím. Možno to raz urobím."

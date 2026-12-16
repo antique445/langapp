@@ -1,0 +1,208 @@
+# Čítanie A1: krátke texty zo slovíčok a gramatiky A1. Skupina = jeden text, položky = vety v poradí.
+# `glossary` = nové slová, `questions` = otázky na porozumenie (answer musí byť medzi options).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: es-a1-texts
+title: "Čítanie A1 – krátke texty"
+description: "Krátke texty o sebe, rodine, byte, bežnom dni a víkende s otázkami na porozumenie."
+level: A1
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "me"
+    title: "Predstavujem sa"
+    note: "Pablo píše o sebe."
+    glossary:
+      - { text: "Madrid", meaning: "Madrid (hlavné mesto Španielska)" }
+      - { text: "Barcelona", meaning: "Barcelona" }
+      - { text: "con", meaning: "s (niekým, niečím)" }
+    questions:
+      - question: "Odkiaľ je Pablo?"
+        options: ["z Madridu", "z Barcelony", "zo Sevilly", "z Mexika"]
+        answer: "z Madridu"
+      - question: "Koľko má rokov?"
+        options: ["20", "12", "15", "30"]
+        answer: "20"
+      - question: "S kým býva?"
+        options: ["s dvoma kamarátmi", "s rodičmi", "sám", "so sestrou"]
+        answer: "s dvoma kamarátmi"
+    items:
+      - key: "text:me-1"
+        text: "Hola, me llamo Pablo."
+        meaning: "Ahoj, volám sa Pablo."
+      - key: "text:me-2"
+        text: "Soy de Madrid, pero vivo en Barcelona."
+        meaning: "Som z Madridu, ale bývam v Barcelone."
+      - key: "text:me-3"
+        text: "Tengo veinte años y soy estudiante."
+        meaning: "Mám dvadsať rokov a som študent."
+      - key: "text:me-4"
+        text: "Estudio inglés y música."
+        meaning: "Študujem angličtinu a hudbu."
+      - key: "text:me-5"
+        text: "Vivo en un piso pequeño con dos amigos."
+        meaning: "Bývam v malom byte s dvoma kamarátmi."
+      - key: "text:me-6"
+        text: "Me gusta mucho el café."
+        meaning: "Veľmi rád pijem kávu."
+  - id: "family"
+    title: "Moja rodina"
+    note: "Lucía opisuje svoju rodinu."
+    glossary:
+      - { text: "el banco", meaning: "banka" }
+      - { text: "Juan, Lucía", meaning: "mená" }
+      - { text: "cerca del río", meaning: "blízko rieky (del = de + el)" }
+      - { text: "los domingos", meaning: "v nedeľu (každú)" }
+      - { text: "juntos", meaning: "spolu" }
+    questions:
+      - question: "Čo robí mama?"
+        options: ["je učiteľka", "pracuje v banke", "je lekárka", "je študentka"]
+        answer: "je učiteľka"
+      - question: "Koľko rokov má sestra?"
+        options: ["15", "20", "12", "5"]
+        answer: "15"
+      - question: "Kde bývajú starí rodičia?"
+        options: ["v starom dome blízko rieky", "v byte v centre", "pri mori", "v Madride"]
+        answer: "v starom dome blízko rieky"
+      - question: "Kedy jedia spolu?"
+        options: ["v nedeľu", "každý deň", "v sobotu", "v piatok"]
+        answer: "v nedeľu"
+    items:
+      - key: "text:family-1"
+        text: "Mi familia no es muy grande."
+        meaning: "Moja rodina nie je veľmi veľká."
+      - key: "text:family-2"
+        text: "Mi padre se llama Juan y trabaja en un banco."
+        meaning: "Môj otec sa volá Juan a pracuje v banke."
+      - key: "text:family-3"
+        text: "Mi madre es profesora."
+        meaning: "Moja mama je učiteľka."
+      - key: "text:family-4"
+        text: "Tengo una hermana. Se llama Lucía y tiene quince años."
+        meaning: "Mám sestru. Volá sa Lucía a má pätnásť rokov."
+      - key: "text:family-5"
+        text: "Mis abuelos viven en una casa vieja cerca del río."
+        meaning: "Starí rodičia bývajú v starom dome blízko rieky."
+      - key: "text:family-6"
+        text: "Los domingos comemos juntos."
+        meaning: "V nedeľu jeme spolu."
+  - id: "flat"
+    title: "Môj byt"
+    note: "Opis bytu v meste."
+    glossary:
+      - { text: "el centro", meaning: "centrum" }
+      - { text: "pero", meaning: "ale" }
+      - { text: "cocinar", meaning: "variť" }
+      - { text: "cerca de", meaning: "blízko (čoho)" }
+    questions:
+      - question: "Koľko izieb má byt?"
+        options: ["tri", "dve", "štyri", "jednu"]
+        answer: "tri"
+      - question: "Aká je jeho izba?"
+        options: ["malá, ale pekná", "veľká a nová", "stará", "veľká, ale tmavá"]
+        answer: "malá, ale pekná"
+      - question: "Čo robí rád?"
+        options: ["varí", "číta", "spieva", "športuje"]
+        answer: "varí"
+      - question: "Čo je na byte dobré?"
+        options: ["je blízko stanice", "je lacný", "je veľký", "má záhradu"]
+        answer: "je blízko stanice"
+    items:
+      - key: "text:flat-1"
+        text: "Vivo en un piso en el centro de la ciudad."
+        meaning: "Bývam v byte v centre mesta."
+      - key: "text:flat-2"
+        text: "El piso tiene tres habitaciones, una cocina y un baño."
+        meaning: "Byt má tri izby, kuchyňu a kúpeľňu."
+      - key: "text:flat-3"
+        text: "Mi habitación es pequeña, pero bonita."
+        meaning: "Moja izba je malá, ale pekná."
+      - key: "text:flat-4"
+        text: "En mi habitación hay una cama, una mesa y una silla."
+        meaning: "V mojej izbe je posteľ, stôl a stolička."
+      - key: "text:flat-5"
+        text: "La cocina es grande. Me gusta cocinar."
+        meaning: "Kuchyňa je veľká. Rád varím."
+      - key: "text:flat-6"
+        text: "El piso no es barato, pero está cerca de la estación."
+        meaning: "Byt nie je lacný, ale je blízko stanice."
+  - id: "day"
+    title: "Bežný deň"
+    note: "Marta opisuje svoj pracovný deň."
+    glossary:
+      - { text: "todos los días", meaning: "každý deň" }
+      - { text: "el trabajo", meaning: "práca" }
+      - { text: "de nueve a cinco", meaning: "od deviatej do piatej" }
+      - { text: "a la una", meaning: "o jednej" }
+      - { text: "con", meaning: "s" }
+      - { text: "los compañeros", meaning: "kolegovia" }
+      - { text: "por la tarde", meaning: "popoludní" }
+      - { text: "por la noche", meaning: "večer" }
+      - { text: "o", meaning: "alebo" }
+    questions:
+      - question: "Kde Marta pracuje?"
+        options: ["v obchode", "v hoteli", "v banke", "v škole"]
+        answer: "v obchode"
+      - question: "Ako chodí do práce?"
+        options: ["autobusom", "autom", "pešo", "vlakom"]
+        answer: "autobusom"
+      - question: "Dokedy pracuje?"
+        options: ["do piatej", "do deviatej", "do jednej", "do siedmej"]
+        answer: "do piatej"
+    items:
+      - key: "text:day-1"
+        text: "Trabajo en una tienda."
+        meaning: "Pracujem v obchode."
+      - key: "text:day-2"
+        text: "Todos los días voy al trabajo en autobús."
+        meaning: "Každý deň chodím do práce autobusom."
+      - key: "text:day-3"
+        text: "Trabajo de nueve a cinco."
+        meaning: "Pracujem od deviatej do piatej."
+      - key: "text:day-4"
+        text: "A la una como con mis compañeros."
+        meaning: "O jednej obedujem s kolegami."
+      - key: "text:day-5"
+        text: "Por la tarde estudio inglés."
+        meaning: "Popoludní sa učím po anglicky."
+      - key: "text:day-6"
+        text: "Por la noche leo un libro o escribo a mis amigos."
+        meaning: "Večer čítam knihu alebo píšem kamarátom."
+  - id: "weekend"
+    title: "Víkend"
+    note: "Plány na víkend (ir a + neurčitok)."
+    glossary:
+      - { text: "el sábado", meaning: "sobota" }
+      - { text: "la playa", meaning: "pláž" }
+      - { text: "al cine", meaning: "do kina" }
+      - { text: "el domingo", meaning: "nedeľa; v nedeľu" }
+      - { text: "con", meaning: "s" }
+      - { text: "descansar", meaning: "oddychovať" }
+    questions:
+      - question: "Kam pôjde v sobotu?"
+        options: ["na pláž", "do hôr", "k starým rodičom", "do práce"]
+        answer: "na pláž"
+      - question: "S kým?"
+        options: ["s bratom", "so sestrou", "s kamarátkou", "sám"]
+        answer: "s bratom"
+      - question: "Čo bude robiť v nedeľu?"
+        options: ["bude doma čítať a oddychovať", "pôjde do kina", "bude pracovať", "pôjde na pláž"]
+        answer: "bude doma čítať a oddychovať"
+    items:
+      - key: "text:weekend-1"
+        text: "Mañana es sábado."
+        meaning: "Zajtra je sobota."
+      - key: "text:weekend-2"
+        text: "Voy a ir a la playa con mi hermano."
+        meaning: "Pôjdem s bratom na pláž."
+      - key: "text:weekend-3"
+        text: "Vamos a comer en un restaurante bueno y barato."
+        meaning: "Najeme sa v dobrej a lacnej reštaurácii."
+      - key: "text:weekend-4"
+        text: "Por la tarde vamos a ir al cine."
+        meaning: "Popoludní pôjdeme do kina."
+      - key: "text:weekend-5"
+        text: "El domingo voy a estar en casa."
+        meaning: "V nedeľu budem doma."
+      - key: "text:weekend-6"
+        text: "Voy a leer y a descansar."
+        meaning: "Budem čítať a oddychovať."
