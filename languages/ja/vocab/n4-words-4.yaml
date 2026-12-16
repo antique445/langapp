@@ -1,0 +1,503 @@
+# Slovíčka smer N4, 4. časť: práca, príroda, pocity, domácnosť, mesto, zmena, opis, príslovky.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-words-4
+title: "Slovíčka N4 – 4. časť"
+description: "Práca a firma, príroda a pohromy, pocity, kuchyňa, mesto a doprava, zmena (なる, ふえる), opis (しんせつ, かんたん…) a príslovky."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "work"
+    title: "Práca a firma"
+    note: "しゅっちょう = služobná cesta: らいしゅう おおさか に しゅっちょう します."
+    items:
+      - key: vocab:shacho
+        text: "しゃちょう"
+        reading: "shachō"
+        meaning: "riaditeľ firmy"
+        kanji: "社長"
+      - key: vocab:bucho
+        text: "ぶちょう"
+        reading: "buchō"
+        meaning: "vedúci oddelenia"
+        kanji: "部長"
+      - key: vocab:jimusho
+        text: "じむしょ"
+        reading: "jimusho"
+        meaning: "kancelária"
+        kanji: "事務所"
+      - key: vocab:kaigishitsu
+        text: "かいぎしつ"
+        reading: "kaigishitsu"
+        meaning: "zasadačka"
+        kanji: "会議室"
+      - key: vocab:kyuryo
+        text: "きゅうりょう"
+        reading: "kyūryō"
+        meaning: "plat"
+        kanji: "給料"
+      - key: vocab:shutcho
+        text: "しゅっちょう"
+        reading: "shutchō"
+        meaning: "služobná cesta"
+        kanji: "出張"
+      - key: vocab:keikaku
+        text: "けいかく"
+        reading: "keikaku"
+        meaning: "plán (dlhodobý)"
+        kanji: "計画"
+      - key: vocab:shiryo
+        text: "しりょう"
+        reading: "shiryō"
+        meaning: "podklady, materiály"
+        kanji: "資料"
+      - key: vocab:pasokon
+        text: "パソコン"
+        reading: "pasokon"
+        meaning: "počítač"
+      - key: vocab:meeru
+        text: "メール"
+        reading: "mēru"
+        meaning: "e-mail"
+      - key: vocab:nyusu
+        text: "ニュース"
+        reading: "nyūsu"
+        meaning: "správy (v televízii)"
+      - key: vocab:mondai
+        text: "もんだい"
+        reading: "mondai"
+        meaning: "otázka, problém"
+        kanji: "問題"
+  - id: "nature"
+    title: "Príroda a pohromy"
+    note: "Japonsko má veľa zemetrasení (じしん) a tajfúnov (たいふう). さくら = japonská čerešňa; kvitne na jar."
+    items:
+      - key: vocab:taifu
+        text: "たいふう"
+        reading: "taifū"
+        meaning: "tajfún"
+        kanji: "台風"
+      - key: vocab:jishin
+        text: "じしん"
+        reading: "jishin"
+        meaning: "zemetrasenie"
+        kanji: "地震"
+      - key: vocab:kaji
+        text: "かじ"
+        reading: "kaji"
+        meaning: "požiar"
+        kanji: "火事"
+      - key: vocab:kuki
+        text: "くうき"
+        reading: "kūki"
+        meaning: "vzduch"
+        kanji: "空気"
+      - key: vocab:tsuki
+        text: "つき"
+        reading: "tsuki"
+        meaning: "mesiac (na oblohe)"
+        kanji: "月"
+      - key: vocab:hoshi
+        text: "ほし"
+        reading: "hoshi"
+        meaning: "hviezda"
+        kanji: "星"
+      - key: vocab:taiyo
+        text: "たいよう"
+        reading: "taiyō"
+        meaning: "slnko"
+        kanji: "太陽"
+      - key: vocab:mori
+        text: "もり"
+        reading: "mori"
+        meaning: "les"
+        kanji: "森"
+      - key: vocab:ike
+        text: "いけ"
+        reading: "ike"
+        meaning: "jazierko"
+        kanji: "池"
+      - key: vocab:shima
+        text: "しま"
+        reading: "shima"
+        meaning: "ostrov"
+        kanji: "島"
+      - key: vocab:sakura
+        text: "さくら"
+        reading: "sakura"
+        meaning: "sakura (čerešňa)"
+        kanji: "桜"
+      - key: vocab:saku
+        text: "さく"
+        reading: "saku"
+        meaning: "kvitnúť"
+        kanji: "咲く"
+  - id: "feelings-2"
+    title: "Pocity a vzťahy"
+    note: "しんぱいする = robiť si starosti; あんしんする = upokojiť sa (prestať sa báť). こまる = byť v úzkych, nevedieť si rady: こまって います."
+    items:
+      - key: vocab:shinpaisuru
+        text: "しんぱいする"
+        reading: "shinpai suru"
+        meaning: "robiť si starosti"
+        kanji: "心配する"
+      - key: vocab:anshinsuru
+        text: "あんしんする"
+        reading: "anshin suru"
+        meaning: "upokojiť sa"
+        kanji: "安心する"
+      - key: vocab:bikkurisuru
+        text: "びっくりする"
+        reading: "bikkuri suru"
+        meaning: "prekvapiť sa, zľaknúť sa"
+      - key: vocab:okoru
+        text: "おこる"
+        reading: "okoru"
+        meaning: "hnevať sa"
+        kanji: "怒る"
+      - key: vocab:homeru
+        text: "ほめる"
+        reading: "homeru"
+        meaning: "chváliť"
+        kanji: "褒める"
+      - key: vocab:shikaru
+        text: "しかる"
+        reading: "shikaru"
+        meaning: "karhať"
+        kanji: "叱る"
+      - key: vocab:yorokobu
+        text: "よろこぶ"
+        reading: "yorokobu"
+        meaning: "tešiť sa"
+        kanji: "喜ぶ"
+      - key: vocab:komaru
+        text: "こまる"
+        reading: "komaru"
+        meaning: "byť v úzkych"
+        kanji: "困る"
+      - key: vocab:nareru
+        text: "なれる"
+        reading: "nareru"
+        meaning: "zvyknúť si"
+        kanji: "慣れる"
+      - key: vocab:tanomu
+        text: "たのむ"
+        reading: "tanomu"
+        meaning: "požiadať (o niečo)"
+        kanji: "頼む"
+      - key: vocab:koe
+        text: "こえ"
+        reading: "koe"
+        meaning: "hlas"
+        kanji: "声"
+  - id: "home-2"
+    title: "Doma a v kuchyni"
+    note: "かたづける = odložiť veci na miesto, upratať. はし (箸) = paličky na jedenie; はし (橋) = most je iné slovo."
+    items:
+      - key: vocab:suteru
+        text: "すてる"
+        reading: "suteru"
+        meaning: "vyhodiť"
+        kanji: "捨てる"
+      - key: vocab:katazukeru
+        text: "かたづける"
+        reading: "katazukeru"
+        meaning: "upratať (veci)"
+        kanji: "片付ける"
+      - key: vocab:kazaru
+        text: "かざる"
+        reading: "kazaru"
+        meaning: "ozdobiť, vystaviť"
+        kanji: "飾る"
+      - key: vocab:naraberu
+        text: "ならべる"
+        reading: "naraberu"
+        meaning: "zoradiť, uložiť vedľa seba"
+        kanji: "並べる"
+      - key: vocab:wakasu
+        text: "わかす"
+        reading: "wakasu"
+        meaning: "zovrieť (vodu)"
+        kanji: "沸かす"
+      - key: vocab:yaku
+        text: "やく"
+        reading: "yaku"
+        meaning: "piecť, grilovať"
+        kanji: "焼く"
+      - key: vocab:naosu
+        text: "なおす"
+        reading: "naosu"
+        meaning: "opraviť"
+        kanji: "直す"
+      - key: vocab:osu
+        text: "おす"
+        reading: "osu"
+        meaning: "stlačiť, tlačiť"
+        kanji: "押す"
+      - key: vocab:botan
+        text: "ボタン"
+        reading: "botan"
+        meaning: "tlačidlo; gombík"
+      - key: vocab:gomi
+        text: "ごみ"
+        reading: "gomi"
+        meaning: "odpadky"
+      - key: vocab:sara
+        text: "さら"
+        reading: "sara"
+        meaning: "tanier"
+        kanji: "皿"
+      - key: vocab:hashi-chopsticks
+        text: "はし"
+        reading: "hashi"
+        meaning: "paličky na jedenie"
+        kanji: "箸"
+      - key: vocab:yogoreru
+        text: "よごれる"
+        reading: "yogoreru"
+        meaning: "zašpiniť sa"
+        kanji: "汚れる"
+  - id: "city"
+    title: "Mesto a doprava"
+    note: "しんごう = semafor; こうさてん = križovatka. どろぼう = zlodej, ぬすむ = ukradnúť."
+    items:
+      - key: vocab:kosaten
+        text: "こうさてん"
+        reading: "kōsaten"
+        meaning: "križovatka"
+        kanji: "交差点"
+      - key: vocab:shingo
+        text: "しんごう"
+        reading: "shingō"
+        meaning: "semafor"
+        kanji: "信号"
+      - key: vocab:kado
+        text: "かど"
+        reading: "kado"
+        meaning: "roh (ulice)"
+        kanji: "角"
+      - key: vocab:hashi-bridge
+        text: "はし"
+        reading: "hashi"
+        meaning: "most"
+        kanji: "橋"
+      - key: vocab:chushajo
+        text: "ちゅうしゃじょう"
+        reading: "chūshajō"
+        meaning: "parkovisko"
+        kanji: "駐車場"
+      - key: vocab:jiko
+        text: "じこ"
+        reading: "jiko"
+        meaning: "nehoda"
+        kanji: "事故"
+      - key: vocab:keisatsu
+        text: "けいさつ"
+        reading: "keisatsu"
+        meaning: "polícia"
+        kanji: "警察"
+      - key: vocab:dorobo
+        text: "どろぼう"
+        reading: "dorobō"
+        meaning: "zlodej"
+        kanji: "泥棒"
+      - key: vocab:nusumu
+        text: "ぬすむ"
+        reading: "nusumu"
+        meaning: "ukradnúť"
+        kanji: "盗む"
+      - key: vocab:fumu
+        text: "ふむ"
+        reading: "fumu"
+        meaning: "stúpiť (na niečo)"
+        kanji: "踏む"
+  - id: "change"
+    title: "Zmena a vnímanie"
+    note: "なる = stať sa: げんき に なる = uzdraviť sa, さむく なる = ochladiť sa. みえる / きこえる = byť vidieť / byť počuť (samo od seba, bez snahy)."
+    items:
+      - key: vocab:naru
+        text: "なる"
+        reading: "naru"
+        meaning: "stať sa"
+      - key: vocab:fueru
+        text: "ふえる"
+        reading: "fueru"
+        meaning: "pribudnúť, zvýšiť sa"
+        kanji: "増える"
+      - key: vocab:heru
+        text: "へる"
+        reading: "heru"
+        meaning: "ubudnúť, znížiť sa"
+        kanji: "減る"
+      - key: vocab:kawaru
+        text: "かわる"
+        reading: "kawaru"
+        meaning: "zmeniť sa"
+        kanji: "変わる"
+      - key: vocab:futoru
+        text: "ふとる"
+        reading: "futoru"
+        meaning: "pribrať, stučnieť"
+        kanji: "太る"
+      - key: vocab:yaseru
+        text: "やせる"
+        reading: "yaseru"
+        meaning: "schudnúť"
+        kanji: "痩せる"
+      - key: vocab:tariru
+        text: "たりる"
+        reading: "tariru"
+        meaning: "stačiť"
+        kanji: "足りる"
+      - key: vocab:nokoru
+        text: "のこる"
+        reading: "nokoru"
+        meaning: "zostať"
+        kanji: "残る"
+      - key: vocab:shiraberu
+        text: "しらべる"
+        reading: "shiraberu"
+        meaning: "zistiť, vyhľadať"
+        kanji: "調べる"
+      - key: vocab:yobu
+        text: "よぶ"
+        reading: "yobu"
+        meaning: "zavolať; pozvať"
+        kanji: "呼ぶ"
+      - key: vocab:mieru
+        text: "みえる"
+        reading: "mieru"
+        meaning: "byť vidieť"
+        kanji: "見える"
+      - key: vocab:kikoeru
+        text: "きこえる"
+        reading: "kikoeru"
+        meaning: "byť počuť"
+        kanji: "聞こえる"
+  - id: "describing-3"
+    title: "Opis 2"
+    note: "しんせつ, まじめ, ていねい, かんたん, ふくざつ, ひつよう a だいじ sú -な prídavné mená: しんせつ な ひと."
+    items:
+      - key: vocab:fukai
+        text: "ふかい"
+        reading: "fukai"
+        meaning: "hlboký"
+        kanji: "深い"
+      - key: vocab:utsukushii
+        text: "うつくしい"
+        reading: "utsukushii"
+        meaning: "krásny"
+        kanji: "美しい"
+      - key: vocab:hidoi
+        text: "ひどい"
+        reading: "hidoi"
+        meaning: "hrozný, krutý"
+      - key: vocab:sugoi
+        text: "すごい"
+        reading: "sugoi"
+        meaning: "úžasný, neuveriteľný"
+      - key: vocab:urusai
+        text: "うるさい"
+        reading: "urusai"
+        meaning: "hlučný; otravný"
+      - key: vocab:yawarakai
+        text: "やわらかい"
+        reading: "yawarakai"
+        meaning: "mäkký"
+        kanji: "柔らかい"
+      - key: vocab:katai
+        text: "かたい"
+        reading: "katai"
+        meaning: "tvrdý"
+        kanji: "固い"
+      - key: vocab:amai
+        text: "あまい"
+        reading: "amai"
+        meaning: "sladký"
+        kanji: "甘い"
+      - key: vocab:ooi
+        text: "おおい"
+        reading: "ōi"
+        meaning: "veľa (je ich veľa)"
+        kanji: "多い"
+      - key: vocab:sukunai
+        text: "すくない"
+        reading: "sukunai"
+        meaning: "málo"
+        kanji: "少ない"
+      - key: vocab:shinsetsu
+        text: "しんせつ"
+        reading: "shinsetsu"
+        meaning: "milý, ochotný"
+        kanji: "親切"
+      - key: vocab:majime
+        text: "まじめ"
+        reading: "majime"
+        meaning: "svedomitý, vážny"
+        kanji: "真面目"
+      - key: vocab:teinei
+        text: "ていねい"
+        reading: "teinei"
+        meaning: "zdvorilý; dôkladný"
+        kanji: "丁寧"
+      - key: vocab:kantan
+        text: "かんたん"
+        reading: "kantan"
+        meaning: "jednoduchý"
+        kanji: "簡単"
+      - key: vocab:fukuzatsu
+        text: "ふくざつ"
+        reading: "fukuzatsu"
+        meaning: "zložitý"
+        kanji: "複雑"
+      - key: vocab:hitsuyo
+        text: "ひつよう"
+        reading: "hitsuyō"
+        meaning: "potrebný"
+        kanji: "必要"
+      - key: vocab:daiji
+        text: "だいじ"
+        reading: "daiji"
+        meaning: "dôležitý"
+        kanji: "大事"
+  - id: "adverbs"
+    title: "Príslovky a spojky"
+    note: "なかなか so záporom = nie a nie: なかなか おぼえられません. ぜひ = určite (pri prosbe alebo pozvaní): ぜひ きて ください."
+    items:
+      - key: vocab:zehi
+        text: "ぜひ"
+        reading: "zehi"
+        meaning: "určite (prosím)"
+      - key: vocab:nakanaka
+        text: "なかなか"
+        reading: "nakanaka"
+        meaning: "dosť; (so záporom) nie a nie"
+      - key: vocab:hotondo
+        text: "ほとんど"
+        reading: "hotondo"
+        meaning: "takmer"
+      - key: vocab:daitai
+        text: "だいたい"
+        reading: "daitai"
+        meaning: "zhruba, väčšinou"
+      - key: vocab:kanarazu
+        text: "かならず"
+        reading: "kanarazu"
+        meaning: "určite, vždy"
+        kanji: "必ず"
+      - key: vocab:zutto
+        text: "ずっと"
+        reading: "zutto"
+        meaning: "stále, celý čas"
+      - key: vocab:hakkiri
+        text: "はっきり"
+        reading: "hakkiri"
+        meaning: "jasne, zreteľne"
+      - key: vocab:dakara
+        text: "だから"
+        reading: "dakara"
+        meaning: "preto"
+      - key: vocab:massugu
+        text: "まっすぐ"
+        reading: "massugu"
+        meaning: "rovno"

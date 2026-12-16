@@ -125,3 +125,17 @@ def distractors(language: Language, item: Item, count: int = 3) -> list[Item]:
         if len(chosen) == count:
             break
     return chosen
+
+
+def speaking_items(language: Language, learned: set[str], count: int = 10) -> list[Item]:
+    """Naučené vety na precvičenie hovorenia (povedz vetu podľa prekladu).
+
+    Prednosť majú vety z gramatiky a textov; kým ich je málo, doplnia sa slovíčka.
+    """
+    refs = [language.items[key] for key in learned if key in language.items]
+    sentences = [ref.item for ref in refs if ref.item.kind in ("sentences", "texts")]
+    words = [ref.item for ref in refs if ref.item.kind == "words" and ref.item.meaning]
+    chosen = random.sample(sentences, min(count, len(sentences)))
+    if len(chosen) < count:
+        chosen += random.sample(words, min(count - len(chosen), len(words)))
+    return chosen

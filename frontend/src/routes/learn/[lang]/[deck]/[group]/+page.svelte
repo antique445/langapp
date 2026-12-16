@@ -8,11 +8,12 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import { api, learningApi, type Group } from '#lib/api.ts';
+	import { api, learningApi, type Group, type Language } from '#lib/api.ts';
 	import Exercise from '#lib/components/Exercise.svelte';
 	import PronunciationCheck from '#lib/components/PronunciationCheck.svelte';
 	import SpeakButton from '#lib/components/SpeakButton.svelte';
 	import StrokeAnimation from '#lib/components/StrokeAnimation.svelte';
+	import ListeningText from '#lib/components/ListeningText.svelte';
 	import TextReading from '#lib/components/TextReading.svelte';
 	import WritingPad from '#lib/components/WritingPad.svelte';
 	import { lessonExercises, type Exercise as ExerciseData } from '#lib/exercises.ts';
@@ -26,6 +27,8 @@
 
 	let group = $state<Group | null>(null);
 	let locale = $state('');
+	let language = $state<Language | undefined>();
+	const spaced = $derived(language?.word_spacing ?? false);
 	let error = $state('');
 	let voiceMissing = $state(false);
 
@@ -40,7 +43,8 @@
 		Promise.all([learningApi.group(lang, deck, groupId), api.languages()])
 			.then(([loaded, languages]) => {
 				group = loaded;
-				locale = languages.find((l) => l.code === lang)?.speech_locale ?? lang;
+				language = languages.find((l) => l.code === lang);
+				locale = language?.speech_locale ?? lang;
 				// Zoznam hlasov sa v prehliadači načíta s oneskorením.
 				setTimeout(() => (voiceMissing = !hasVoice(locale)), 800);
 			})
@@ -85,11 +89,15 @@
 {:else}
 	<h1>{group.title}</h1>
 	{#if voiceMissing}
-		<p class="warning">{t('speech.noVoice')}</p>
+		<p class="warning">
+			{t('speech.noVoice', { language: (language?.name ?? lang).toLocaleLowerCase('sk') })}
+		</p>
 	{/if}
 
-	{#if phase === 'intro' && isText}
-		<TextReading {group} {lang} {locale} onfinish={() => void finish()} />
+	{#if phase === 'intro' && isText && group.listening}
+		<ListeningText {group} {lang} {locale} {spaced} onfinish={() => void finish()} />
+	{:else if phase === 'intro' && isText}
+		<TextReading {group} {lang} {locale} {spaced} onfinish={() => void finish()} />
 	{:else if phase === 'intro'}
 		<p class="muted">
 			{t('lesson.intro')} · {t('lesson.of', { n: index + 1, total: group.items.length })}
@@ -113,7 +121,7 @@
 			<article class="item">
 				<div class="head" class:word={item.kind === 'words' || item.kind === 'sentences'}>
 					<span class="character" class:sentence={item.kind === 'sentences'} {lang}>
-						{displayText(item)}
+						{displayText(item, spaced)}
 					</span>
 					<div>
 						{#if item.kind === 'kanji'}
@@ -131,11 +139,13 @@
 							<p class="muted">{item.reading}</p>
 						{:else}
 							{#if item.kana}<p class="reading" {lang}>{item.kana}</p>{/if}
-							<p class={item.kana ? 'muted' : 'reading'}>{item.reading}</p>
+							{#if item.reading}
+								<p class={item.kana ? 'muted' : 'reading'}>{item.reading}</p>
+							{/if}
 							{#if item.meaning}
 								<p class="meaning">{item.meaning}</p>
 							{/if}
-							<SpeakButton text={displayText(item)} {locale} />
+							<SpeakButton text={displayText(item, spaced)} {locale} />
 						{/if}
 					</div>
 				</div>
@@ -155,7 +165,7 @@
 						{#each item.examples as example (example.text)}
 							<li>
 								<span {lang}>{example.text}</span>
-								<span class="muted">{example.reading}</span> – {example.meaning}
+								{#if example.reading}<span class="muted">{example.reading}</span>{/if} – {example.meaning}
 								<SpeakButton text={example.text} {locale} />
 							</li>
 						{/each}
@@ -194,6 +204,8 @@
 				pool={group.items}
 				{lang}
 				{locale}
+				{spaced}
+				keyboard={language?.keyboard ?? []}
 				onresult={(result: { correct: boolean }) => (lastCorrect = result.correct)}
 				onnext={nextExercise}
 			/>
@@ -361,7 +373,10 @@
 		color: #fff;
 	}
 
+	/* a.primary má vyššiu špecifickosť ako .primary, preto farby zopakujeme. */
 	a.primary {
 		color: #fff;
+		background: #1f883d;
+		border-color: #1f883d;
 	}
 </style>
