@@ -65,11 +65,11 @@ groups:
     items:
       - key: grammar:invitation-1
         text: "いっしょ に えいが を みませんか"
-        reading: "issho ni eiga o mimasenka"
+        reading: "issho ni eiga o mimasen ka"
         meaning: "Nepozrieme si spolu film?"
       - key: grammar:invitation-2
         text: "こうえん を さんぽしませんか"
-        reading: "kōen o sanposhimasenka"
+        reading: "kōen o sanposhimasen ka"
         meaning: "Neprejdeme sa po parku?"
       - key: grammar:invitation-3
         text: "はい、 いきましょう"
@@ -102,11 +102,11 @@ groups:
         meaning: "Áno, môžete."
       - key: grammar:permission-4
         text: "ここ で およいでは いけません"
-        reading: "koko de oyoideha ikemasen"
+        reading: "koko de oyoide wa ikemasen"
         meaning: "Tu sa nesmie plávať."
       - key: grammar:permission-5
         text: "びょういん で でんわ を つかっては いけません"
-        reading: "byōin de denwa o tsukatteha ikemasen"
+        reading: "byōin de denwa o tsukatte wa ikemasen"
         meaning: "V nemocnici sa nesmie používať telefón."
   - id: "toki"
     title: "Keď: ～とき"
