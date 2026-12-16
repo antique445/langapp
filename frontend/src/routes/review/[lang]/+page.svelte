@@ -5,7 +5,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
-	import { api, learningApi, type DueCard } from '#lib/api.ts';
+	import { api, learningApi, type DueCard, type Language } from '#lib/api.ts';
 	import Exercise from '#lib/components/Exercise.svelte';
 	import { ratingFor } from '#lib/exercises.ts';
 	import { shuffle } from '#lib/random.ts';
@@ -17,6 +17,7 @@
 	let loaded = $state(false);
 	let reviewed = $state(0);
 	let locale = $state('');
+	let language = $state<Language | undefined>();
 	let error = $state('');
 	let run = $state(0);
 	let startedAt = Date.now();
@@ -31,7 +32,10 @@
 	$effect(() => {
 		api
 			.languages()
-			.then((languages) => (locale = languages.find((l) => l.code === lang)?.speech_locale ?? lang))
+			.then((languages) => {
+				language = languages.find((l) => l.code === lang);
+				locale = language?.speech_locale ?? lang;
+			})
 			.then(loadBatch)
 			.catch(() => (error = t('error.load')));
 	});
@@ -71,6 +75,8 @@
 			pool={[card.item, ...card.distractors]}
 			{lang}
 			{locale}
+			spaced={language?.word_spacing ?? false}
+			keyboard={language?.keyboard ?? []}
 			onresult={(result: { correct: boolean; mistakes: number }) =>
 				onresult(card, result.correct, result.mistakes)}
 			onnext={next}
