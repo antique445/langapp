@@ -34,3 +34,5 @@ decks:
   - kanji/n4-1.yaml
   - vocab/kanji-words-2.yaml
   - texts/texts-2.yaml
+  - vocab/n4-words-2.yaml
+  - grammar/n4-grammar-2.yaml

@@ -177,6 +177,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "kanji-n4-1",
         "kanji-words-2",
         "texts-2",
+        "n4-words-2",
+        "n4-grammar-2",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -340,3 +342,13 @@ def test_texts_with_kanji():
     assert item.text == "図書館 で 食べ物 を 食べては いけません。"
     assert item.kana == "としょかん で たべもの を たべては いけません。"
     assert item.reading == "Toshokan de tabemono o tabete wa ikemasen."
+
+
+def test_n4_second_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert sum(len(g.items) for g in language.decks["n4-words-2"].groups) == 68
+    grammar = language.decks["n4-grammar-2"]
+    assert len(grammar.groups) == 8
+    item = language.items["grammar:tara-1"].item
+    assert item.text.split() == ["あめ", "が", "ふったら、", "うち", "に", "います"]
+    assert item.reading == "ame ga futtara, uchi ni imasu"
