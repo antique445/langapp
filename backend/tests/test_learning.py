@@ -196,6 +196,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n4-grammar-5",
         "texts-5",
         "n4-listening-3",
+        "kanji-n4-4",
+        "kanji-words-5",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -527,3 +529,25 @@ def test_n4_fifth_part():
     assert sum(len(group.items) for group in grammar.groups) == 56
     reading = language.items["grammar:tame-ni-1"].item.reading
     assert reading == "nihon de hataraku tame ni, nihongo o benkyō shite imasu"
+
+
+def test_kanji_n4_fourth_part_and_words():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    items = [item for group in language.decks["kanji-n4-4"].groups for item in group.items]
+    assert len(items) == 70
+    for item in items:
+        assert item.char_strokes and item.examples and item.reading, item.key
+        assert item.text in item.examples[0].text, item.key
+    # Kanji bez bežného čítania on: v latinke je len kun.
+    assert language.items["kanji:箱"].item.reading == "hako"
+    known = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1", "kanji-n4-2", "kanji-n4-3", "kanji-n4-4")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    words = [item for group in language.decks["kanji-words-5"].groups for item in group.items]
+    assert len(words) == 87
+    for item in words:
+        assert item.kana and item.char_strokes, item.key
+        assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
