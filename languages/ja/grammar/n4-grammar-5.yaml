@@ -1,0 +1,294 @@
+# Gramatika smer N4, 5. časť: ～ことに する, ～ために, ～ところ, ～のに, ～ても, ～はず, ～て ある, ～し, ～まま, ～かた, ～らしい, ～ばかり.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-grammar-5
+title: "Gramatika N4 – 5. časť"
+description: "Rozhodnúť sa (～ことに する), aby (～ために), práve (～ところ, ～ばかり), hoci (～のに), aj keď (～ても), malo by (～はず), ～て ある, ～し, ～まま, ～かた a ～らしい."
+level: N4
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "koto-ni"
+    title: "Rozhodnúť sa: ～ことに する"
+    pattern: "～ことに します / ～ことに なりました"
+    explanation: "(slovníkový tvar / ～ない) こと に する = rozhodnúť sa (sám): りゅうがくする こと に しました = rozhodol som sa študovať v zahraničí.\n\n～こと に なる = bolo rozhodnuté (nie mnou, okolnosťami): かいぎ は げつようび に する こと に なりました.\n\n～こと に して います = mám zásadu, pravidelne: あまい もの を たべない こと に して います.\n\nこんど の しゅうまつ = tento (najbližší) víkend; スマホ = smartfón."
+    items:
+      - key: grammar:koto-ni-1
+        text: "らいねん にほん に りゅうがくする こと に しました"
+        reading: "rainen nihon ni ryūgaku suru koto ni shimashita"
+        meaning: "Rozhodol (rozhodla) som sa, že budúci rok pôjdem študovať do Japonska."
+      - key: grammar:koto-ni-2
+        text: "まいにち にほんご で にっき を かく こと に しました"
+        reading: "mainichi nihongo de nikki o kaku koto ni shimashita"
+        meaning: "Rozhodol som sa každý deň písať denník po japonsky."
+      - key: grammar:koto-ni-3
+        text: "こんど の しゅうまつ は どこ に も いかない こと に しました"
+        reading: "kondo no shūmatsu wa doko ni mo ikanai koto ni shimashita"
+        meaning: "Rozhodol som sa, že tento víkend nikam nepôjdem."
+      - key: grammar:koto-ni-4
+        text: "かいぎ は らいしゅう の げつようび に する こと に なりました"
+        reading: "kaigi wa raishū no getsuyōbi ni suru koto ni narimashita"
+        meaning: "Porada bude (rozhodlo sa) budúci pondelok."
+      - key: grammar:koto-ni-5
+        text: "ねる まえ に は スマホ を みない こと に して います"
+        reading: "neru mae ni wa sumaho o minai koto ni shite imasu"
+        meaning: "Pred spaním zásadne nepozerám do mobilu."
+  - id: "tame-ni"
+    title: "Aby, kvôli: ～ために"
+    pattern: "(slovník. tvar) ために / N の ために"
+    explanation: "～ために = aby, za účelom: にほん で はたらく ために、 にほんご を べんきょうして います. Pred ために stojí slovníkový tvar slovesa, ktoré vyjadruje vôľu.\n\nN の ために = pre (niekoho, niečo): かぞく の ために = pre rodinu, けんこう の ために = pre zdravie.\n\nMôže znamenať aj príčinu: かぜ の ために = kvôli prechladnutiu."
+    items:
+      - key: grammar:tame-ni-1
+        text: "にほん で はたらく ために、 にほんご を べんきょうして います"
+        reading: "nihon de hataraku tame ni, nihongo o benkyō shite imasu"
+        meaning: "Učím sa po japonsky, aby som mohol pracovať v Japonsku."
+      - key: grammar:tame-ni-2
+        text: "けんこう の ために、 まいあさ はしって います"
+        reading: "kenkō no tame ni, maiasa hashitte imasu"
+        meaning: "Pre zdravie každé ráno behám."
+      - key: grammar:tame-ni-3
+        text: "いえ を かう ために、 おかね を ためて います"
+        reading: "ie o kau tame ni, okane o tamete imasu"
+        meaning: "Šetrím, aby som si mohol kúpiť dom."
+      - key: grammar:tame-ni-4
+        text: "かぞく の ために、 いっしょうけんめい はたらきます"
+        reading: "kazoku no tame ni, isshōkenmei hatarakimasu"
+        meaning: "Pre rodinu pracujem zo všetkých síl."
+      - key: grammar:tame-ni-5
+        text: "かぜ の ために、 がっこう を やすみました"
+        reading: "kaze no tame ni, gakkō o yasumimashita"
+        meaning: "Kvôli prechladnutiu som nešiel do školy."
+  - id: "tokoro"
+    title: "Práve: ～ところ です"
+    pattern: "～る / ～て いる / ～た ところ です"
+    explanation: "ところ (miesto) vyjadruje aj okamih deja:\n• slovníkový tvar + ところ = práve idem (urobiť): でかける ところ です,\n• ～て いる ところ = práve robím: たべて いる ところ です,\n• ～た ところ = práve som (urobil): ついた ところ です.\n\nちょうど いま = práve teraz."
+    items:
+      - key: grammar:tokoro-1
+        text: "いま から でかける ところ です"
+        reading: "ima kara dekakeru tokoro desu"
+        meaning: "Práve idem von."
+      - key: grammar:tokoro-2
+        text: "いま ばんごはん を たべて いる ところ です"
+        reading: "ima bangohan o tabete iru tokoro desu"
+        meaning: "Práve večeriam."
+      - key: grammar:tokoro-3
+        text: "いま えき に ついた ところ です"
+        reading: "ima eki ni tsuita tokoro desu"
+        meaning: "Práve som prišiel na stanicu."
+      - key: grammar:tokoro-4
+        text: "これから しゅくだい を はじめる ところ です"
+        reading: "korekara shukudai o hajimeru tokoro desu"
+        meaning: "Práve sa idem pustiť do úlohy."
+      - key: grammar:tokoro-5
+        text: "ちょうど いま メール を よんで いる ところ です"
+        reading: "chōdo ima mēru o yonde iru tokoro desu"
+        meaning: "Práve teraz čítam e-mail."
+  - id: "noni"
+    title: "Hoci, a predsa: ～のに"
+    pattern: "(neformálny tvar) のに、 ～"
+    explanation: "～のに = hoci, a predsa (často s prekvapením alebo sklamaním): たくさん べんきょうした のに、 しけん に おちました.\n\nPri -な prídavných menách a podstatných menách: な のに: にちようび な のに = hoci je nedeľa."
+    items:
+      - key: grammar:noni-1
+        text: "たくさん べんきょうした のに、 しけん に おちました"
+        reading: "takusan benkyō shita noni, shiken ni ochimashita"
+        meaning: "Hoci som sa veľa učil, na skúške som neuspel."
+      - key: grammar:noni-2
+        text: "くすり を のんだ のに、 まだ なおりません"
+        reading: "kusuri o nonda noni, mada naorimasen"
+        meaning: "Hoci som si vzal liek, ešte sa mi neuľavilo."
+      - key: grammar:noni-3
+        text: "やくそく した のに、 かれ は きません でした"
+        reading: "yakusoku shita noni, kare wa kimasen deshita"
+        meaning: "Hoci to sľúbil, neprišiel."
+      - key: grammar:noni-4
+        text: "にちようび な のに、 かいしゃ に いかなければ なりません"
+        reading: "nichiyōbi na noni, kaisha ni ikanakereba narimasen"
+        meaning: "Hoci je nedeľa, musím ísť do práce."
+      - key: grammar:noni-5
+        text: "この みせ は たかい のに、 おいしくない です"
+        reading: "kono mise wa takai noni, oishikunai desu"
+        meaning: "Tento podnik je drahý, a pritom nie je dobrý."
+  - id: "temo"
+    title: "Aj keď: ～ても"
+    pattern: "～ても / ～くても / ～でも"
+    explanation: "～ても = aj keď, aj keby: あめ が ふっても、 でかけます. Tvorí sa z tvaru ～て + も.\n\n• -い prídavné mená: たかい → たかくても,\n• -な prídavné mená a podstatné mená: しずか でも.\n\nいくら ～ても = akokoľvek, nech by som…: いくら かんがえても、 わかりません."
+    items:
+      - key: grammar:temo-1
+        text: "あめ が ふっても、 でかけます"
+        reading: "ame ga futtemo, dekakemasu"
+        meaning: "Aj keby pršalo, pôjdem von."
+      - key: grammar:temo-2
+        text: "いくら かんがえても、 わかりません"
+        reading: "ikura kangaetemo, wakarimasen"
+        meaning: "Nech rozmýšľam akokoľvek, nerozumiem tomu."
+      - key: grammar:temo-3
+        text: "たかくても、 かいます"
+        reading: "takakutemo, kaimasu"
+        meaning: "Kúpim to, aj keby to bolo drahé."
+      - key: grammar:temo-4
+        text: "たくさん たべても、 ふとりません"
+        reading: "takusan tabetemo, futorimasen"
+        meaning: "Aj keď veľa jem, nepriberám."
+      - key: grammar:temo-5
+        text: "へや が しずか でも、 ねむれません"
+        reading: "heya ga shizuka demo, nemuremasen"
+        meaning: "Aj keď je v izbe ticho, nemôžem zaspať."
+  - id: "hazu"
+    title: "Malo by: ～はず です"
+    pattern: "(neformálny tvar) はず です"
+    explanation: "～はず です = malo by (to tak byť), podľa toho, čo viem: かれ は もう ついた はず です = už by mal byť na mieste.\n\n-な prídavné mená majú な, podstatné mená の: やすみ の はず です.\n\n～はず が ありません = to nie je možné. そんな = taký (ako ten, o ktorom hovoríš)."
+    items:
+      - key: grammar:hazu-1
+        text: "かれ は もう ついた はず です"
+        reading: "kare wa mō tsuita hazu desu"
+        meaning: "Už by mal byť na mieste."
+      - key: grammar:hazu-2
+        text: "かぎ は かばん の なか に ある はず です"
+        reading: "kagi wa kaban no naka ni aru hazu desu"
+        meaning: "Kľúč by mal byť v taške."
+      - key: grammar:hazu-3
+        text: "たなかさん は きょう やすみ の はず です"
+        reading: "Tanaka-san wa kyō yasumi no hazu desu"
+        meaning: "Tanaka by mal mať dnes voľno."
+      - key: grammar:hazu-4
+        text: "あの みせ は にちようび も あいて いる はず です"
+        reading: "ano mise wa nichiyōbi mo aite iru hazu desu"
+        meaning: "Ten obchod by mal mať otvorené aj v nedeľu."
+      - key: grammar:hazu-5
+        text: "そんな はず は ありません"
+        reading: "sonna hazu wa arimasen"
+        meaning: "To nie je možné."
+  - id: "te-aru"
+    title: "Je pripravené: ～て ある"
+    pattern: "(prechodné sloveso) ～て あります"
+    explanation: "～て あります opisuje stav, ktorý niekto zámerne pripravil: まど が あけて あります = okno je otvorené (niekto ho otvoril, aby…). Predmet má が.\n\nPorovnaj: まど が あいて います = okno je otvorené (len konštatujem stav)."
+    items:
+      - key: grammar:te-aru-1
+        text: "かべ に ちず が はって あります"
+        reading: "kabe ni chizu ga hatte arimasu"
+        meaning: "Na stene je nalepená mapa."
+      - key: grammar:te-aru-2
+        text: "まど が あけて あります"
+        reading: "mado ga akete arimasu"
+        meaning: "Okno je (nechané) otvorené."
+      - key: grammar:te-aru-3
+        text: "つくえ の うえ に メモ が おいて あります"
+        reading: "tsukue no ue ni memo ga oite arimasu"
+        meaning: "Na stole je položená poznámka."
+      - key: grammar:te-aru-4
+        text: "ビール は れいぞうこ に いれて あります"
+        reading: "bīru wa reizōko ni irete arimasu"
+        meaning: "Pivo je v chladničke (dal som ho tam)."
+      - key: grammar:te-aru-5
+        text: "へや の でんき は もう けして あります"
+        reading: "heya no denki wa mō keshite arimasu"
+        meaning: "Svetlo v izbe je už zhasnuté."
+  - id: "shi"
+    title: "A ešte: ～し、～し"
+    pattern: "(neformálny tvar) し、 ～"
+    explanation: "～し vymenúva dôvody alebo vlastnosti (a navyše, a ešte): えき から ちかい し、 やすい し = je blízko stanice a ešte aj lacný.\n\nPri -な prídavných menách a podstatných menách: だ し: あめ だ し、 さむい し.\n\nちかい = blízky (ちかく = blízko)."
+    items:
+      - key: grammar:shi-1
+        text: "この アパート は えき から ちかい し、 やすい し、 いい です ね"
+        reading: "kono apāto wa eki kara chikai shi, yasui shi, ii desu ne"
+        meaning: "Tento byt je blízko stanice, je lacný, je dobrý."
+      - key: grammar:shi-2
+        text: "きょう は あめ だ し、 さむい し、 うち に いましょう"
+        reading: "kyō wa ame da shi, samui shi, uchi ni imashō"
+        meaning: "Dnes prší a je zima, zostaňme doma."
+      - key: grammar:shi-3
+        text: "かれ は やさしい し、 おもしろい し、 にんき が あります"
+        reading: "kare wa yasashii shi, omoshiroi shi, ninki ga arimasu"
+        meaning: "Je milý aj zábavný, je obľúbený."
+      - key: grammar:shi-4
+        text: "じかん も ない し、 おかね も ない し、 りょこう は むり です"
+        reading: "jikan mo nai shi, okane mo nai shi, ryokō wa muri desu"
+        meaning: "Nemám čas ani peniaze, cestovanie nepripadá do úvahy."
+  - id: "mama"
+    title: "Tak, ako je: ～た まま"
+    pattern: "～た まま、 ～"
+    explanation: "～た まま = v nezmenenom stave, tak, ako je: でんき を つけた まま ねて しまいました = zaspal som so zapnutým svetlom.\n\nČasto opisuje niečo nezvyčajné alebo nesprávne."
+    items:
+      - key: grammar:mama-1
+        text: "でんき を つけた まま、 ねて しまいました"
+        reading: "denki o tsuketa mama, nete shimaimashita"
+        meaning: "Zaspal som so zapnutým svetlom."
+      - key: grammar:mama-2
+        text: "くつ を はいた まま、 へや に はいらないで ください"
+        reading: "kutsu o haita mama, heya ni hairanaide kudasai"
+        meaning: "Nevchádzajte do izby v topánkach."
+      - key: grammar:mama-3
+        text: "まど を あけた まま、 でかけました"
+        reading: "mado o aketa mama, dekakemashita"
+        meaning: "Odišiel som z domu a okno nechal otvorené."
+      - key: grammar:mama-4
+        text: "めがね を かけた まま、 シャワー を あびました"
+        reading: "megane o kaketa mama, shawā o abimashita"
+        meaning: "Osprchoval som sa s okuliarmi na nose."
+  - id: "kata"
+    title: "Ako na to, začať, dočítať: ～かた, ～はじめる"
+    pattern: "(kmeň) かた / はじめる / おわる / つづける"
+    explanation: "Kmeň slovesa (tvar ～ます bez ます) + かた = spôsob: よみかた = ako sa číta, かいかた = ako kúpiť.\n\nKmeň + はじめる = začať, + おわる = dokončiť, + つづける = pokračovať: ふりはじめる = začať pršať, よみおわる = dočítať, あるきつづける = ísť ďalej."
+    items:
+      - key: grammar:kata-1
+        text: "この かんじ の よみかた を おしえて ください"
+        reading: "kono kanji no yomikata o oshiete kudasai"
+        meaning: "Povedzte mi, prosím, ako sa číta toto kanji."
+      - key: grammar:kata-2
+        text: "きっぷ の かいかた が わかりません"
+        reading: "kippu no kaikata ga wakarimasen"
+        meaning: "Neviem, ako sa kupuje lístok."
+      - key: grammar:kata-3
+        text: "あめ が ふりはじめました"
+        reading: "ame ga furihajimemashita"
+        meaning: "Začalo pršať."
+      - key: grammar:kata-4
+        text: "この ほん は きのう よみおわりました"
+        reading: "kono hon wa kinō yomiowarimashita"
+        meaning: "Túto knihu som včera dočítal."
+      - key: grammar:kata-5
+        text: "いちじかん あるきつづけて、 つかれました"
+        reading: "ichijikan arukitsuzukete, tsukaremashita"
+        meaning: "Hodinu som išiel bez prestávky a som unavený."
+  - id: "rashii"
+    title: "Vraj, typický: ～らしい"
+    pattern: "(neformálny tvar) らしい / N らしい"
+    explanation: "～らしい = vraj, zdá sa (podľa toho, čo som počul alebo čítal): あした は あめ らしい です. Podstatné mená a -な prídavné mená sa pripájajú bez だ.\n\nN + らしい znamená aj typický, ako sa patrí: はる らしい ひ = deň typický pre jar (ひ = deň)."
+    items:
+      - key: grammar:rashii-1
+        text: "あした は あめ らしい です"
+        reading: "ashita wa ame rashii desu"
+        meaning: "Zajtra má vraj pršať."
+      - key: grammar:rashii-2
+        text: "たなかさん は らいげつ ひっこす らしい です"
+        reading: "Tanaka-san wa raigetsu hikkosu rashii desu"
+        meaning: "Tanaka sa vraj budúci mesiac sťahuje."
+      - key: grammar:rashii-3
+        text: "あの ひと は せんせい らしい です"
+        reading: "ano hito wa sensei rashii desu"
+        meaning: "Tamten človek je vraj učiteľ."
+      - key: grammar:rashii-4
+        text: "きょう は はる らしい あたたかい ひ です"
+        reading: "kyō wa haru rashii atatakai hi desu"
+        meaning: "Dnes je teplý deň, typicky jarný."
+  - id: "bakari"
+    title: "Práve som: ～た ばかり"
+    pattern: "～た ばかり です"
+    explanation: "～た ばかり = práve, len nedávno (som urobil): いま おきた ばかり です = práve som vstal. Na rozdiel od ～た ところ môže ísť aj o dlhší čas, ak ho hovoriaci vníma ako krátky: この くるま は かった ばかり です."
+    items:
+      - key: grammar:bakari-1
+        text: "いま おきた ばかり です"
+        reading: "ima okita bakari desu"
+        meaning: "Práve som vstal."
+      - key: grammar:bakari-2
+        text: "にほんご を ならいはじめた ばかり です"
+        reading: "nihongo o naraihajimeta bakari desu"
+        meaning: "S japončinou som len nedávno začal."
+      - key: grammar:bakari-3
+        text: "この くるま は かった ばかり です"
+        reading: "kono kuruma wa katta bakari desu"
+        meaning: "Toto auto som len nedávno kúpil."
+      - key: grammar:bakari-4
+        text: "ひっこして きた ばかり で、 まだ ともだち が いません"
+        reading: "hikkoshite kita bakari de, mada tomodachi ga imasen"
+        meaning: "Len nedávno som sa prisťahoval a ešte nemám kamarátov."

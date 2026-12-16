@@ -1,0 +1,288 @@
+# Počúvanie A1: krátke rozhovory. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí, `note` = rečník. Kľúč položky (key) je trvalý: nemeň ho.
+id: es-a1-listening
+title: "Počúvanie A1 – rozhovory"
+description: "Kaviareň, cesta, zoznámenie, trh, telefonát a hotel. Najprv len počúvaš, text uvidíš až po otázkach."
+level: A1
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "cafe"
+    title: "V kaviarni"
+    note: "Zákazník si objednáva raňajky v kaviarni."
+    glossary:
+      - { text: "tomar", meaning: "dať si (jedlo, pitie)" }
+      - { text: "quiere", meaning: "chce, želá si (od querer: quiero, quieres, quiere)" }
+      - { text: "con", meaning: "s" }
+      - { text: "algo más", meaning: "ešte niečo" }
+      - { text: "el bocadillo", meaning: "bageta, sendvič" }
+      - { text: "euros", meaning: "eurá" }
+      - { text: "aquí tiene", meaning: "nech sa páči" }
+    questions:
+      - question: "Čo si dá na pitie?"
+        options: ["kávu s mliekom", "čaj", "pomarančový džús", "vodu"]
+        answer: "kávu s mliekom"
+      - question: "Čo si dá na jedenie?"
+        options: ["bagetu so šunkou", "bagetu so syrom", "vajce", "ovocie"]
+        answer: "bagetu so šunkou"
+      - question: "Koľko platí?"
+        options: ["4 eurá", "2 eurá", "5 eur", "10 eur"]
+        answer: "4 eurá"
+    items:
+      - key: "listen:cafe-1"
+        text: "Hola, buenos días. ¿Qué quiere tomar?"
+        meaning: "Dobrý deň. Čo si dáte?"
+        note: "Čašníčka"
+      - key: "listen:cafe-2"
+        text: "Un café con leche, por favor."
+        meaning: "Kávu s mliekom, prosím."
+        note: "Zákazník"
+      - key: "listen:cafe-3"
+        text: "¿Algo más?"
+        meaning: "Ešte niečo?"
+        note: "Čašníčka"
+      - key: "listen:cafe-4"
+        text: "Sí, un bocadillo de jamón."
+        meaning: "Áno, bagetu so šunkou."
+        note: "Zákazník"
+      - key: "listen:cafe-5"
+        text: "Muy bien. Son cuatro euros."
+        meaning: "Dobre. Budú to štyri eurá."
+        note: "Čašníčka"
+      - key: "listen:cafe-6"
+        text: "Aquí tiene. Gracias."
+        meaning: "Nech sa páči. Ďakujem."
+        note: "Zákazník"
+  - id: "way"
+    title: "Kde je stanica?"
+    note: "Turista sa na ulici pýta na cestu."
+    glossary:
+      - { text: "cerca", meaning: "blízko" }
+      - { text: "todo recto", meaning: "rovno" }
+      - { text: "luego", meaning: "potom" }
+      - { text: "a la derecha", meaning: "doprava" }
+      - { text: "lejos", meaning: "ďaleko" }
+      - { text: "minutos a pie", meaning: "minút pešo" }
+      - { text: "muchas", meaning: "veľa (muchas gracias = ďakujem pekne)" }
+    questions:
+      - question: "Čo hľadá turista?"
+        options: ["stanicu", "hotel", "reštauráciu", "banku"]
+        answer: "stanicu"
+      - question: "Kadiaľ má ísť?"
+        options: ["rovno a potom doprava", "rovno a potom doľava", "doľava a potom rovno", "späť"]
+        answer: "rovno a potom doprava"
+      - question: "Ako je to ďaleko?"
+        options: ["päť minút pešo", "desať minút autobusom", "pol hodiny pešo", "veľmi ďaleko"]
+        answer: "päť minút pešo"
+    items:
+      - key: "listen:way-1"
+        text: "Perdón, ¿dónde está la estación?"
+        meaning: "Prepáčte, kde je stanica?"
+        note: "Turista"
+      - key: "listen:way-2"
+        text: "Está cerca. Todo recto y luego a la derecha."
+        meaning: "Je blízko. Rovno a potom doprava."
+        note: "Pani"
+      - key: "listen:way-3"
+        text: "¿Está lejos?"
+        meaning: "Je to ďaleko?"
+        note: "Turista"
+      - key: "listen:way-4"
+        text: "No, cinco minutos a pie."
+        meaning: "Nie, päť minút pešo."
+        note: "Pani"
+      - key: "listen:way-5"
+        text: "Muchas gracias."
+        meaning: "Ďakujem pekne."
+        note: "Turista"
+      - key: "listen:way-6"
+        text: "De nada."
+        meaning: "Niet za čo."
+        note: "Pani"
+  - id: "meeting"
+    title: "Zoznámenie"
+    note: "Marta a Tom sa stretnú na večierku."
+    glossary:
+      - { text: "Marta, Tom", meaning: "mená" }
+      - { text: "¿de dónde eres?", meaning: "odkiaľ si?" }
+      - { text: "Inglaterra", meaning: "Anglicko" }
+      - { text: "Londres", meaning: "Londýn" }
+      - { text: "haces", meaning: "robíš (od hacer)" }
+      - { text: "Salamanca", meaning: "Salamanca (univerzitné mesto)" }
+    questions:
+      - question: "Odkiaľ je Tom?"
+        options: ["z Anglicka", "z Ameriky", "zo Slovenska", "zo Španielska"]
+        answer: "z Anglicka"
+      - question: "Čo robí v Španielsku?"
+        options: ["študuje španielčinu", "pracuje v hoteli", "je na dovolenke", "učí angličtinu"]
+        answer: "študuje španielčinu"
+      - question: "V ktorom meste?"
+        options: ["v Salamanke", "v Madride", "v Barcelone", "v Londýne"]
+        answer: "v Salamanke"
+    items:
+      - key: "listen:meeting-1"
+        text: "Hola, soy Marta. ¿Cómo te llamas?"
+        meaning: "Ahoj, som Marta. Ako sa voláš?"
+        note: "Marta"
+      - key: "listen:meeting-2"
+        text: "Me llamo Tom. Encantado."
+        meaning: "Volám sa Tom. Teší ma."
+        note: "Tom"
+      - key: "listen:meeting-3"
+        text: "¿De dónde eres, Tom?"
+        meaning: "Odkiaľ si, Tom?"
+        note: "Marta"
+      - key: "listen:meeting-4"
+        text: "Soy de Inglaterra, de Londres."
+        meaning: "Som z Anglicka, z Londýna."
+        note: "Tom"
+      - key: "listen:meeting-5"
+        text: "¿Y qué haces en España?"
+        meaning: "A čo robíš v Španielsku?"
+        note: "Marta"
+      - key: "listen:meeting-6"
+        text: "Estudio español en Salamanca."
+        meaning: "Študujem španielčinu v Salamanke."
+        note: "Tom"
+  - id: "market"
+    title: "Na trhu"
+    note: "Zákazníčka nakupuje na trhu."
+    glossary:
+      - { text: "un kilo de", meaning: "kilo (čoho)" }
+      - { text: "¿qué quiere?", meaning: "čo si želáte?" }
+      - { text: "algo más", meaning: "ešte niečo" }
+      - { text: "euros", meaning: "eurá" }
+      - { text: "quiero", meaning: "chcem (od querer)" }
+      - { text: "un poco", meaning: "trochu" }
+      - { text: "solo", meaning: "len" }
+    questions:
+      - question: "Čo si kúpi?"
+        options: ["kilo jabĺk", "kilo syra", "chlieb", "vajcia"]
+        answer: "kilo jabĺk"
+      - question: "Koľko stojí syr?"
+        options: ["8 eur za kilo", "4 eurá za kilo", "10 eur za kilo", "2 eurá za kilo"]
+        answer: "8 eur za kilo"
+      - question: "Kúpi aj syr?"
+        options: ["nie, je trochu drahý", "áno, pol kila", "áno, kilo", "nie, nemajú ho"]
+        answer: "nie, je trochu drahý"
+    items:
+      - key: "listen:market-1"
+        text: "Buenos días. ¿Qué quiere?"
+        meaning: "Dobrý deň. Čo si želáte?"
+        note: "Predavač"
+      - key: "listen:market-2"
+        text: "Un kilo de manzanas, por favor."
+        meaning: "Kilo jabĺk, prosím."
+        note: "Zákazníčka"
+      - key: "listen:market-3"
+        text: "¿Algo más?"
+        meaning: "Ešte niečo?"
+        note: "Predavač"
+      - key: "listen:market-4"
+        text: "Sí, ¿cuánto cuesta el queso?"
+        meaning: "Áno, koľko stojí syr?"
+        note: "Zákazníčka"
+      - key: "listen:market-5"
+        text: "Ocho euros el kilo."
+        meaning: "Osem eur za kilo."
+        note: "Predavač"
+      - key: "listen:market-6"
+        text: "Es un poco caro. Solo quiero las manzanas."
+        meaning: "To je trochu drahé. Chcem len jablká."
+        note: "Zákazníčka"
+  - id: "phone"
+    title: "Ideme do kina?"
+    note: "Lucía volá kamarátovi Javimu."
+    glossary:
+      - { text: "¿Diga?", meaning: "haló (do telefónu)" }
+      - { text: "Javi", meaning: "Javi (meno)" }
+      - { text: "esta tarde", meaning: "dnes popoludní" }
+      - { text: "quieres", meaning: "chceš (od querer)" }
+      - { text: "conmigo", meaning: "so mnou" }
+      - { text: "buena idea", meaning: "dobrý nápad" }
+      - { text: "¿a qué hora?", meaning: "o koľkej?" }
+      - { text: "a las siete", meaning: "o siedmej" }
+      - { text: "del cine", meaning: "kina (de + el)" }
+      - { text: "haces", meaning: "robíš (od hacer)" }
+    questions:
+      - question: "Kam chce Lucía ísť?"
+        options: ["do kina", "do reštaurácie", "na pláž", "do obchodu"]
+        answer: "do kina"
+      - question: "O koľkej?"
+        options: ["o siedmej", "o piatej", "o deviatej", "o jednej"]
+        answer: "o siedmej"
+      - question: "Kde sa stretnú?"
+        options: ["pri vchode do kina", "na stanici", "u Lucíe doma", "v kaviarni"]
+        answer: "pri vchode do kina"
+    items:
+      - key: "listen:phone-1"
+        text: "¿Diga?"
+        meaning: "Haló?"
+        note: "Javi"
+      - key: "listen:phone-2"
+        text: "Hola, Javi, soy Lucía. ¿Qué haces esta tarde?"
+        meaning: "Ahoj, Javi, tu Lucía. Čo robíš dnes popoludní?"
+        note: "Lucía"
+      - key: "listen:phone-3"
+        text: "Nada. ¿Por qué?"
+        meaning: "Nič. Prečo?"
+        note: "Javi"
+      - key: "listen:phone-4"
+        text: "¿Quieres ir al cine conmigo?"
+        meaning: "Chceš ísť so mnou do kina?"
+        note: "Lucía"
+      - key: "listen:phone-5"
+        text: "Sí, ¡buena idea! ¿A qué hora?"
+        meaning: "Áno, dobrý nápad! O koľkej?"
+        note: "Javi"
+      - key: "listen:phone-6"
+        text: "A las siete, en la puerta del cine."
+        meaning: "O siedmej pri vchode do kina."
+        note: "Lucía"
+  - id: "hotel"
+    title: "V hoteli"
+    note: "Hosť prichádza do hotela."
+    glossary:
+      - { text: "la reserva", meaning: "rezervácia" }
+      - { text: "Pedro García", meaning: "meno" }
+      - { text: "para dos noches", meaning: "na dve noci" }
+      - { text: "¿a qué hora?", meaning: "o koľkej?" }
+      - { text: "de siete a diez", meaning: "od siedmej do desiatej" }
+      - { text: "el wifi", meaning: "wifi" }
+      - { text: "gratis", meaning: "zadarmo" }
+    questions:
+      - question: "Na koľko nocí má rezerváciu?"
+        options: ["na dve", "na jednu", "na tri", "na týždeň"]
+        answer: "na dve"
+      - question: "Kedy sú raňajky?"
+        options: ["od 7 do 10", "od 6 do 9", "od 8 do 11", "o desiatej"]
+        answer: "od 7 do 10"
+      - question: "Je v izbe wifi?"
+        options: ["áno, zadarmo", "áno, ale platí sa", "nie", "len v reštaurácii"]
+        answer: "áno, zadarmo"
+    items:
+      - key: "listen:hotel-1"
+        text: "Buenas tardes. Tengo una reserva. Me llamo Pedro García."
+        meaning: "Dobrý deň. Mám rezerváciu. Volám sa Pedro García."
+        note: "Hosť"
+      - key: "listen:hotel-2"
+        text: "Sí, una habitación para dos noches."
+        meaning: "Áno, izba na dve noci."
+        note: "Recepčná"
+      - key: "listen:hotel-3"
+        text: "¿A qué hora es el desayuno?"
+        meaning: "O koľkej sú raňajky?"
+        note: "Hosť"
+      - key: "listen:hotel-4"
+        text: "De siete a diez, en el restaurante."
+        meaning: "Od siedmej do desiatej v reštaurácii."
+        note: "Recepčná"
+      - key: "listen:hotel-5"
+        text: "¿Hay wifi en la habitación?"
+        meaning: "Je v izbe wifi?"
+        note: "Hosť"
+      - key: "listen:hotel-6"
+        text: "Sí, es gratis."
+        meaning: "Áno, je zadarmo."
+        note: "Recepčná"

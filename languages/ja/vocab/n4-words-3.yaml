@@ -1,0 +1,390 @@
+# Slovíčka smer N4, 3. časť: ľudia, nakupovanie, štúdium, pohyb a doprava, veci, slovesá, opis.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-words-3
+title: "Slovíčka N4 – 3. časť"
+description: "Ľudia, obchod, štúdium a kultúra, doprava, veci a zvieratá, ďalšie slovesá a opis (はやい, おなじ, たぶん…)."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "people"
+    title: "Ľudia"
+    items:
+      - key: vocab:jibun
+        text: "じぶん"
+        reading: "jibun"
+        meaning: "sám, seba"
+        kanji: "自分"
+      - key: vocab:minna
+        text: "みんな"
+        reading: "minna"
+        meaning: "všetci"
+      - key: vocab:okyakusan
+        text: "おきゃくさん"
+        reading: "okyakusan"
+        meaning: "zákazník; hosť"
+        kanji: "お客さん"
+      - key: vocab:tenin
+        text: "てんいん"
+        reading: "ten'in"
+        meaning: "predavač(ka)"
+        kanji: "店員"
+      - key: vocab:kaishain
+        text: "かいしゃいん"
+        reading: "kaishain"
+        meaning: "zamestnanec firmy"
+        kanji: "会社員"
+      - key: vocab:ryoshin
+        text: "りょうしん"
+        reading: "ryōshin"
+        meaning: "rodičia"
+        kanji: "両親"
+      - key: vocab:kare
+        text: "かれ"
+        reading: "kare"
+        meaning: "on; priateľ (chlapec)"
+        kanji: "彼"
+      - key: vocab:kanojo
+        text: "かのじょ"
+        reading: "kanojo"
+        meaning: "ona; priateľka"
+        kanji: "彼女"
+      - key: vocab:kokoro
+        text: "こころ"
+        reading: "kokoro"
+        meaning: "srdce, duša"
+        kanji: "心"
+      - key: vocab:chikara
+        text: "ちから"
+        reading: "chikara"
+        meaning: "sila"
+        kanji: "力"
+  - id: "shopping"
+    title: "Obchod a nakupovanie"
+    note: "おつり = výdavok (peniaze, ktoré dostaneš späť pri platení)."
+    items:
+      - key: vocab:uru
+        text: "うる"
+        reading: "uru"
+        meaning: "predávať"
+        kanji: "売る"
+      - key: vocab:uriba
+        text: "うりば"
+        reading: "uriba"
+        meaning: "oddelenie (v obchode)"
+        kanji: "売り場"
+      - key: vocab:shinamono
+        text: "しなもの"
+        reading: "shinamono"
+        meaning: "tovar"
+        kanji: "品物"
+      - key: vocab:nedan
+        text: "ねだん"
+        reading: "nedan"
+        meaning: "cena"
+        kanji: "値段"
+      - key: vocab:otsuri
+        text: "おつり"
+        reading: "otsuri"
+        meaning: "výdavok"
+      - key: vocab:saifu
+        text: "さいふ"
+        reading: "saifu"
+        meaning: "peňaženka"
+        kanji: "財布"
+      - key: vocab:kojo
+        text: "こうじょう"
+        reading: "kōjō"
+        meaning: "továreň"
+        kanji: "工場"
+      - key: vocab:yoji
+        text: "ようじ"
+        reading: "yōji"
+        meaning: "vybavovačka, povinnosť"
+        kanji: "用事"
+      - key: vocab:yotei
+        text: "よてい"
+        reading: "yotei"
+        meaning: "plán, program"
+        kanji: "予定"
+      - key: vocab:yakusoku
+        text: "やくそく"
+        reading: "yakusoku"
+        meaning: "sľub; dohodnuté stretnutie"
+        kanji: "約束"
+  - id: "study"
+    title: "Štúdium a kultúra"
+    items:
+      - key: vocab:kanji
+        text: "かんじ"
+        reading: "kanji"
+        meaning: "kanji"
+        kanji: "漢字"
+      - key: vocab:moji
+        text: "もじ"
+        reading: "moji"
+        meaning: "písmeno, znak"
+        kanji: "文字"
+      - key: vocab:bunka
+        text: "ぶんか"
+        reading: "bunka"
+        meaning: "kultúra"
+        kanji: "文化"
+      - key: vocab:bunpo
+        text: "ぶんぽう"
+        reading: "bunpō"
+        meaning: "gramatika"
+        kanji: "文法"
+      - key: vocab:hatsuon
+        text: "はつおん"
+        reading: "hatsuon"
+        meaning: "výslovnosť"
+        kanji: "発音"
+      - key: vocab:sakubun
+        text: "さくぶん"
+        reading: "sakubun"
+        meaning: "sloh, slohová práca"
+        kanji: "作文"
+      - key: vocab:jisho
+        text: "じしょ"
+        reading: "jisho"
+        meaning: "slovník"
+        kanji: "辞書"
+      - key: vocab:iken
+        text: "いけん"
+        reading: "iken"
+        meaning: "názor"
+        kanji: "意見"
+      - key: vocab:keiken
+        text: "けいけん"
+        reading: "keiken"
+        meaning: "skúsenosť"
+        kanji: "経験"
+      - key: vocab:imi
+        text: "いみ"
+        reading: "imi"
+        meaning: "význam"
+        kanji: "意味"
+  - id: "moving"
+    title: "Pohyb a doprava"
+    note: "かよう = chodiť niekam pravidelne (do školy, do práce). つく = doraziť: えき に つきました = prišiel som na stanicu."
+    items:
+      - key: vocab:tooru
+        text: "とおる"
+        reading: "tōru"
+        meaning: "prejsť (popri, cez)"
+        kanji: "通る"
+      - key: vocab:kayou
+        text: "かよう"
+        reading: "kayou"
+        meaning: "dochádzať (pravidelne)"
+        kanji: "通う"
+      - key: vocab:isogu
+        text: "いそぐ"
+        reading: "isogu"
+        meaning: "ponáhľať sa"
+        kanji: "急ぐ"
+      - key: vocab:susumu
+        text: "すすむ"
+        reading: "susumu"
+        meaning: "ísť vpred, napredovať"
+        kanji: "進む"
+      - key: vocab:hakobu
+        text: "はこぶ"
+        reading: "hakobu"
+        meaning: "niesť, prenášať"
+        kanji: "運ぶ"
+      - key: vocab:hikkosu
+        text: "ひっこす"
+        reading: "hikkosu"
+        meaning: "presťahovať sa"
+        kanji: "引っ越す"
+      - key: vocab:tsuku
+        text: "つく"
+        reading: "tsuku"
+        meaning: "doraziť, prísť"
+        kanji: "着く"
+      - key: vocab:okureru
+        text: "おくれる"
+        reading: "okureru"
+        meaning: "meškať"
+        kanji: "遅れる"
+      - key: vocab:shuppatsusuru
+        text: "しゅっぱつする"
+        reading: "shuppatsu suru"
+        meaning: "odísť, vyraziť"
+        kanji: "出発する"
+      - key: vocab:untensuru
+        text: "うんてんする"
+        reading: "unten suru"
+        meaning: "šoférovať"
+        kanji: "運転する"
+  - id: "things"
+    title: "Veci a zvieratá"
+    note: "おみやげ = darček z cesty (suvenír pre rodinu a kolegov)."
+    items:
+      - key: vocab:tegami
+        text: "てがみ"
+        reading: "tegami"
+        meaning: "list"
+        kanji: "手紙"
+      - key: vocab:kami
+        text: "かみ"
+        reading: "kami"
+        meaning: "papier"
+        kanji: "紙"
+      - key: vocab:yofuku
+        text: "ようふく"
+        reading: "yōfuku"
+        meaning: "oblečenie (západné)"
+        kanji: "洋服"
+      - key: vocab:kimono
+        text: "きもの"
+        reading: "kimono"
+        meaning: "kimono"
+        kanji: "着物"
+      - key: vocab:omiyage
+        text: "おみやげ"
+        reading: "omiyage"
+        meaning: "suvenír, darček z cesty"
+        kanji: "お土産"
+      - key: vocab:purezento
+        text: "プレゼント"
+        reading: "purezento"
+        meaning: "darček"
+      - key: vocab:ningyo
+        text: "にんぎょう"
+        reading: "ningyō"
+        meaning: "bábika"
+        kanji: "人形"
+      - key: vocab:dobutsu
+        text: "どうぶつ"
+        reading: "dōbutsu"
+        meaning: "zviera"
+        kanji: "動物"
+      - key: vocab:ushi
+        text: "うし"
+        reading: "ushi"
+        meaning: "krava"
+        kanji: "牛"
+      - key: vocab:hikari
+        text: "ひかり"
+        reading: "hikari"
+        meaning: "svetlo"
+        kanji: "光"
+  - id: "verbs-4"
+    title: "Slovesá: myslieť, zbierať, smiať sa"
+    note: "きる (切る) = krájať, strihať, je iné slovo ako きる (着る) = obliecť si. Rozlíšiš ich podľa kanji a vety."
+    items:
+      - key: vocab:kangaeru
+        text: "かんがえる"
+        reading: "kangaeru"
+        meaning: "premýšľať"
+        kanji: "考える"
+      - key: vocab:atsumeru
+        text: "あつめる"
+        reading: "atsumeru"
+        meaning: "zbierať"
+        kanji: "集める"
+      - key: vocab:tateru
+        text: "たてる"
+        reading: "tateru"
+        meaning: "stavať"
+        kanji: "建てる"
+      - key: vocab:shinu
+        text: "しぬ"
+        reading: "shinu"
+        meaning: "zomrieť"
+        kanji: "死ぬ"
+      - key: vocab:hiku
+        text: "ひく"
+        reading: "hiku"
+        meaning: "ťahať (かぜ を ひく = prechladnúť)"
+        kanji: "引く"
+      - key: vocab:kiru-cut
+        text: "きる"
+        reading: "kiru"
+        meaning: "krájať, strihať"
+        kanji: "切る"
+      - key: vocab:oboeru
+        text: "おぼえる"
+        reading: "oboeru"
+        meaning: "zapamätať si"
+        kanji: "覚える"
+      - key: vocab:warau
+        text: "わらう"
+        reading: "warau"
+        meaning: "smiať sa"
+        kanji: "笑う"
+      - key: vocab:naku
+        text: "なく"
+        reading: "naku"
+        meaning: "plakať"
+        kanji: "泣く"
+      - key: vocab:oku
+        text: "おく"
+        reading: "oku"
+        meaning: "položiť"
+        kanji: "置く"
+  - id: "describing-2"
+    title: "Opis a odhad"
+    note: "たぶん = asi, pravdepodobne; きっと = určite (silný odhad)."
+    items:
+      - key: vocab:hayai
+        text: "はやい"
+        reading: "hayai"
+        meaning: "skorý; rýchly"
+        kanji: "早い / 速い"
+      - key: vocab:osoi
+        text: "おそい"
+        reading: "osoi"
+        meaning: "neskorý; pomalý"
+        kanji: "遅い"
+      - key: vocab:hikui
+        text: "ひくい"
+        reading: "hikui"
+        meaning: "nízky"
+        kanji: "低い"
+      - key: vocab:onaji
+        text: "おなじ"
+        reading: "onaji"
+        meaning: "rovnaký"
+        kanji: "同じ"
+      - key: vocab:chigau
+        text: "ちがう"
+        reading: "chigau"
+        meaning: "líšiť sa; byť nesprávny"
+        kanji: "違う"
+      - key: vocab:tokubetsu
+        text: "とくべつ"
+        reading: "tokubetsu"
+        meaning: "zvláštny, výnimočný"
+        kanji: "特別"
+      - key: vocab:tokuni
+        text: "とくに"
+        reading: "tokuni"
+        meaning: "najmä"
+        kanji: "特に"
+      - key: vocab:benri
+        text: "べんり"
+        reading: "benri"
+        meaning: "praktický, pohodlný"
+        kanji: "便利"
+      - key: vocab:fuben
+        text: "ふべん"
+        reading: "fuben"
+        meaning: "nepraktický"
+        kanji: "不便"
+      - key: vocab:tadashii
+        text: "ただしい"
+        reading: "tadashii"
+        meaning: "správny"
+        kanji: "正しい"
+      - key: vocab:kitto
+        text: "きっと"
+        reading: "kitto"
+        meaning: "určite"
+      - key: vocab:tabun
+        text: "たぶん"
+        reading: "tabun"
+        meaning: "asi, pravdepodobne"

@@ -1,0 +1,230 @@
+# Čítanie B2, 1. časť: úvahy a názorové texty (si hubiera…, konjunktív, trpný rod, náhodné se).
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: es-b2-texts
+title: "Čítanie B2"
+description: "Keby som vtedy…, umelá inteligencia v práci, sucho na juhu, inzerát na spolubývajúceho a smolný deň."
+level: B2
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "regret"
+    title: "Keby som vtedy…"
+    note: "Úvaha o minulých rozhodnutiach (si hubiera…, habría…)."
+    glossary:
+      - { text: "a los dieciocho años", meaning: "v osemnástich" }
+      - { text: "la beca", meaning: "štipendium" }
+      - { text: "rechazar", meaning: "odmietnuť" }
+      - { text: "mi novia de entonces", meaning: "moja vtedajšia priateľka" }
+      - { text: "cobrar", meaning: "zarábať, dostávať (plat)" }
+      - { text: "a veces me pregunto", meaning: "niekedy sa pýtam sám seba" }
+      - { text: "sin embargo", meaning: "avšak" }
+    questions:
+      - question: "Čo mu ponúkli v osemnástich?"
+        options: ["štipendium v USA", "prácu v Madride", "byt v Londýne", "miesto v klube"]
+        answer: "štipendium v USA"
+      - question: "Prečo ponuku odmietol?"
+        options: ["nechcel sa odlúčiť od rodiny a priateľky", "nemal peniaze", "nevedel po anglicky", "bol chorý"]
+        answer: "nechcel sa odlúčiť od rodiny a priateľky"
+      - question: "Čo by sa nebolo stalo, keby odišiel?"
+        options: ["nespoznal by svoju ženu", "nenaučil by sa po anglicky", "nenašiel by si prácu", "nič"]
+        answer: "nespoznal by svoju ženu"
+      - question: "Ľutuje svoje rozhodnutie?"
+        options: ["nie", "áno, veľmi", "trochu", "nevie"]
+        answer: "nie"
+    items:
+      - key: "text-b2:regret-1"
+        text: "A los dieciocho años me ofrecieron una beca para estudiar en Estados Unidos, pero la rechacé."
+        meaning: "V osemnástich mi ponúkli štipendium na štúdium v Spojených štátoch, ale odmietol som ho."
+      - key: "text-b2:regret-2"
+        text: "No quería separarme de mi familia ni de mi novia de entonces."
+        meaning: "Nechcel som sa odlúčiť od rodiny ani od vtedajšej priateľky."
+      - key: "text-b2:regret-3"
+        text: "A veces me pregunto qué habría pasado si la hubiera aceptado."
+        meaning: "Niekedy sa pýtam sám seba, čo by sa bolo stalo, keby som ho bol prijal."
+      - key: "text-b2:regret-4"
+        text: "Quizás habría aprendido inglés perfectamente y ahora cobraría un sueldo mucho mejor."
+        meaning: "Možno by som sa bol naučil dokonale po anglicky a teraz by som zarábal oveľa viac."
+      - key: "text-b2:regret-5"
+        text: "Sin embargo, si me hubiera ido, no habría conocido a mi mujer."
+        meaning: "Keby som bol odišiel, nebol by som však spoznal svoju ženu."
+      - key: "text-b2:regret-6"
+        text: "Y si no la hubiera conocido, no tendría a mis dos hijos."
+        meaning: "A keby som ju nebol spoznal, nemal by som svoje dve deti."
+      - key: "text-b2:regret-7"
+        text: "Por eso, aunque a veces lo pienso, no me arrepiento de nada."
+        meaning: "Preto, hoci o tom niekedy premýšľam, nič neľutujem."
+  - id: "ai"
+    title: "Umelá inteligencia v práci"
+    note: "Názorový text (ventajas, inconvenientes, no obstante, ya que)."
+    glossary:
+      - { text: "cada vez más", meaning: "čoraz viac" }
+      - { text: "las tareas repetitivas", meaning: "opakujúce sa úlohy" }
+      - { text: "ahorrar tiempo", meaning: "ušetriť čas" }
+      - { text: "el puesto de trabajo", meaning: "pracovné miesto" }
+      - { text: "sustituir", meaning: "nahradiť" }
+      - { text: "formarse", meaning: "vzdelávať sa" }
+      - { text: "adaptarse", meaning: "prispôsobiť sa" }
+    questions:
+      - question: "Akú výhodu umelej inteligencie autor uvádza ako prvú?"
+        options: ["robí opakujúce sa úlohy", "je lacná", "nerobí chyby", "rozumie svetu"]
+        answer: "robí opakujúce sa úlohy"
+      - question: "Čoho sa ľudia boja?"
+        options: ["že im nahradí prácu", "že je drahá", "že je pomalá", "že je nebezpečná pre zdravie"]
+        answer: "že im nahradí prácu"
+      - question: "Prečo umelá inteligencia robí chyby?"
+        options: ["nerozumie svetu ako my", "je stará", "má málo údajov", "je pomalá"]
+        answer: "nerozumie svetu ako my"
+      - question: "Čo autor odporúča?"
+        options: ["ďalej sa vzdelávať a prispôsobiť sa", "nepoužívať ju", "zakázať ju", "nič"]
+        answer: "ďalej sa vzdelávať a prispôsobiť sa"
+    items:
+      - key: "text-b2:ai-1"
+        text: "Cada vez más empresas usan la inteligencia artificial en su trabajo diario."
+        meaning: "Čoraz viac firiem používa umelú inteligenciu v každodennej práci."
+      - key: "text-b2:ai-2"
+        text: "Una de sus ventajas es que puede hacer tareas repetitivas, de modo que los trabajadores ahorran tiempo."
+        meaning: "Jednou z jej výhod je, že dokáže robiť opakujúce sa úlohy, takže zamestnanci ušetria čas."
+      - key: "text-b2:ai-3"
+        text: "También ayuda a analizar grandes cantidades de datos en pocos segundos."
+        meaning: "Pomáha aj analyzovať veľké množstvo údajov za pár sekúnd."
+      - key: "text-b2:ai-4"
+        text: "No obstante, tiene inconvenientes: muchas personas temen que sustituya sus puestos de trabajo."
+        meaning: "Má však aj nevýhody: mnohí ľudia sa boja, že nahradí ich pracovné miesta."
+      - key: "text-b2:ai-5"
+        text: "Además, a veces comete errores, ya que no entiende el mundo como nosotros."
+        meaning: "Okrem toho niekedy robí chyby, keďže nerozumie svetu ako my."
+      - key: "text-b2:ai-6"
+        text: "En mi opinión, no hay que tenerle miedo, siempre que sepamos usarla bien."
+        meaning: "Podľa môjho názoru sa jej netreba báť, pokiaľ ju budeme vedieť dobre používať."
+      - key: "text-b2:ai-7"
+        text: "Por eso es importante que todos sigamos formándonos y nos adaptemos a los cambios."
+        meaning: "Preto je dôležité, aby sme sa všetci ďalej vzdelávali a prispôsobovali sa zmenám."
+  - id: "drought"
+    title: "Sucho na juhu"
+    note: "Text o klimatickej zmene (trpný rod, ya que, a menos que)."
+    glossary:
+      - { text: "los embalses", meaning: "vodné nádrže" }
+      - { text: "el nivel", meaning: "úroveň, hladina" }
+      - { text: "las restricciones", meaning: "obmedzenia" }
+      - { text: "regar", meaning: "polievať (e → ie)" }
+      - { text: "los agricultores", meaning: "poľnohospodári" }
+      - { text: "las cosechas", meaning: "úroda" }
+      - { text: "los expertos", meaning: "odborníci" }
+    questions:
+      - question: "Čo sa stalo minulý rok?"
+        options: ["veľké sucho", "povodne", "zemetrasenie", "silné búrky"]
+        answer: "veľké sucho"
+      - question: "Čo bolo zakázané?"
+        options: ["polievať záhrady a napúšťať bazény", "jazdiť autom", "variť", "cestovať"]
+        answer: "polievať záhrady a napúšťať bazény"
+      - question: "Koho to zasiahlo najviac?"
+        options: ["poľnohospodárov", "turistov", "študentov", "rybárov"]
+        answer: "poľnohospodárov"
+      - question: "Čo hovoria odborníci?"
+        options: ["suchá budú čoraz častejšie", "už sa to nebude opakovať", "je to normálne", "nič"]
+        answer: "suchá budú čoraz častejšie"
+    items:
+      - key: "text-b2:drought-1"
+        text: "El año pasado, el sur de España sufrió una de las peores sequías de su historia."
+        meaning: "Minulý rok zažil juh Španielska jedno z najhorších súch vo svojej histórii."
+      - key: "text-b2:drought-2"
+        text: "En algunos embalses, el nivel del agua bajó por debajo del veinte por ciento."
+        meaning: "V niektorých nádržiach klesla hladina vody pod dvadsať percent."
+      - key: "text-b2:drought-3"
+        text: "En muchos pueblos se aprobaron restricciones: estaba prohibido regar los jardines y llenar las piscinas."
+        meaning: "V mnohých obciach schválili obmedzenia: bolo zakázané polievať záhrady a napúšťať bazény."
+      - key: "text-b2:drought-4"
+        text: "Los agricultores fueron los más afectados, ya que perdieron gran parte de sus cosechas."
+        meaning: "Najviac to zasiahlo poľnohospodárov, keďže prišli o veľkú časť úrody."
+      - key: "text-b2:drought-5"
+        text: "Según los expertos, estas sequías serán cada vez más frecuentes por el cambio climático."
+        meaning: "Podľa odborníkov budú tieto suchá pre klimatickú zmenu čoraz častejšie."
+      - key: "text-b2:drought-6"
+        text: "A menos que cambiemos nuestra forma de usar el agua, el problema será cada vez más grave."
+        meaning: "Ak nezmeníme spôsob, akým používame vodu, problém bude čoraz vážnejší."
+  - id: "flatmate"
+    title: "Hľadám spolubývajúceho"
+    note: "Inzerát (konjunktív vo vzťažných vetách)."
+    glossary:
+      - { text: "el compañero de piso", meaning: "spolubývajúci" }
+      - { text: "luminoso", meaning: "svetlý" }
+      - { text: "los gastos", meaning: "poplatky" }
+      - { text: "ordenado", meaning: "poriadny" }
+      - { text: "fumar", meaning: "fajčiť" }
+      - { text: "las mascotas", meaning: "domáce zvieratá" }
+      - { text: "interesados", meaning: "záujemcovia" }
+    questions:
+      - question: "Kde je byt?"
+        options: ["v Barcelone", "v Madride", "vo Valencii", "v Seville"]
+        answer: "v Barcelone"
+      - question: "Koľko je nájom?"
+        options: ["400 eur aj s poplatkami", "400 eur bez poplatkov", "500 eur", "300 eur"]
+        answer: "400 eur aj s poplatkami"
+      - question: "Akého spolubývajúceho hľadá?"
+        options: ["poriadneho nefajčiara", "kuchára", "študenta medicíny", "niekoho so psom"]
+        answer: "poriadneho nefajčiara"
+      - question: "Môže mať spolubývajúci zviera?"
+        options: ["áno, ak je pokojné", "nie", "len mačku", "len rybičky"]
+        answer: "áno, ak je pokojné"
+    items:
+      - key: "text-b2:flatmate-1"
+        text: "Busco compañero de piso en el barrio de Gracia, en Barcelona."
+        meaning: "Hľadám spolubývajúceho v štvrti Gracia v Barcelone."
+      - key: "text-b2:flatmate-2"
+        text: "La habitación es grande y luminosa, y el alquiler es de cuatrocientos euros con gastos incluidos."
+        meaning: "Izba je veľká a svetlá a nájom je štyristo eur aj s poplatkami."
+      - key: "text-b2:flatmate-3"
+        text: "Busco a alguien que sea ordenado y que no fume."
+        meaning: "Hľadám niekoho, kto je poriadny a nefajčí."
+      - key: "text-b2:flatmate-4"
+        text: "Prefiero una persona que trabaje o estudie, porque durante la semana me acuesto temprano."
+        meaning: "Uprednostňujem človeka, ktorý pracuje alebo študuje, pretože cez týždeň chodím skoro spať."
+      - key: "text-b2:flatmate-5"
+        text: "No me importa que tengas mascotas, siempre que sean tranquilas."
+        meaning: "Nevadí mi, ak máš domáce zviera, pokiaľ je pokojné."
+      - key: "text-b2:flatmate-6"
+        text: "Los interesados pueden escribirme un mensaje antes de que termine el mes."
+        meaning: "Záujemcovia mi môžu napísať správu do konca mesiaca."
+  - id: "bad-day"
+    title: "Ten deň sa mi nedarilo"
+    note: "Smolný deň (náhodné se: se me olvidó, se me cayó…)."
+    glossary:
+      - { text: "sonar", meaning: "zvoniť" }
+      - { text: "el despertador", meaning: "budík" }
+      - { text: "con prisa", meaning: "v zhone" }
+      - { text: "la cartera", meaning: "peňaženka" }
+      - { text: "mancharse", meaning: "zašpiniť sa" }
+      - { text: "la camisa", meaning: "košeľa" }
+      - { text: "por si fuera poco", meaning: "a akoby to nestačilo" }
+    questions:
+      - question: "Prečo sa zobudil neskoro?"
+        options: ["nezazvonil budík", "bol chorý", "pozeral film do noci", "nebol doma"]
+        answer: "nezazvonil budík"
+      - question: "Čo zabudol doma?"
+        options: ["peňaženku", "mobil", "kľúče", "počítač"]
+        answer: "peňaženku"
+      - question: "Čo sa stalo v metre?"
+        options: ["spadla mu káva", "stratil sa", "zaspal", "stretol šéfa"]
+        answer: "spadla mu káva"
+      - question: "Ako sa deň skončil?"
+        options: ["dobrou večerou", "hádkou", "v nemocnici", "v práci"]
+        answer: "dobrou večerou"
+    items:
+      - key: "text-b2:bad-day-1"
+        text: "El lunes no sonó el despertador y me desperté tarde."
+        meaning: "V pondelok nezazvonil budík a zobudil som sa neskoro."
+      - key: "text-b2:bad-day-2"
+        text: "Salí de casa con prisa y se me olvidó la cartera."
+        meaning: "Vyšiel som z domu v zhone a zabudol som si peňaženku."
+      - key: "text-b2:bad-day-3"
+        text: "En el metro se me cayó el café y se me manchó la camisa."
+        meaning: "V metre mi spadla káva a zašpinila sa mi košeľa."
+      - key: "text-b2:bad-day-4"
+        text: "Por si fuera poco, en la oficina se me estropeó el ordenador justo antes de una reunión importante."
+        meaning: "A akoby to nestačilo, v kancelárii sa mi tesne pred dôležitou poradou pokazil počítač."
+      - key: "text-b2:bad-day-5"
+        text: "Mi jefe me miró como si todo fuera culpa mía."
+        meaning: "Šéf sa na mňa pozrel, ako keby to všetko bola moja vina."
+      - key: "text-b2:bad-day-6"
+        text: "Por la noche, mi compañera me preparó una cena riquísima y por fin me reí."
+        meaning: "Večer mi spolubývajúca pripravila výbornú večeru a konečne som sa zasmial."

@@ -135,7 +135,7 @@ groups:
         kanji: "知る"
       - key: vocab:omo
         text: "おもう"
-        reading: "omō"
+        reading: "omou"
         meaning: "myslieť si"
         kanji: "思う"
       - key: vocab:wakaru
@@ -145,27 +145,27 @@ groups:
         kanji: "分かる"
       - key: vocab:kekkonsuru
         text: "けっこんする"
-        reading: "kekkonsuru"
+        reading: "kekkon suru"
         meaning: "oženiť sa, vydať sa"
         kanji: "結婚する"
       - key: vocab:ryokosuru
         text: "りょこうする"
-        reading: "ryokōsuru"
+        reading: "ryokō suru"
         meaning: "cestovať"
         kanji: "旅行する"
       - key: vocab:sanposuru
         text: "さんぽする"
-        reading: "sanposuru"
+        reading: "sanpo suru"
         meaning: "prechádzať sa"
         kanji: "散歩する"
       - key: vocab:sojisuru
         text: "そうじする"
-        reading: "sōjisuru"
+        reading: "sōji suru"
         meaning: "upratovať"
         kanji: "掃除する"
       - key: vocab:sentakusuru
         text: "せんたくする"
-        reading: "sentakusuru"
+        reading: "sentaku suru"
         meaning: "prať (bielizeň)"
         kanji: "洗濯する"
   - id: "hobbies"
