@@ -167,11 +167,18 @@ def test_second_batch_of_vocabulary_and_grammar():
         "n5-grammar-verbs",
         "n5-describing",
         "n5-grammar-adjectives",
+        "n5-more",
+        "n5-grammar-more",
         "n5-texts",
         "kanji-n5",
         "n5-kanji-words",
         "n4-verbs",
         "n4-verb-forms",
+        "kanji-n4-1",
+        "kanji-words-2",
+        "texts-2",
+        "n4-words-2",
+        "n4-grammar-2",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -287,3 +294,61 @@ def test_n4_verbs_and_verb_forms():
     item = language.items["grammar:te-sequence-1"].item
     assert item.text.split() == ["あさ", "おきて、", "シャワー", "を", "あびます"]
     assert item.reading == "asa okite, shawā o abimasu"
+
+
+def test_fourth_batch_of_vocabulary_and_grammar():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert sum(len(g.items) for g in language.decks["n5-more"].groups) == 90
+    assert language.items["vocab:kazoku"].item.kanji == "家族"
+    grammar = language.decks["n5-grammar-more"]
+    assert len(grammar.groups) == 7
+    item = language.items["grammar:giving-3"].item
+    assert item.text.split() == ["あね", "が", "わたし", "に", "かばん", "を", "くれました"]
+
+
+def test_kanji_n4_first_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["kanji-n4-1"]
+    items = [item for group in deck.groups for item in group.items]
+    assert len(items) == 94 and deck.level == "N4"
+    for item in items:
+        assert item.meaning and item.strokes, item.key
+        assert item.examples and item.text in item.examples[0].text, item.key
+    assert language.items["kanji:家"].item.kunyomi == ["いえ", "うち", "や"]
+
+
+def test_kanji_words_second_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["kanji-words-2"]
+    items = [item for group in deck.groups for item in group.items]
+    assert len(items) == 98
+    known_kanji = {
+        item.text
+        for deck_id in ("kanji-n5", "kanji-n4-1")
+        for group in language.decks[deck_id].groups
+        for item in group.items
+    }
+    for item in items:
+        assert all(char in known_kanji for char in item.text if "\u4e00" <= char <= "\u9fff")
+        original = language.items["vocab:" + item.key.split(":", 1)[1]].item
+        assert item.kana == original.text and item.meaning == original.meaning
+
+
+def test_texts_with_kanji():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    deck = language.decks["texts-2"]
+    assert len(deck.groups) == 8
+    item = language.items["text2:library-2"].item
+    assert item.text == "図書館 で 食べ物 を 食べては いけません。"
+    assert item.kana == "としょかん で たべもの を たべては いけません。"
+    assert item.reading == "Toshokan de tabemono o tabete wa ikemasen."
+
+
+def test_n4_second_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    assert sum(len(g.items) for g in language.decks["n4-words-2"].groups) == 68
+    grammar = language.decks["n4-grammar-2"]
+    assert len(grammar.groups) == 8
+    item = language.items["grammar:tara-1"].item
+    assert item.text.split() == ["あめ", "が", "ふったら、", "うち", "に", "います"]
+    assert item.reading == "ame ga futtara, uchi ni imasu"
