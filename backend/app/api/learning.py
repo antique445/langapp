@@ -56,6 +56,8 @@ def _preview(group: Group) -> str:
     """Krátka ukážka obsahu lekcie: gramatický vzor, znaky oddelené medzerou, slová čiarkou."""
     if group.pattern:
         return group.pattern
+    if group.listening:
+        return "🎧"  # text na počúvanie sa vopred neprezrádza
     if group.items and group.items[0].kind == "texts":
         first = "".join(group.items[0].text.split())
         return first if len(first) <= 16 else first[:16] + "…"
@@ -107,6 +109,19 @@ def learn_group(
     """Lekcia dokončená: položky skupiny sa zaradia do opakovania."""
     group = _group(_language(request, code), deck_id, group_id)
     return LearnResult(created=learning.learn_group(db, user, code, group))
+
+
+@router.get("/languages/{code}/speaking", response_model=list[Item])
+def speaking_items(
+    code: str,
+    request: Request,
+    db: DbSession,
+    user: CurrentUser,
+    count: int = Query(default=10, ge=1, le=50),
+) -> list[Item]:
+    """Náhodné naučené vety na hovorenie: používateľ ich povie podľa prekladu."""
+    language = _language(request, code)
+    return learning.speaking_items(language, learning.learned_keys(db, user, code), count)
 
 
 # --- Opakovanie -------------------------------------------------------------

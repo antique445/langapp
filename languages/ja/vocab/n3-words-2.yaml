@@ -1,0 +1,383 @@
+# Slovíčka N3, 2. časť: ekonomika a spoločnosť, médiá, práca a škola, pocity, slovesá, príslovky a opis.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n3-words-2
+title: "Slovíčka N3 – 2. časť"
+description: "Ekonomika a politika (けいざい, せんきょ…), médiá, práca a škola (しめきり, せきにん…), pocity (じしん, がまん…), slovesá N3, príslovky (ようやく, むしろ…) a opis."
+level: N3
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "economy-3"
+    title: "Ekonomika a spoločnosť"
+    note: "ゆしゅつ = vývoz × ゆにゅう = dovoz. ぶっか = ceny (koľko stojí život)."
+    items:
+      - key: vocab:keizai
+        text: "けいざい"
+        reading: "keizai"
+        meaning: "ekonomika, hospodárstvo"
+        kanji: "経済"
+      - key: vocab:seiji
+        text: "せいじ"
+        reading: "seiji"
+        meaning: "politika"
+        kanji: "政治"
+      - key: vocab:senkyo
+        text: "せんきょ"
+        reading: "senkyo"
+        meaning: "voľby"
+        kanji: "選挙"
+      - key: vocab:horitsu
+        text: "ほうりつ"
+        reading: "hōritsu"
+        meaning: "zákon"
+        kanji: "法律"
+      - key: vocab:zeikin
+        text: "ぜいきん"
+        reading: "zeikin"
+        meaning: "daň"
+        kanji: "税金"
+      - key: vocab:bukka
+        text: "ぶっか"
+        reading: "bukka"
+        meaning: "ceny, životné náklady"
+        kanji: "物価"
+      - key: vocab:shohin
+        text: "しょうひん"
+        reading: "shōhin"
+        meaning: "tovar"
+        kanji: "商品"
+      - key: vocab:yushutsu
+        text: "ゆしゅつ"
+        reading: "yushutsu"
+        meaning: "vývoz, export"
+        kanji: "輸出"
+      - key: vocab:yunyu
+        text: "ゆにゅう"
+        reading: "yunyū"
+        meaning: "dovoz, import"
+        kanji: "輸入"
+      - key: vocab:sangyo
+        text: "さんぎょう"
+        reading: "sangyō"
+        meaning: "priemysel"
+        kanji: "産業"
+      - key: vocab:nogyo
+        text: "のうぎょう"
+        reading: "nōgyō"
+        meaning: "poľnohospodárstvo"
+        kanji: "農業"
+      - key: vocab:kokumin
+        text: "こくみん"
+        reading: "kokumin"
+        meaning: "občania (štátu), národ"
+        kanji: "国民"
+  - id: "media-3"
+    title: "Médiá a správy"
+    note: "アンケート = dotazník (z francúzskeho enquête)."
+    items:
+      - key: vocab:kiji
+        text: "きじ"
+        reading: "kiji"
+        meaning: "článok"
+        kanji: "記事"
+      - key: vocab:bangumi
+        text: "ばんぐみ"
+        reading: "bangumi"
+        meaning: "(televízny) program"
+        kanji: "番組"
+      - key: vocab:kokoku
+        text: "こうこく"
+        reading: "kōkoku"
+        meaning: "reklama"
+        kanji: "広告"
+      - key: vocab:hoso
+        text: "ほうそう"
+        reading: "hōsō"
+        meaning: "vysielanie"
+        kanji: "放送"
+      - key: vocab:hyoban
+        text: "ひょうばん"
+        reading: "hyōban"
+        meaning: "povesť, reputácia"
+        kanji: "評判"
+      - key: vocab:happyo
+        text: "はっぴょう"
+        reading: "happyō"
+        meaning: "prezentácia, oznámenie (する)"
+        kanji: "発表"
+      - key: vocab:chosa
+        text: "ちょうさ"
+        reading: "chōsa"
+        meaning: "prieskum (する)"
+        kanji: "調査"
+      - key: vocab:anketo
+        text: "アンケート"
+        reading: "ankēto"
+        meaning: "dotazník"
+  - id: "work-3"
+    title: "Práca a škola"
+    note: "しめきり = termín odovzdania (uzávierka). ざんぎょう = nadčas: ざんぎょう する = robiť nadčas."
+    items:
+      - key: vocab:mokuteki
+        text: "もくてき"
+        reading: "mokuteki"
+        meaning: "cieľ, účel"
+        kanji: "目的"
+      - key: vocab:seiseki
+        text: "せいせき"
+        reading: "seiseki"
+        meaning: "známky, výsledky"
+        kanji: "成績"
+      - key: vocab:kadai
+        text: "かだい"
+        reading: "kadai"
+        meaning: "úloha, zadanie"
+        kanji: "課題"
+      - key: vocab:teishutsu
+        text: "ていしゅつ"
+        reading: "teishutsu"
+        meaning: "odovzdanie (する = odovzdať)"
+        kanji: "提出"
+      - key: vocab:sanka
+        text: "さんか"
+        reading: "sanka"
+        meaning: "účasť (する = zúčastniť sa)"
+        kanji: "参加"
+      - key: vocab:kyoryoku
+        text: "きょうりょく"
+        reading: "kyōryoku"
+        meaning: "spolupráca (する)"
+        kanji: "協力"
+      - key: vocab:sekinin
+        text: "せきにん"
+        reading: "sekinin"
+        meaning: "zodpovednosť"
+        kanji: "責任"
+      - key: vocab:shimekiri
+        text: "しめきり"
+        reading: "shimekiri"
+        meaning: "termín (uzávierka)"
+        kanji: "締め切り"
+      - key: vocab:shikaku
+        text: "しかく"
+        reading: "shikaku"
+        meaning: "kvalifikácia, oprávnenie"
+        kanji: "資格"
+      - key: vocab:mensetsu
+        text: "めんせつ"
+        reading: "mensetsu"
+        meaning: "pohovor"
+        kanji: "面接"
+      - key: vocab:zangyo
+        text: "ざんぎょう"
+        reading: "zangyō"
+        meaning: "nadčas (する)"
+        kanji: "残業"
+  - id: "feelings-3"
+    title: "Pocity a povaha"
+    note: "じしん (sebavedomie) a じしん (zemetrasenie) sa píšu rovnako kanou, ale iným kanji: 自信 × 地震."
+    items:
+      - key: vocab:kanjo
+        text: "かんじょう"
+        reading: "kanjō"
+        meaning: "emócia, cit"
+        kanji: "感情"
+      - key: vocab:seikaku
+        text: "せいかく"
+        reading: "seikaku"
+        meaning: "povaha"
+        kanji: "性格"
+      - key: vocab:jishin-confidence
+        text: "じしん"
+        reading: "jishin"
+        meaning: "sebavedomie"
+        kanji: "自信"
+      - key: vocab:yaruki
+        text: "やるき"
+        reading: "yaruki"
+        meaning: "motivácia, chuť do niečoho"
+        kanji: "やる気"
+      - key: vocab:manzoku
+        text: "まんぞく"
+        reading: "manzoku"
+        meaning: "spokojnosť (する = byť spokojný)"
+        kanji: "満足"
+      - key: vocab:gaman
+        text: "がまん"
+        reading: "gaman"
+        meaning: "znášať, vydržať (する)"
+        kanji: "我慢"
+      - key: vocab:kitai
+        text: "きたい"
+        reading: "kitai"
+        meaning: "očakávanie (する = očakávať)"
+        kanji: "期待"
+      - key: vocab:kokai
+        text: "こうかい"
+        reading: "kōkai"
+        meaning: "ľútosť (する = ľutovať)"
+        kanji: "後悔"
+      - key: vocab:kando
+        text: "かんどう"
+        reading: "kandō"
+        meaning: "dojatie (する = byť dojatý)"
+        kanji: "感動"
+      - key: vocab:kuyashii
+        text: "くやしい"
+        reading: "kuyashii"
+        meaning: "frustrujúce, je mi to ľúto (prehra)"
+        kanji: "悔しい"
+      - key: vocab:natsukashii
+        text: "なつかしい"
+        reading: "natsukashii"
+        meaning: "milé spomienky, nostalgický"
+        kanji: "懐かしい"
+  - id: "verbs-n3-2"
+    title: "Slovesá N3, 2. časť"
+    note: "ことわる = odmietnuť (pozvanie, prosbu); すすめる = odporučiť, ponúknuť."
+    items:
+      - key: vocab:nobiru
+        text: "のびる"
+        reading: "nobiru"
+        meaning: "rásť, predĺžiť sa"
+        kanji: "伸びる"
+      - key: vocab:matomeru
+        text: "まとめる"
+        reading: "matomeru"
+        meaning: "zhrnúť, dať dokopy"
+      - key: vocab:mitomeru
+        text: "みとめる"
+        reading: "mitomeru"
+        meaning: "uznať, priznať"
+        kanji: "認める"
+      - key: vocab:kotowaru
+        text: "ことわる"
+        reading: "kotowaru"
+        meaning: "odmietnuť"
+        kanji: "断る"
+      - key: vocab:utagau
+        text: "うたがう"
+        reading: "utagau"
+        meaning: "pochybovať, podozrievať"
+        kanji: "疑う"
+      - key: vocab:susumeru
+        text: "すすめる"
+        reading: "susumeru"
+        meaning: "odporučiť"
+        kanji: "勧める"
+      - key: vocab:tsutawaru
+        text: "つたわる"
+        reading: "tsutawaru"
+        meaning: "byť odovzdaný, rozšíriť sa"
+        kanji: "伝わる"
+      - key: vocab:kakawaru
+        text: "かかわる"
+        reading: "kakawaru"
+        meaning: "týkať sa, mať do činenia"
+        kanji: "関わる"
+      - key: vocab:sasaeru
+        text: "ささえる"
+        reading: "sasaeru"
+        meaning: "podporovať, držať"
+        kanji: "支える"
+      - key: vocab:tayoru
+        text: "たよる"
+        reading: "tayoru"
+        meaning: "spoliehať sa"
+        kanji: "頼る"
+      - key: vocab:yurusu
+        text: "ゆるす"
+        reading: "yurusu"
+        meaning: "odpustiť; dovoliť"
+        kanji: "許す"
+      - key: vocab:akiru
+        text: "あきる"
+        reading: "akiru"
+        meaning: "zunovať si, omrzieť"
+        kanji: "飽きる"
+  - id: "adverbs-n3-2"
+    title: "Príslovky N3, 2. časť"
+    note: "かえって = naopak (horšie, ako sa čakalo). わざわざ = špeciálne, s námahou (a pritom netreba)."
+    items:
+      - key: vocab:yoyaku
+        text: "ようやく"
+        reading: "yōyaku"
+        meaning: "konečne (po dlhom čase)"
+      - key: vocab:tsuini
+        text: "ついに"
+        reading: "tsuini"
+        meaning: "nakoniec, napokon"
+      - key: vocab:sassoku
+        text: "さっそく"
+        reading: "sassoku"
+        meaning: "hneď, bez otáľania"
+        kanji: "早速"
+      - key: vocab:ikinari
+        text: "いきなり"
+        reading: "ikinari"
+        meaning: "zrazu, náhle"
+      - key: vocab:mushiro
+        text: "むしろ"
+        reading: "mushiro"
+        meaning: "skôr, radšej"
+      - key: vocab:kaette
+        text: "かえって"
+        reading: "kaette"
+        meaning: "naopak, ešte horšie"
+      - key: vocab:yahari
+        text: "やはり"
+        reading: "yahari"
+        meaning: "predsa len, ako som čakal"
+      - key: vocab:narubeku
+        text: "なるべく"
+        reading: "narubeku"
+        meaning: "čo najviac, podľa možností"
+      - key: vocab:wazawaza
+        text: "わざわざ"
+        reading: "wazawaza"
+        meaning: "špeciálne, s námahou"
+      - key: vocab:moshikashitara
+        text: "もしかしたら"
+        reading: "moshikashitara"
+        meaning: "možno, ktovie"
+      - key: vocab:marude
+        text: "まるで"
+        reading: "marude"
+        meaning: "ako keby"
+      - key: vocab:sekkaku
+        text: "せっかく"
+        reading: "sekkaku"
+        meaning: "keď už (vzácna príležitosť)"
+  - id: "describing-n3-2"
+    title: "Opis"
+    note: "もったいない = škoda (plytvať niečím, čo má hodnotu)."
+    items:
+      - key: vocab:mottainai
+        text: "もったいない"
+        reading: "mottainai"
+        meaning: "škoda (plytvanie)"
+      - key: vocab:shikatanai
+        text: "しかたない"
+        reading: "shikatanai"
+        meaning: "nedá sa nič robiť"
+        kanji: "仕方ない"
+      - key: vocab:mezurashii
+        text: "めずらしい"
+        reading: "mezurashii"
+        meaning: "zriedkavý, nezvyčajný"
+        kanji: "珍しい"
+      - key: vocab:atarimae
+        text: "あたりまえ"
+        reading: "atarimae"
+        meaning: "samozrejmý"
+        kanji: "当たり前"
+      - key: vocab:seikaku-exact
+        text: "せいかく"
+        reading: "seikaku"
+        meaning: "presný"
+        kanji: "正確"
+      - key: vocab:yutaka
+        text: "ゆたか"
+        reading: "yutaka"
+        meaning: "bohatý, hojný (-な)"
+        kanji: "豊か"

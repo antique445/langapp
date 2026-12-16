@@ -1,0 +1,422 @@
+# Slovíčka smer N4, 5. časť: čas, život a štúdium, komunikácia, byt, slovesá, stav, ľudia, počasie.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-words-5
+title: "Slovíčka N4 – 5. časť"
+description: "Čas a príslovky (さっき, やっと), život a štúdium, komunikácia, byt, slovesá (つける, けす, おちる…), stav (あんぜん, むり), ľudia a počasie."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "time-2"
+    title: "Čas a príslovky"
+    note: "さっき = pred chvíľou; そろそろ = pomaly už (je čas): そろそろ かえりましょう. やっと = konečne (po dlhom čakaní)."
+    items:
+      - key: vocab:saikin
+        text: "さいきん"
+        reading: "saikin"
+        meaning: "v poslednom čase"
+        kanji: "最近"
+      - key: vocab:konoaida
+        text: "このあいだ"
+        reading: "konoaida"
+        meaning: "nedávno, onehdy"
+        kanji: "この間"
+      - key: vocab:korekara
+        text: "これから"
+        reading: "korekara"
+        meaning: "odteraz; teraz (idem)"
+      - key: vocab:atode
+        text: "あとで"
+        reading: "atode"
+        meaning: "neskôr, potom"
+        kanji: "後で"
+      - key: vocab:sakki
+        text: "さっき"
+        reading: "sakki"
+        meaning: "pred chvíľou"
+      - key: vocab:shibaraku
+        text: "しばらく"
+        reading: "shibaraku"
+        meaning: "chvíľu; dlho (しばらく です = dlho sme sa nevideli)"
+      - key: vocab:sorosoro
+        text: "そろそろ"
+        reading: "sorosoro"
+        meaning: "pomaly už"
+      - key: vocab:yatto
+        text: "やっと"
+        reading: "yatto"
+        meaning: "konečne"
+      - key: vocab:isshokenmei
+        text: "いっしょうけんめい"
+        reading: "isshōkenmei"
+        meaning: "zo všetkých síl"
+        kanji: "一生懸命"
+      - key: vocab:yasumi
+        text: "やすみ"
+        reading: "yasumi"
+        meaning: "voľno; prestávka; dovolenka"
+        kanji: "休み"
+  - id: "life"
+    title: "Život a štúdium"
+    note: "りゅうがく = štúdium v zahraničí; そつぎょう = ukončenie školy. S する sú to slovesá: りゅうがくする."
+    items:
+      - key: vocab:nyugaku
+        text: "にゅうがく"
+        reading: "nyūgaku"
+        meaning: "nástup do školy"
+        kanji: "入学"
+      - key: vocab:sotsugyo
+        text: "そつぎょう"
+        reading: "sotsugyō"
+        meaning: "ukončenie školy, promócia"
+        kanji: "卒業"
+      - key: vocab:ryugaku
+        text: "りゅうがく"
+        reading: "ryūgaku"
+        meaning: "štúdium v zahraničí"
+        kanji: "留学"
+      - key: vocab:junbi
+        text: "じゅんび"
+        reading: "junbi"
+        meaning: "príprava"
+        kanji: "準備"
+      - key: vocab:seikatsu
+        text: "せいかつ"
+        reading: "seikatsu"
+        meaning: "život (každodenný)"
+        kanji: "生活"
+      - key: vocab:shukan
+        text: "しゅうかん"
+        reading: "shūkan"
+        meaning: "zvyk"
+        kanji: "習慣"
+      - key: vocab:mokuhyo
+        text: "もくひょう"
+        reading: "mokuhyō"
+        meaning: "cieľ"
+        kanji: "目標"
+      - key: vocab:yume
+        text: "ゆめ"
+        reading: "yume"
+        meaning: "sen"
+        kanji: "夢"
+      - key: vocab:shorai
+        text: "しょうらい"
+        reading: "shōrai"
+        meaning: "budúcnosť"
+        kanji: "将来"
+      - key: vocab:nikki
+        text: "にっき"
+        reading: "nikki"
+        meaning: "denník"
+        kanji: "日記"
+      - key: vocab:kenko
+        text: "けんこう"
+        reading: "kenkō"
+        meaning: "zdravie"
+        kanji: "健康"
+      - key: vocab:okane
+        text: "おかね"
+        reading: "okane"
+        meaning: "peniaze"
+        kanji: "お金"
+  - id: "communication"
+    title: "Komunikácia"
+    note: "れんらく = kontakt, správa: れんらく して ください = ozvite sa. じょうだん = vtip, žart."
+    items:
+      - key: vocab:renraku
+        text: "れんらく"
+        reading: "renraku"
+        meaning: "kontakt, ozvať sa"
+        kanji: "連絡"
+      - key: vocab:henji
+        text: "へんじ"
+        reading: "henji"
+        meaning: "odpoveď"
+        kanji: "返事"
+      - key: vocab:sodan
+        text: "そうだん"
+        reading: "sōdan"
+        meaning: "porada, konzultácia"
+        kanji: "相談"
+      - key: vocab:uso
+        text: "うそ"
+        reading: "uso"
+        meaning: "lož"
+      - key: vocab:jodan
+        text: "じょうだん"
+        reading: "jōdan"
+        meaning: "vtip, žart"
+        kanji: "冗談"
+      - key: vocab:honto
+        text: "ほんとう"
+        reading: "hontō"
+        meaning: "pravda; naozaj"
+        kanji: "本当"
+      - key: vocab:tsutaeru
+        text: "つたえる"
+        reading: "tsutaeru"
+        meaning: "odovzdať (správu)"
+        kanji: "伝える"
+      - key: vocab:ayamaru
+        text: "あやまる"
+        reading: "ayamaru"
+        meaning: "ospravedlniť sa"
+        kanji: "謝る"
+      - key: vocab:memo
+        text: "メモ"
+        reading: "memo"
+        meaning: "poznámka"
+      - key: vocab:ninki
+        text: "にんき"
+        reading: "ninki"
+        meaning: "obľúbenosť (にんき が ある = je obľúbený)"
+        kanji: "人気"
+  - id: "home-3"
+    title: "Byt a veci"
+    items:
+      - key: vocab:apato
+        text: "アパート"
+        reading: "apāto"
+        meaning: "byt (v nájomnom dome)"
+      - key: vocab:kabe
+        text: "かべ"
+        reading: "kabe"
+        meaning: "stena"
+        kanji: "壁"
+      - key: vocab:katen
+        text: "カーテン"
+        reading: "kāten"
+        meaning: "záves"
+      - key: vocab:hikidashi
+        text: "ひきだし"
+        reading: "hikidashi"
+        meaning: "zásuvka (v stole)"
+        kanji: "引き出し"
+      - key: vocab:tana
+        text: "たな"
+        reading: "tana"
+        meaning: "polica"
+        kanji: "棚"
+      - key: vocab:kagami
+        text: "かがみ"
+        reading: "kagami"
+        meaning: "zrkadlo"
+        kanji: "鏡"
+      - key: vocab:hako
+        text: "はこ"
+        reading: "hako"
+        meaning: "krabica"
+        kanji: "箱"
+      - key: vocab:fukuro
+        text: "ふくろ"
+        reading: "fukuro"
+        meaning: "vrecko, taška"
+        kanji: "袋"
+      - key: vocab:bin
+        text: "びん"
+        reading: "bin"
+        meaning: "fľaša (sklenená)"
+        kanji: "瓶"
+      - key: vocab:taoru
+        text: "タオル"
+        reading: "taoru"
+        meaning: "uterák"
+  - id: "verbs-5"
+    title: "Slovesá: zapnúť, vypnúť, padnúť"
+    note: "つける ↔ けす = zapnúť ↔ vypnúť (svetlo, televízor). おちる = spadnúť (aj neurobiť skúšku), おとす = niečo zhodiť, stratiť. めがね を かける = nasadiť si okuliare; くつ を はく = obuť si topánky."
+    items:
+      - key: vocab:tsukeru
+        text: "つける"
+        reading: "tsukeru"
+        meaning: "zapnúť (svetlo)"
+      - key: vocab:kesu
+        text: "けす"
+        reading: "kesu"
+        meaning: "vypnúť; zmazať"
+        kanji: "消す"
+      - key: vocab:ireru
+        text: "いれる"
+        reading: "ireru"
+        meaning: "vložiť, dať dnu"
+        kanji: "入れる"
+      - key: vocab:ochiru
+        text: "おちる"
+        reading: "ochiru"
+        meaning: "spadnúť; neuspieť (pri skúške)"
+        kanji: "落ちる"
+      - key: vocab:otosu
+        text: "おとす"
+        reading: "otosu"
+        meaning: "zhodiť; stratiť"
+        kanji: "落とす"
+      - key: vocab:hiro
+        text: "ひろう"
+        reading: "hirō"
+        meaning: "zdvihnúť (zo zeme), nájsť"
+        kanji: "拾う"
+      - key: vocab:watasu
+        text: "わたす"
+        reading: "watasu"
+        meaning: "odovzdať"
+        kanji: "渡す"
+      - key: vocab:todoku
+        text: "とどく"
+        reading: "todoku"
+        meaning: "prísť, byť doručený"
+        kanji: "届く"
+      - key: vocab:haru-stick
+        text: "はる"
+        reading: "haru"
+        meaning: "nalepiť"
+        kanji: "貼る"
+      - key: vocab:kakeru
+        text: "かける"
+        reading: "kakeru"
+        meaning: "zavesiť; nasadiť si (okuliare)"
+        kanji: "掛ける"
+      - key: vocab:haku
+        text: "はく"
+        reading: "haku"
+        meaning: "obuť si, obliecť si (nohavice)"
+        kanji: "履く"
+      - key: vocab:aku
+        text: "あく"
+        reading: "aku"
+        meaning: "otvoriť sa"
+        kanji: "開く"
+      - key: vocab:nemuru
+        text: "ねむる"
+        reading: "nemuru"
+        meaning: "spať, zaspať"
+        kanji: "眠る"
+      - key: vocab:tameru
+        text: "ためる"
+        reading: "tameru"
+        meaning: "šetriť, zhromažďovať"
+        kanji: "貯める"
+      - key: vocab:maniau
+        text: "まにあう"
+        reading: "maniau"
+        meaning: "stihnúť (načas)"
+        kanji: "間に合う"
+  - id: "state"
+    title: "Stav a hodnotenie"
+    note: "だめ = nesmie sa, nejde to; むり = nemožné, priveľa. へん = zvláštny, divný."
+    items:
+      - key: vocab:anzen
+        text: "あんぜん"
+        reading: "anzen"
+        meaning: "bezpečný"
+        kanji: "安全"
+      - key: vocab:kiken
+        text: "きけん"
+        reading: "kiken"
+        meaning: "nebezpečný"
+        kanji: "危険"
+      - key: vocab:jiyu
+        text: "じゆう"
+        reading: "jiyū"
+        meaning: "voľný, slobodný"
+        kanji: "自由"
+      - key: vocab:fuan
+        text: "ふあん"
+        reading: "fuan"
+        meaning: "neistý, úzkostný"
+        kanji: "不安"
+      - key: vocab:muri
+        text: "むり"
+        reading: "muri"
+        meaning: "nemožný, priveľa"
+        kanji: "無理"
+      - key: vocab:jubun
+        text: "じゅうぶん"
+        reading: "jūbun"
+        meaning: "dostatočný, dosť"
+        kanji: "十分"
+      - key: vocab:dame
+        text: "だめ"
+        reading: "dame"
+        meaning: "nedobrý, nesmie sa"
+      - key: vocab:hen
+        text: "へん"
+        reading: "hen"
+        meaning: "zvláštny, divný"
+        kanji: "変"
+      - key: vocab:zannen
+        text: "ざんねん"
+        reading: "zannen"
+        meaning: "škoda"
+        kanji: "残念"
+  - id: "people-2"
+    title: "Ľudia a spoločnosť"
+    note: "せんぱい = starší kolega alebo spolužiak; こうはい = mladší. V Japonsku je tento vzťah dôležitý."
+    items:
+      - key: vocab:shakai
+        text: "しゃかい"
+        reading: "shakai"
+        meaning: "spoločnosť"
+        kanji: "社会"
+      - key: vocab:sekai
+        text: "せかい"
+        reading: "sekai"
+        meaning: "svet"
+        kanji: "世界"
+      - key: vocab:otona
+        text: "おとな"
+        reading: "otona"
+        meaning: "dospelý"
+        kanji: "大人"
+      - key: vocab:wakamono
+        text: "わかもの"
+        reading: "wakamono"
+        meaning: "mladí ľudia"
+        kanji: "若者"
+      - key: vocab:toshiyori
+        text: "としより"
+        reading: "toshiyori"
+        meaning: "starý človek"
+        kanji: "年寄り"
+      - key: vocab:akachan
+        text: "あかちゃん"
+        reading: "akachan"
+        meaning: "bábätko"
+        kanji: "赤ちゃん"
+      - key: vocab:senpai
+        text: "せんぱい"
+        reading: "senpai"
+        meaning: "starší kolega, spolužiak"
+        kanji: "先輩"
+      - key: vocab:kohai
+        text: "こうはい"
+        reading: "kōhai"
+        meaning: "mladší kolega, spolužiak"
+        kanji: "後輩"
+  - id: "weather-2"
+    title: "Počasie 2"
+    items:
+      - key: vocab:kion
+        text: "きおん"
+        reading: "kion"
+        meaning: "teplota (vzduchu)"
+        kanji: "気温"
+      - key: vocab:kumo
+        text: "くも"
+        reading: "kumo"
+        meaning: "oblak"
+        kanji: "雲"
+      - key: vocab:kaminari
+        text: "かみなり"
+        reading: "kaminari"
+        meaning: "hrom, búrka"
+        kanji: "雷"
+      - key: vocab:niji
+        text: "にじ"
+        reading: "niji"
+        meaning: "dúha"
+        kanji: "虹"
+      - key: vocab:oame
+        text: "おおあめ"
+        reading: "ōame"
+        meaning: "silný dážď, lejak"
+        kanji: "大雨"

@@ -1,0 +1,228 @@
+# Čítanie, 7. časť: texty s gramatikou N3 (2. časť) a kanji N5, N4 a N3 (1. časť).
+# Položky sú vety: `text` s kanji, `kana` celá veta kanou (prepínač „Kana“), `reading` latinkou.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: texts-7
+title: "Čítanie – texty N3, 2. časť"
+description: "Klavír, sťahovanie do Osaky, letný festival a takmer stratená taška: texty s gramatikou N3 2. časti."
+level: N3
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "piano"
+    title: "Klavír"
+    note: "Návrat k starému koníčku (～ばよかった, ～たびに, ～うちに)."
+    glossary:
+      - { text: "ピアノ", reading: "piano", meaning: "klavír" }
+      - { text: "ひく", reading: "hiku", meaning: "hrať (na klavíri, gitare)" }
+      - { text: "ゆび", reading: "yubi", meaning: "prst" }
+      - { text: "全然", reading: "zenzen", meaning: "vôbec (so záporom)" }
+      - { text: "気持ち", reading: "kimochi", meaning: "pocit" }
+      - { text: "少し ずつ", reading: "sukoshi zutsu", meaning: "postupne, kúsok po kúsku" }
+      - { text: "曲", reading: "kyoku", meaning: "skladba" }
+    questions:
+      - question: "Prečo prestal chodiť na klavír?"
+        options: ["rýchlo ho to omrzelo", "nemal čas", "bolo to drahé", "presťahoval sa"]
+        answer: "rýchlo ho to omrzelo"
+      - question: "Čo ľutuje?"
+        options: ["že nepokračoval", "že začal", "že predal klavír", "nič"]
+        answer: "že nepokračoval"
+      - question: "Kde našiel klavír?"
+        options: ["na stanici", "v škole", "u kamaráta", "v obchode"]
+        answer: "na stanici"
+      - question: "Čo chce dosiahnuť?"
+        options: ["zahrať jednu obľúbenú skladbu", "vystupovať na koncerte", "učiť deti", "kúpiť si klavír"]
+        answer: "zahrať jednu obľúbenú skladbu"
+    items:
+      - key: text7:piano-1
+        text: "子供 の 時、 私 は ピアノ を 習って いました が、 すぐ あきて やめて しまいました。"
+        kana: "こども の とき、 わたし は ピアノ を ならって いました が、 すぐ あきて やめて しまいました。"
+        reading: "Kodomo no toki, watashi wa piano o naratte imashita ga, sugu akite yamete shimaimashita."
+        meaning: "Ako dieťa som chodil na klavír, ale rýchlo ma to omrzelo a prestal som."
+      - key: text7:piano-2
+        text: "今 に なって、 もっと 続ければ よかった と こうかい して います。"
+        kana: "いま に なって、 もっと つづければ よかった と こうかい して います。"
+        reading: "Ima ni natte, motto tsuzukereba yokatta to kōkai shite imasu."
+        meaning: "Až teraz ľutujem, že som nepokračoval dlhšie."
+      - key: text7:piano-3
+        text: "先月、 駅 で 古い ピアノ を 見つけて、 ひいて みました。"
+        kana: "せんげつ、 えき で ふるい ピアノ を みつけて、 ひいて みました。"
+        reading: "Sengetsu, eki de furui piano o mitsukete, hiite mimashita."
+        meaning: "Minulý mesiac som na stanici našiel starý klavír a skúsil som si zahrať."
+      - key: text7:piano-4
+        text: "ゆび が 全然 動かなかった のに、 とても なつかしい 気持ち に なりました。"
+        kana: "ゆび が ぜんぜん うごかなかった のに、 とても なつかしい きもち に なりました。"
+        reading: "Yubi ga zenzen ugokanakatta noni, totemo natsukashii kimochi ni narimashita."
+        meaning: "Prsty sa mi vôbec nehýbali, a predsa som mal veľmi nostalgický pocit."
+      - key: text7:piano-5
+        text: "それから、 駅 の 前 を 通る たび に、 少し ずつ 練習 して います。"
+        kana: "それから、 えき の まえ を とおる たび に、 すこし ずつ れんしゅう して います。"
+        reading: "Sorekara, eki no mae o tōru tabi ni, sukoshi zutsu renshū shite imasu."
+        meaning: "Odvtedy zakaždým, keď idem okolo stanice, kúsok po kúsku cvičím."
+      - key: text7:piano-6
+        text: "元気 な うち に、 好き な 曲 を 一つ ひける ように なりたい です。"
+        kana: "げんき な うち に、 すき な きょく を ひとつ ひける ように なりたい です。"
+        reading: "Genki na uchi ni, suki na kyoku o hitotsu hikeru yō ni naritai desu."
+        meaning: "Kým mám sily, chcem sa naučiť zahrať aspoň jednu skladbu, ktorú mám rád."
+  - id: "transfer"
+    title: "Sťahovanie do Osaky"
+    note: "Pracovná zmena v rodine (～ことに なる, ～わけには いかない, ～てほしい)."
+    glossary:
+      - { text: "おおさか", reading: "Ōsaka", meaning: "Osaka" }
+      - { text: "ししゃ", reading: "shisha", meaning: "pobočka (firmy)" }
+      - { text: "つま", reading: "tsuma", meaning: "(moja) manželka" }
+      - { text: "さいしょ", reading: "saisho", meaning: "na začiatku, prvý" }
+      - { text: "わかれる", reading: "wakareru", meaning: "rozlúčiť sa, rozísť sa" }
+      - { text: "さびしい", reading: "sabishii", meaning: "smutný (osamelý)" }
+      - { text: "楽しみ に する", reading: "tanoshimi ni suru", meaning: "tešiť sa na" }
+    questions:
+      - question: "Kde bude pracovať?"
+        options: ["na pobočke v Osake", "v Tokiu", "v zahraničí", "z domu"]
+        answer: "na pobočke v Osake"
+      - question: "Prečo nemohol odmietnuť?"
+        options: ["požiadal ho vedúci", "chcel viac peňazí", "manželka chcela ísť", "nepáči sa mu Tokio"]
+        answer: "požiadal ho vedúci"
+      - question: "Ako reagovala manželka?"
+        options: ["najprv bola prekvapená, ale pôjde s ním", "nahnevala sa", "zostane v Tokiu", "bola nadšená"]
+        answer: "najprv bola prekvapená, ale pôjde s ním"
+      - question: "Na čo sa tešia deti?"
+        options: ["na novú školu", "na more", "na nový byt", "na nových susedov"]
+        answer: "na novú školu"
+    items:
+      - key: text7:transfer-1
+        text: "来月 から おおさか の ししゃ で 働く こと に なりました。"
+        kana: "らいげつ から おおさか の ししゃ で はたらく こと に なりました。"
+        reading: "Raigetsu kara Ōsaka no shisha de hataraku koto ni narimashita."
+        meaning: "Od budúceho mesiaca budem pracovať na pobočke v Osake."
+      - key: text7:transfer-2
+        text: "本当 は 東京 に いたかった の です が、 部長 に 頼まれた ので、 ことわる わけ には いきません でした。"
+        kana: "ほんとう は とうきょう に いたかった の です が、 ぶちょう に たのまれた ので、 ことわる わけ には いきません でした。"
+        reading: "Hontō wa Tōkyō ni itakatta no desu ga, buchō ni tanomareta node, kotowaru wake ni wa ikimasen deshita."
+        meaning: "V skutočnosti som chcel zostať v Tokiu, ale požiadal ma o to vedúci, tak som nemohol odmietnuť."
+      - key: text7:transfer-3
+        text: "つま に 話す と、 さいしょ は 驚いて いました。"
+        kana: "つま に はなす と、 さいしょ は おどろいて いました。"
+        reading: "Tsuma ni hanasu to, saisho wa odoroite imashita."
+        meaning: "Keď som to povedal manželke, najprv bola prekvapená."
+      - key: text7:transfer-4
+        text: "でも、 いっしょ に 行く と 言って くれました。"
+        kana: "でも、 いっしょ に いく と いって くれました。"
+        reading: "Demo, issho ni iku to itte kuremashita."
+        meaning: "Ale povedala, že pôjde so mnou."
+      - key: text7:transfer-5
+        text: "子供 は 友達 と わかれる の が さびしい そう です が、 新しい 学校 を 楽しみ に して います。"
+        kana: "こども は ともだち と わかれる の が さびしい そう です が、 あたらしい がっこう を たのしみ に して います。"
+        reading: "Kodomo wa tomodachi to wakareru no ga sabishii sō desu ga, atarashii gakkō o tanoshimi ni shite imasu."
+        meaning: "Deťom je vraj smutno, že sa lúčia s kamarátmi, ale tešia sa na novú školu."
+      - key: text7:transfer-6
+        text: "家族 に は、 おおさか の 生活 を 楽しんで ほしい と 思って います。"
+        kana: "かぞく に は、 おおさか の せいかつ を たのしんで ほしい と おもって います。"
+        reading: "Kazoku ni wa, Ōsaka no seikatsu o tanoshinde hoshii to omotte imasu."
+        meaning: "Chcem, aby si rodina život v Osake užila."
+  - id: "festival"
+    title: "Letný festival"
+    note: "Dobrovoľníčka na festivale (～に くらべて, ～として, ～さえ, ～たとたん)."
+    glossary:
+      - { text: "まつり", reading: "matsuri", meaning: "festival, slávnosť" }
+      - { text: "有名", reading: "yūmei", meaning: "známy, slávny" }
+      - { text: "いっぱい", reading: "ippai", meaning: "plný" }
+      - { text: "ボランティア", reading: "borantia", meaning: "dobrovoľník" }
+      - { text: "花火", reading: "hanabi", meaning: "ohňostroj" }
+      - { text: "見上げる", reading: "miageru", meaning: "pozrieť hore" }
+      - { text: "ぜひ", reading: "zehi", meaning: "určite, za každú cenu" }
+    questions:
+      - question: "Čím je mesto známe?"
+        options: ["letným festivalom", "horúcimi prameňmi", "hradom", "jedlom"]
+        answer: "letným festivalom"
+      - question: "Ako sa zúčastnila?"
+        options: ["ako dobrovoľníčka", "ako tanečníčka", "ako predavačka", "ako návštevníčka"]
+        answer: "ako dobrovoľníčka"
+      - question: "Na čo nemala čas?"
+        options: ["ani sa napiť vody", "na obed s rodinou", "na ohňostroj", "na fotenie"]
+        answer: "ani sa napiť vody"
+      - question: "Čo chce urobiť budúci rok?"
+        options: ["zúčastniť sa znova", "odpočívať", "ísť na iný festival", "nič"]
+        answer: "zúčastniť sa znova"
+    items:
+      - key: text7:festival-1
+        text: "私 の 町 は 夏 の まつり で 有名 です。"
+        kana: "わたし の まち は なつ の まつり で ゆうめい です。"
+        reading: "Watashi no machi wa natsu no matsuri de yūmei desu."
+        meaning: "Moje mesto je známe letným festivalom."
+      - key: text7:festival-2
+        text: "むかし に 比べて 人口 は 減りました が、 まつり の 日 は 町 が 人 で いっぱい に なります。"
+        kana: "むかし に くらべて じんこう は へりました が、 まつり の ひ は まち が ひと で いっぱい に なります。"
+        reading: "Mukashi ni kurabete jinkō wa herimashita ga, matsuri no hi wa machi ga hito de ippai ni narimasu."
+        meaning: "V porovnaní s minulosťou obyvateľov ubudlo, ale v deň festivalu je mesto plné ľudí."
+      - key: text7:festival-3
+        text: "今年 は 私 も 地域 の ボランティア として 参加 しました。"
+        kana: "ことし は わたし も ちいき の ボランティア として さんか しました。"
+        reading: "Kotoshi wa watashi mo chiiki no borantia toshite sanka shimashita."
+        meaning: "Tento rok som sa zúčastnila aj ja, ako miestna dobrovoľníčka."
+      - key: text7:festival-4
+        text: "朝 から 晩 まで いそがしくて、 水 を 飲む 時間 さえ ありません でした。"
+        kana: "あさ から ばん まで いそがしくて、 みず を のむ じかん さえ ありません でした。"
+        reading: "Asa kara ban made isogashikute, mizu o nomu jikan sae arimasen deshita."
+        meaning: "Od rána do večera som mala toľko práce, že som nemala čas ani sa napiť vody."
+      - key: text7:festival-5
+        text: "夜 に なって 花火 が 始まった とたん、 みんな 空 を 見上げました。"
+        kana: "よる に なって はなび が はじまった とたん、 みんな そら を みあげました。"
+        reading: "Yoru ni natte hanabi ga hajimatta totan, minna sora o miagemashita."
+        meaning: "Večer, len čo začal ohňostroj, všetci sa pozreli na oblohu."
+      - key: text7:festival-6
+        text: "疲れた けど、 とても 感動 しました。 来年 も ぜひ 参加 したい です。"
+        kana: "つかれた けど、 とても かんどう しました。 らいねん も ぜひ さんか したい です。"
+        reading: "Tsukareta kedo, totemo kandō shimashita. Rainen mo zehi sanka shitai desu."
+        meaning: "Bola som unavená, ale veľmi ma to dojalo. Budúci rok sa určite chcem zúčastniť znova."
+  - id: "bag"
+    title: "Takmer stratená taška"
+    note: "Zábudlivý človek (～っぽい, ～ところ だった, ～たとたん, ～ばよかった)."
+    glossary:
+      - { text: "しょるい", reading: "shorui", meaning: "dokumenty, spisy" }
+      - { text: "気付く", reading: "kizuku", meaning: "všimnúť si" }
+      - { text: "ぎりぎり", reading: "girigiri", meaning: "tesne, na poslednú chvíľu" }
+      - { text: "なくす", reading: "nakusu", meaning: "stratiť" }
+      - { text: "大変 な こと", reading: "taihen na koto", meaning: "vážny problém" }
+    questions:
+      - question: "Aký je autor?"
+        options: ["zábudlivý", "lenivý", "nervózny", "presný"]
+        answer: "zábudlivý"
+      - question: "Čo takmer zabudol?"
+        options: ["tašku s dokumentmi", "dáždnik", "mobil", "peňaženku"]
+        answer: "tašku s dokumentmi"
+      - question: "Kedy si to všimol?"
+        options: ["len čo vystúpil z vlaku", "v práci", "doma", "na druhý deň"]
+        answer: "len čo vystúpil z vlaku"
+      - question: "Čo si pomyslel?"
+        options: ["mal si na tašku napísať meno", "mal ísť autom", "mal si kúpiť novú tašku", "nič"]
+        answer: "mal si na tašku napísať meno"
+    items:
+      - key: text7:bag-1
+        text: "私 は 忘れっぽい せいかく です。"
+        kana: "わたし は わすれっぽい せいかく です。"
+        reading: "Watashi wa wasureppoi seikaku desu."
+        meaning: "Som zábudlivý typ."
+      - key: text7:bag-2
+        text: "先週 も、 大切 な しょるい を 電車 に 忘れる ところ でした。"
+        kana: "せんしゅう も、 たいせつ な しょるい を でんしゃ に わすれる ところ でした。"
+        reading: "Senshū mo, taisetsu na shorui o densha ni wasureru tokoro deshita."
+        meaning: "Aj minulý týždeň som takmer zabudol vo vlaku dôležité dokumenty."
+      - key: text7:bag-3
+        text: "電車 を 降りた とたん、 かばん が ない こと に 気付きました。"
+        kana: "でんしゃ を おりた とたん、 かばん が ない こと に きづきました。"
+        reading: "Densha o orita totan, kaban ga nai koto ni kizukimashita."
+        meaning: "Len čo som vystúpil z vlaku, všimol som si, že nemám tašku."
+      - key: text7:bag-4
+        text: "あわてて 電車 に 戻って、 ぎりぎり で 取る こと が できました。"
+        kana: "あわてて でんしゃ に もどって、 ぎりぎり で とる こと が できました。"
+        reading: "Awatete densha ni modotte, girigiri de toru koto ga dekimashita."
+        meaning: "V panike som sa vrátil do vlaku a na poslednú chvíľu som ju stihol vziať."
+      - key: text7:bag-5
+        text: "もし なくして いたら、 大変 な こと に なる ところ でした。"
+        kana: "もし なくして いたら、 たいへん な こと に なる ところ でした。"
+        reading: "Moshi nakushite itara, taihen na koto ni naru tokoro deshita."
+        meaning: "Keby som ju bol stratil, bol by to vážny problém."
+      - key: text7:bag-6
+        text: "かばん に 名前 を 書いて おけば よかった と 思いました。"
+        kana: "かばん に なまえ を かいて おけば よかった と おもいました。"
+        reading: "Kaban ni namae o kaite okeba yokatta to omoimashita."
+        meaning: "Pomyslel som si, že som si mal na tašku napísať meno."

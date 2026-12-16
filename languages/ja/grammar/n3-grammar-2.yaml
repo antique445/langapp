@@ -1,0 +1,266 @@
+# Gramatika N3, 2. časť: ～うちに, ～ところだった, ～ばよかった, ～さえ, ～として, ～にくらべて, ～たびに, ～ことになる, ～てほしい, ～わけにはいかない, ～っぽい, ～たとたん.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n3-grammar-2
+title: "Gramatika N3 – 2. časť"
+description: "Kým (～うちに), takmer (～ところだった), mal som (～ばよかった), dokonca (～さえ), ako (～として), v porovnaní (～にくらべて), zakaždým (～たびに), rozhodlo sa (～ことになる), chcem, aby (～てほしい), nemôžem si dovoliť (～わけにはいかない), -ovitý (～っぽい) a len čo (～たとたん)."
+level: N3
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "uchi-ni"
+    title: "Kým: ～うちに"
+    pattern: "V-る / V-ない / A-い / N の + うち に"
+    explanation: "～うち に = kým (ešte) trvá nejaký stav, využi to: わかい うち に = kým si mladý.\n\nPri zápore: ～ない うち に = skôr, než sa niečo stane: あめ が ふらない うち に = kým nezačne pršať.\n\nしらない うち に = ani neviem ako, bez toho, aby som si všimol. ふじさん = hora Fudži."
+    items:
+      - key: grammar:uchi-ni-1
+        text: "わかい うち に、 いろいろ な くに へ いきたい です"
+        reading: "wakai uchi ni, iroiro na kuni e ikitai desu"
+        meaning: "Kým som mladý, chcem navštíviť veľa krajín."
+      - key: grammar:uchi-ni-2
+        text: "あつい うち に、 たべて ください"
+        reading: "atsui uchi ni, tabete kudasai"
+        meaning: "Jedzte, kým je to teplé."
+      - key: grammar:uchi-ni-3
+        text: "あめ が ふらない うち に、 かえりましょう"
+        reading: "ame ga furanai uchi ni, kaerimashō"
+        meaning: "Poďme domov, kým nezačne pršať."
+      - key: grammar:uchi-ni-4
+        text: "にほん に いる うち に、 ふじさん に のぼりたい です"
+        reading: "nihon ni iru uchi ni, Fuji-san ni noboritai desu"
+        meaning: "Kým som v Japonsku, chcem vystúpiť na Fudži."
+      - key: grammar:uchi-ni-5
+        text: "しらない うち に、 ねて しまいました"
+        reading: "shiranai uchi ni, nete shimaimashita"
+        meaning: "Ani neviem ako, a zaspal som."
+  - id: "tokoro-datta"
+    title: "Takmer: ～ところ だった"
+    pattern: "V-る + ところ だった / でした"
+    explanation: "Slovníkový tvar + ところ だった = takmer sa (niečo zlé) stalo, ale nestalo sa: おくれる ところ でした = takmer som zmeškal.\n\nČasto s もう すこし で = ešte trochu a…: もう すこし で わすれる ところ でした."
+    items:
+      - key: grammar:tokoro-datta-1
+        text: "もう すこし で でんしゃ に おくれる ところ でした"
+        reading: "mō sukoshi de densha ni okureru tokoro deshita"
+        meaning: "Takmer som zmeškal vlak."
+      - key: grammar:tokoro-datta-2
+        text: "かいだん から おちる ところ でした"
+        reading: "kaidan kara ochiru tokoro deshita"
+        meaning: "Takmer som spadol zo schodov."
+      - key: grammar:tokoro-datta-3
+        text: "しけん の ひ を わすれる ところ でした"
+        reading: "shiken no hi o wasureru tokoro deshita"
+        meaning: "Takmer som zabudol na deň skúšky."
+      - key: grammar:tokoro-datta-4
+        text: "あなた が いわなかったら、 まちがえる ところ でした"
+        reading: "anata ga iwanakattara, machigaeru tokoro deshita"
+        meaning: "Keby si to nebol povedal, takmer by som sa pomýlil."
+  - id: "ba-yokatta"
+    title: "Mal som: ～ば よかった"
+    pattern: "V-ば + よかった · V-なければ よかった"
+    explanation: "Tvar ～ば + よかった = mal som (a neurobil som), ľutujem: はやく おきれば よかった = mal som vstať skôr.\n\nZápor: ～なければ よかった = nemal som: いわなければ よかった = nemal som to hovoriť.\n\nこども の とき = keď som bol dieťa; ピアノ = klavír."
+    items:
+      - key: grammar:ba-yokatta-1
+        text: "もっと はやく おきれば よかった"
+        reading: "motto hayaku okireba yokatta"
+        meaning: "Mal som vstať skôr."
+      - key: grammar:ba-yokatta-2
+        text: "かさ を もって くれば よかった"
+        reading: "kasa o motte kureba yokatta"
+        meaning: "Mal som si zobrať dáždnik."
+      - key: grammar:ba-yokatta-3
+        text: "あんな こと を いわなければ よかった"
+        reading: "anna koto o iwanakereba yokatta"
+        meaning: "Nemal som hovoriť také niečo."
+      - key: grammar:ba-yokatta-4
+        text: "こども の とき に ピアノ を ならえば よかった"
+        reading: "kodomo no toki ni piano o naraeba yokatta"
+        meaning: "Mal som sa v detstve učiť hrať na klavíri."
+  - id: "sae"
+    title: "Dokonca, stačí: ～さえ"
+    pattern: "N (で) さえ · N さえ ～ば · V-ます kmeň + さえ すれば"
+    explanation: "N さえ = dokonca aj, ani len: じかん さえ ありません = nemám ani len čas. Pri osobe často で さえ: せんせい で さえ = dokonca aj učiteľ.\n\nN さえ ～ば = stačí len (a…): じかん さえ あれば = stačí, aby som mal čas.\nKmeň slovesa + さえ すれば: のみ さえ すれば = stačí vypiť."
+    items:
+      - key: grammar:sae-1
+        text: "いそがしくて、 ごはん を たべる じかん さえ ありません"
+        reading: "isogashikute, gohan o taberu jikan sae arimasen"
+        meaning: "Mám toľko práce, že nemám čas ani na jedlo."
+      - key: grammar:sae-2
+        text: "この かんじ は せんせい で さえ よめません"
+        reading: "kono kanji wa sensei de sae yomemasen"
+        meaning: "Toto kanji nevie prečítať ani učiteľ."
+      - key: grammar:sae-3
+        text: "じかん さえ あれば、 いつでも てつだいます"
+        reading: "jikan sae areba, itsudemo tetsudaimasu"
+        meaning: "Stačí, aby som mal čas, a kedykoľvek pomôžem."
+      - key: grammar:sae-4
+        text: "くすり を のみ さえ すれば、 すぐ なおります"
+        reading: "kusuri o nomi sae sureba, sugu naorimasu"
+        meaning: "Stačí vziať liek a hneď sa uzdravíš."
+  - id: "to-shite"
+    title: "Ako: ～として"
+    pattern: "N + として"
+    explanation: "N として = ako (v úlohe, v postavení): いしゃ として はたらく = pracovať ako lekár.\n\nしゅみ として = ako koníček; ～として ゆうめい = známy ako."
+    items:
+      - key: grammar:to-shite-1
+        text: "あに は いしゃ として びょういん で はたらいて います"
+        reading: "ani wa isha toshite byōin de hataraite imasu"
+        meaning: "Môj brat pracuje v nemocnici ako lekár."
+      - key: grammar:to-shite-2
+        text: "りゅうがくせい として にほん に きました"
+        reading: "ryūgakusei toshite nihon ni kimashita"
+        meaning: "Do Japonska som prišiel ako zahraničný študent."
+      - key: grammar:to-shite-3
+        text: "この まち は れきし の ある まち として ゆうめい です"
+        reading: "kono machi wa rekishi no aru machi toshite yūmei desu"
+        meaning: "Toto mesto je známe ako mesto s históriou."
+      - key: grammar:to-shite-4
+        text: "しゅみ として しゃしん を とって います"
+        reading: "shumi toshite shashin o totte imasu"
+        meaning: "Ako koníček fotím."
+  - id: "ni-kurabete"
+    title: "V porovnaní s: ～に くらべて"
+    pattern: "N に くらべて"
+    explanation: "N に くらべて = v porovnaní s: きょねん に くらべて = v porovnaní s minulým rokom. Sloveso くらべる už poznáš (porovnať).\n\nむかし = kedysi, v minulosti; せ が ひくい = nízky (postavou)."
+    items:
+      - key: grammar:ni-kurabete-1
+        text: "きょねん に くらべて、 ことし の ふゆ は さむい です"
+        reading: "kyonen ni kurabete, kotoshi no fuyu wa samui desu"
+        meaning: "V porovnaní s minulým rokom je táto zima chladnejšia."
+      - key: grammar:ni-kurabete-2
+        text: "とし に くらべて、 ちいさい まち は ぶっか が やすい です"
+        reading: "toshi ni kurabete, chiisai machi wa bukka ga yasui desu"
+        meaning: "V porovnaní s veľkomestom sú v malom meste nižšie ceny."
+      - key: grammar:ni-kurabete-3
+        text: "あに に くらべて、 わたし は せ が ひくい です"
+        reading: "ani ni kurabete, watashi wa se ga hikui desu"
+        meaning: "V porovnaní s bratom som nižší."
+      - key: grammar:ni-kurabete-4
+        text: "むかし に くらべて、 がいこくじん が ふえました"
+        reading: "mukashi ni kurabete, gaikokujin ga fuemashita"
+        meaning: "V porovnaní s minulosťou pribudlo cudzincov."
+  - id: "tabi-ni"
+    title: "Zakaždým: ～たびに"
+    pattern: "V-る / N の + たび に"
+    explanation: "～たび に = zakaždým, keď: この うた を きく たび に = zakaždým, keď počujem túto pieseň.\n\nPri podstatnom mene: りょこう の たび に = pri každom výlete.\n\nこうこう = stredná škola."
+    items:
+      - key: grammar:tabi-ni-1
+        text: "この うた を きく たび に、 こうこう の とき を おもいだします"
+        reading: "kono uta o kiku tabi ni, kōkō no toki o omoidashimasu"
+        meaning: "Zakaždým, keď počujem túto pieseň, spomeniem si na strednú školu."
+      - key: grammar:tabi-ni-2
+        text: "かれ は あう たび に、 ちがう ふく を きて います"
+        reading: "kare wa au tabi ni, chigau fuku o kite imasu"
+        meaning: "Zakaždým, keď sa stretneme, má na sebe iné oblečenie."
+      - key: grammar:tabi-ni-3
+        text: "りょこう の たび に、 しゃしん を たくさん とります"
+        reading: "ryokō no tabi ni, shashin o takusan torimasu"
+        meaning: "Pri každom výlete veľa fotím."
+      - key: grammar:tabi-ni-4
+        text: "はは の いえ へ いく たび に、 りょうり を もらいます"
+        reading: "haha no ie e iku tabi ni, ryōri o moraimasu"
+        meaning: "Zakaždým, keď idem k mame, dostanem jedlo."
+  - id: "koto-ni-naru"
+    title: "Rozhodlo sa: ～ことに なる"
+    pattern: "V-る / V-ない + こと に なる · こと に なって いる"
+    explanation: "～こと に する = ja som sa rozhodol. ～こと に なる = bolo rozhodnuté (inými, okolnosťami): おおさか で はたらく こと に なりました = budem pracovať v Osake (firma tak rozhodla).\n\n～こと に なって いる = je to pravidlo: すって は いけない こと に なって います = je zakázané fajčiť.\n\nきまり = pravidlo; タバコ = cigareta; すう = fajčiť (タバコ を すう); おおさか = Osaka."
+    items:
+      - key: grammar:koto-ni-naru-1
+        text: "らいげつ から おおさか で はたらく こと に なりました"
+        reading: "raigetsu kara Ōsaka de hataraku koto ni narimashita"
+        meaning: "Od budúceho mesiaca budem pracovať v Osake."
+      - key: grammar:koto-ni-naru-2
+        text: "らいねん の はる、 けっこんする こと に なりました"
+        reading: "rainen no haru, kekkon suru koto ni narimashita"
+        meaning: "Na jar budúceho roka sa budeme brať."
+      - key: grammar:koto-ni-naru-3
+        text: "この へや で は タバコ を すって は いけない こと に なって います"
+        reading: "kono heya de wa tabako o sutte wa ikenai koto ni natte imasu"
+        meaning: "V tejto miestnosti je zakázané fajčiť."
+      - key: grammar:koto-ni-naru-4
+        text: "かいしゃ の きまり で、 まいあさ はちじ に くる こと に なって います"
+        reading: "kaisha no kimari de, maiasa hachiji ni kuru koto ni natte imasu"
+        meaning: "Podľa pravidiel firmy sa chodí každé ráno o ôsmej."
+  - id: "te-hoshii"
+    title: "Chcem, aby: ～て ほしい"
+    pattern: "N に + V-て ほしい · V-ないで ほしい"
+    explanation: "～たい = chcem (ja sám). ～て ほしい = chcem, aby niekto iný: こども に ほん を よんで ほしい = chcem, aby deti čítali.\n\nZápor: ～ないで ほしい = nechcem, aby: いわないで ほしい.\nZdvorilejšie: ～て ほしい ん です が = chcel by som, aby… いつまでも = navždy, stále."
+    items:
+      - key: grammar:te-hoshii-1
+        text: "こども に もっと ほん を よんで ほしい です"
+        reading: "kodomo ni motto hon o yonde hoshii desu"
+        meaning: "Chcem, aby deti viac čítali."
+      - key: grammar:te-hoshii-2
+        text: "あした は はやく きて ほしい ん です が"
+        reading: "ashita wa hayaku kite hoshii n desu ga"
+        meaning: "Chcel by som, aby ste zajtra prišli skoro."
+      - key: grammar:te-hoshii-3
+        text: "この こと は だれ に も いわないで ほしい"
+        reading: "kono koto wa dare ni mo iwanaide hoshii"
+        meaning: "Nechcem, aby si to niekomu povedal."
+      - key: grammar:te-hoshii-4
+        text: "はは に は いつまでも げんき で いて ほしい です"
+        reading: "haha ni wa itsumademo genki de ite hoshii desu"
+        meaning: "Chcem, aby mama bola stále zdravá."
+  - id: "wake-ni-wa-ikanai"
+    title: "Nemôžem si dovoliť: ～わけ には いかない"
+    pattern: "V-る / V-ない + わけ には いかない"
+    explanation: "～わけ には いかない = nemôžem (kvôli povinnosti, slušnosti), aj keď by som chcel: やすむ わけ には いきません = nemôžem si dovoliť chýbať.\n\nZápor: ～ない わけ には いかない = musím (nedá sa inak): いかない わけ には いきません = musím ísť.\n\nだいじ = dôležitý."
+    items:
+      - key: grammar:wake-ni-wa-ikanai-1
+        text: "あした は しけん だ から、 ねる わけ には いきません"
+        reading: "ashita wa shiken da kara, neru wake ni wa ikimasen"
+        meaning: "Zajtra mám skúšku, takže nemôžem ísť spať."
+      - key: grammar:wake-ni-wa-ikanai-2
+        text: "だいじ な かいぎ な ので、 やすむ わけ には いきません"
+        reading: "daiji na kaigi na node, yasumu wake ni wa ikimasen"
+        meaning: "Je to dôležitá porada, nemôžem chýbať."
+      - key: grammar:wake-ni-wa-ikanai-3
+        text: "やくそく した から、 いかない わけ には いきません"
+        reading: "yakusoku shita kara, ikanai wake ni wa ikimasen"
+        meaning: "Sľúbil som to, tak musím ísť."
+      - key: grammar:wake-ni-wa-ikanai-4
+        text: "せんぱい に たのまれた ので、 ことわる わけ には いきません"
+        reading: "senpai ni tanomareta node, kotowaru wake ni wa ikimasen"
+        meaning: "Požiadal ma o to starší kolega, nemôžem odmietnuť."
+  - id: "ppoi"
+    title: "-ovitý, ľahko: ～っぽい"
+    pattern: "N / kmeň slovesa + っぽい"
+    explanation: "～っぽい = pripomína, má sklon k (hovorovo):\n• こどもっぽい = detinský,\n• わすれっぽい = zábudlivý,\n• おこりっぽい = ľahko sa nahnevá,\n• かぜっぽい = asi som prechladnutý.\n\nSkloňuje sa ako -い prídavné meno."
+    items:
+      - key: grammar:ppoi-1
+        text: "この ふく は ちょっと こどもっぽい です"
+        reading: "kono fuku wa chotto kodomoppoi desu"
+        meaning: "Tieto šaty sú trochu detinské."
+      - key: grammar:ppoi-2
+        text: "さいきん、 わすれっぽく なりました"
+        reading: "saikin, wasureppoku narimashita"
+        meaning: "V poslednej dobe som zábudlivý."
+      - key: grammar:ppoi-3
+        text: "きょう は かぜっぽい ので、 はやく ねます"
+        reading: "kyō wa kazeppoi node, hayaku nemasu"
+        meaning: "Dnes mám pocit, že som prechladnutý, tak pôjdem skoro spať."
+      - key: grammar:ppoi-4
+        text: "あの ひと は おこりっぽい から、 き を つけて"
+        reading: "ano hito wa okorippoi kara, ki o tsukete"
+        meaning: "Ten človek sa ľahko nahnevá, tak si daj pozor."
+  - id: "ta-totan"
+    title: "Len čo: ～たとたん"
+    pattern: "V-た + とたん (に)"
+    explanation: "Tvar ～た + とたん = práve vo chvíli, keď; len čo (a hneď nečakane): へや に はいった とたん = len čo som vošiel do izby.\n\nDruhá časť je niečo nečakané, nie vlastné rozhodnutie. なる = zvoniť (でんわ が なる); たちあがる = vstať."
+    items:
+      - key: grammar:ta-totan-1
+        text: "へや に はいった とたん、 でんわ が なりました"
+        reading: "heya ni haitta totan, denwa ga narimashita"
+        meaning: "Len čo som vošiel do izby, zazvonil telefón."
+      - key: grammar:ta-totan-2
+        text: "たちあがった とたん、 あたま が いたく なりました"
+        reading: "tachiagatta totan, atama ga itaku narimashita"
+        meaning: "Len čo som vstal, rozbolela ma hlava."
+      - key: grammar:ta-totan-3
+        text: "いえ を でた とたん、 あめ が ふりだしました"
+        reading: "ie o deta totan, ame ga furidashimashita"
+        meaning: "Len čo som vyšiel z domu, začalo pršať."
+      - key: grammar:ta-totan-4
+        text: "ベッド に はいった とたん、 ねて しまいました"
+        reading: "beddo ni haitta totan, nete shimaimashita"
+        meaning: "Len čo som si ľahol do postele, zaspal som."
