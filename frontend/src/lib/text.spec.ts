@@ -16,3 +16,11 @@ describe('sentenceTiles', () => {
 		expect(sentenceTiles('わたし は  がくせい です')).toEqual(['わたし', 'は', 'がくせい', 'です']);
 	});
 });
+
+describe('displayText s medzerami', () => {
+	it('vetu v latinke zobrazí s medzerami medzi slovami', () => {
+		expect(displayText({ kind: 'sentences', text: 'Yo  soy estudiante.' }, true)).toBe(
+			'Yo soy estudiante.'
+		);
+	});
+});
