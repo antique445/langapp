@@ -44,7 +44,7 @@ async def assess(
             pronunciation.assess,
             settings,
             audio,
-            ref.item.spoken_text(),
+            ref.item.spoken_text(lang.info.word_spacing),
             lang.info.speech_locale or lang.info.code,
         )
     except pronunciation.PronunciationError as error:
