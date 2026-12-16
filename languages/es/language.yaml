@@ -23,3 +23,7 @@ decks:
   - pronunciation/sounds.yaml
   - vocab/a1-basics.yaml
   - grammar/a1-basics.yaml
+  - texts/a1-texts.yaml
+  - texts/a1-listening.yaml
+  - vocab/a1-words-2.yaml
+  - grammar/a1-grammar-2.yaml

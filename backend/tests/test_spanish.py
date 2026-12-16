@@ -17,7 +17,15 @@ def test_spanish_language_settings():
 
 def test_spanish_decks():
     language = spanish()
-    assert list(language.decks) == ["es-sounds", "es-a1-basics", "es-a1-grammar"]
+    assert list(language.decks) == [
+        "es-sounds",
+        "es-a1-basics",
+        "es-a1-grammar",
+        "es-a1-texts",
+        "es-a1-listening",
+        "es-a1-words-2",
+        "es-a1-grammar-2",
+    ]
     words = [
         item
         for deck_id in ("es-sounds", "es-a1-basics")
@@ -48,3 +56,29 @@ def test_api_returns_spanish_settings(client):
 def test_japanese_is_listed_first(client):
     codes = [lang["code"] for lang in client.get("/api/languages").json()]
     assert codes[:2] == ["ja", "es"]
+
+
+def test_spanish_texts_and_listening():
+    language = spanish()
+    texts = language.decks["es-a1-texts"]
+    listening = language.decks["es-a1-listening"]
+    assert len(texts.groups) == 5 and not texts.listening
+    assert len(listening.groups) == 6 and listening.listening
+    for group in texts.groups + listening.groups:
+        assert group.questions and group.items, group.id
+        assert all(not item.reading for item in group.items)
+    assert all(item.note for group in listening.groups for item in group.items)
+
+
+def test_spanish_second_part():
+    language = spanish()
+    words = [item for group in language.decks["es-a1-words-2"].groups for item in group.items]
+    assert len(words) == 103
+    # la mañana (ráno) a mañana (zajtra) sú dve rôzne položky.
+    assert (
+        language.items["vocab:la-mañana"].item.meaning
+        != language.items["vocab:mañana"].item.meaning
+    )
+    grammar = language.decks["es-a1-grammar-2"]
+    assert len(grammar.groups) == 12
+    assert language.items["grammar:perfect-2"].item.text == "¿Has comido ya?"
