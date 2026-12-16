@@ -29,6 +29,10 @@ def test_spanish_decks():
         "es-a2-grammar",
         "es-a2-texts",
         "es-a2-listening",
+        "es-b1-words",
+        "es-b1-grammar",
+        "es-b1-texts",
+        "es-b1-listening",
     ]
     words = [
         item
@@ -97,3 +101,21 @@ def test_spanish_a2():
     assert len(language.decks["es-a2-texts"].groups) == 5
     listening = language.decks["es-a2-listening"]
     assert listening.listening and len(listening.groups) == 5
+
+
+def test_spanish_b1():
+    language = spanish()
+    words = language.decks["es-b1-words"]
+    assert words.level == "B1"
+    assert sum(len(g.items) for g in words.groups) == 110
+    assert language.items["vocab:el-medio-ambiente"].item.meaning == "životné prostredie"
+    grammar = language.decks["es-b1-grammar"]
+    assert len(grammar.groups) == 12
+    assert sum(len(g.items) for g in grammar.groups) == 63
+    assert language.items["grammar:b1-subjunctive-1"].item.text == "Quiero que vengas a mi fiesta."
+    texts = language.decks["es-b1-texts"]
+    assert len(texts.groups) == 5 and all(g.questions for g in texts.groups)
+    listening = language.decks["es-b1-listening"]
+    assert listening.listening and len(listening.groups) == 5
+    for group in listening.groups:
+        assert group.questions and all(item.note for item in group.items), group.id

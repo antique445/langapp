@@ -31,3 +31,7 @@ decks:
   - grammar/a2-grammar.yaml
   - texts/a2-texts.yaml
   - texts/a2-listening.yaml
+  - vocab/b1-words.yaml
+  - grammar/b1-grammar.yaml
+  - texts/b1-texts.yaml
+  - texts/b1-listening.yaml
