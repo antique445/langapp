@@ -1,0 +1,374 @@
+# Slovíčka N3, 1. časť: spoločnosť a svet, ľudia, slovesá, udalosti, príslovky a opis.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n3-words-1
+title: "Slovíčka N3 – 1. časť"
+description: "Spoločnosť a svet (りゆう, えいきょう, れきし…), ľudia v práci a rodine, slovesá N3, udalosti, príslovky (めったに, けっして…) a opis."
+level: N3
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "society-3"
+    title: "Spoločnosť a svet"
+    note: "じだい = obdobie, éra; でんとう = tradícia; ちいき = oblasť, región."
+    items:
+      - key: vocab:riyu
+        text: "りゆう"
+        reading: "riyū"
+        meaning: "dôvod"
+        kanji: "理由"
+      - key: vocab:genin
+        text: "げんいん"
+        reading: "gen'in"
+        meaning: "príčina"
+        kanji: "原因"
+      - key: vocab:kekka
+        text: "けっか"
+        reading: "kekka"
+        meaning: "výsledok"
+        kanji: "結果"
+      - key: vocab:joho
+        text: "じょうほう"
+        reading: "jōhō"
+        meaning: "informácia"
+        kanji: "情報"
+      - key: vocab:kankei
+        text: "かんけい"
+        reading: "kankei"
+        meaning: "vzťah, súvislosť"
+        kanji: "関係"
+      - key: vocab:eikyo
+        text: "えいきょう"
+        reading: "eikyō"
+        meaning: "vplyv"
+        kanji: "影響"
+      - key: vocab:jidai
+        text: "じだい"
+        reading: "jidai"
+        meaning: "obdobie, éra"
+        kanji: "時代"
+      - key: vocab:rekishi
+        text: "れきし"
+        reading: "rekishi"
+        meaning: "história"
+        kanji: "歴史"
+      - key: vocab:dento
+        text: "でんとう"
+        reading: "dentō"
+        meaning: "tradícia"
+        kanji: "伝統"
+      - key: vocab:kankyo
+        text: "かんきょう"
+        reading: "kankyō"
+        meaning: "prostredie (životné)"
+        kanji: "環境"
+      - key: vocab:shizen
+        text: "しぜん"
+        reading: "shizen"
+        meaning: "príroda"
+        kanji: "自然"
+      - key: vocab:gijutsu
+        text: "ぎじゅつ"
+        reading: "gijutsu"
+        meaning: "technika, technológia"
+        kanji: "技術"
+      - key: vocab:chiiki
+        text: "ちいき"
+        reading: "chiiki"
+        meaning: "oblasť, región"
+        kanji: "地域"
+      - key: vocab:toshi
+        text: "とし"
+        reading: "toshi"
+        meaning: "veľkomesto"
+        kanji: "都市"
+      - key: vocab:jinko
+        text: "じんこう"
+        reading: "jinkō"
+        meaning: "počet obyvateľov"
+        kanji: "人口"
+      - key: vocab:kotoba
+        text: "ことば"
+        reading: "kotoba"
+        meaning: "slovo; jazyk"
+        kanji: "言葉"
+      - key: vocab:gaikokujin
+        text: "がいこくじん"
+        reading: "gaikokujin"
+        meaning: "cudzinec"
+        kanji: "外国人"
+  - id: "people-3"
+    title: "Ľudia v práci a rodine"
+    note: "じょうし = nadriadený; ぶか = podriadený; どうりょう = kolega (na rovnakej úrovni)."
+    items:
+      - key: vocab:joshi
+        text: "じょうし"
+        reading: "jōshi"
+        meaning: "nadriadený"
+        kanji: "上司"
+      - key: vocab:buka
+        text: "ぶか"
+        reading: "buka"
+        meaning: "podriadený"
+        kanji: "部下"
+      - key: vocab:doryo
+        text: "どうりょう"
+        reading: "dōryō"
+        meaning: "kolega"
+        kanji: "同僚"
+      - key: vocab:oya
+        text: "おや"
+        reading: "oya"
+        meaning: "rodič"
+        kanji: "親"
+      - key: vocab:musuko
+        text: "むすこ"
+        reading: "musuko"
+        meaning: "syn"
+        kanji: "息子"
+      - key: vocab:musume
+        text: "むすめ"
+        reading: "musume"
+        meaning: "dcéra"
+        kanji: "娘"
+      - key: vocab:fufu
+        text: "ふうふ"
+        reading: "fūfu"
+        meaning: "manželia"
+        kanji: "夫婦"
+      - key: vocab:jumin
+        text: "じゅうみん"
+        reading: "jūmin"
+        meaning: "obyvateľ"
+        kanji: "住民"
+  - id: "verbs-n3"
+    title: "Slovesá N3"
+    note: "そだてる = vychovať (dieťa), vypestovať; そだつ = vyrásť. さける = vyhnúť sa; あきらめる = vzdať sa."
+    items:
+      - key: vocab:kanjiru
+        text: "かんじる"
+        reading: "kanjiru"
+        meaning: "cítiť, vnímať"
+        kanji: "感じる"
+      - key: vocab:kuraberu
+        text: "くらべる"
+        reading: "kuraberu"
+        meaning: "porovnať"
+        kanji: "比べる"
+      - key: vocab:erabu
+        text: "えらぶ"
+        reading: "erabu"
+        meaning: "vybrať si"
+        kanji: "選ぶ"
+      - key: vocab:tamesu
+        text: "ためす"
+        reading: "tamesu"
+        meaning: "vyskúšať"
+        kanji: "試す"
+      - key: vocab:sakeru
+        text: "さける"
+        reading: "sakeru"
+        meaning: "vyhnúť sa"
+        kanji: "避ける"
+      - key: vocab:akirameru
+        text: "あきらめる"
+        reading: "akirameru"
+        meaning: "vzdať sa"
+        kanji: "諦める"
+      - key: vocab:mamoru
+        text: "まもる"
+        reading: "mamoru"
+        meaning: "dodržať; chrániť"
+        kanji: "守る"
+      - key: vocab:yaburu
+        text: "やぶる"
+        reading: "yaburu"
+        meaning: "porušiť; roztrhnúť"
+        kanji: "破る"
+      - key: vocab:ushinau
+        text: "うしなう"
+        reading: "ushinau"
+        meaning: "stratiť"
+        kanji: "失う"
+      - key: vocab:sodateru
+        text: "そだてる"
+        reading: "sodateru"
+        meaning: "vychovať, vypestovať"
+        kanji: "育てる"
+      - key: vocab:sodatsu
+        text: "そだつ"
+        reading: "sodatsu"
+        meaning: "vyrásť"
+        kanji: "育つ"
+      - key: vocab:kakusu
+        text: "かくす"
+        reading: "kakusu"
+        meaning: "skryť"
+        kanji: "隠す"
+      - key: vocab:nigeru
+        text: "にげる"
+        reading: "nigeru"
+        meaning: "utiecť"
+        kanji: "逃げる"
+      - key: vocab:odoroku
+        text: "おどろく"
+        reading: "odoroku"
+        meaning: "prekvapiť sa, zľaknúť sa"
+        kanji: "驚く"
+      - key: vocab:nayamu
+        text: "なやむ"
+        reading: "nayamu"
+        meaning: "trápiť sa (nad niečím)"
+        kanji: "悩む"
+      - key: vocab:omoidasu
+        text: "おもいだす"
+        reading: "omoidasu"
+        meaning: "spomenúť si"
+        kanji: "思い出す"
+      - key: vocab:hanashiau
+        text: "はなしあう"
+        reading: "hanashiau"
+        meaning: "prediskutovať"
+        kanji: "話し合う"
+      - key: vocab:ukeru
+        text: "うける"
+        reading: "ukeru"
+        meaning: "podstúpiť (skúšku); dostať"
+        kanji: "受ける"
+      - key: vocab:ukaru
+        text: "うかる"
+        reading: "ukaru"
+        meaning: "prejsť (skúškou)"
+        kanji: "受かる"
+      - key: vocab:tasukaru
+        text: "たすかる"
+        reading: "tasukaru"
+        meaning: "byť zachránený; pomôže to"
+        kanji: "助かる"
+  - id: "events"
+    title: "Udalosti"
+    note: "しあい が ちゅうし に なる = zápas sa ruší. ねぼうする = zaspať (ráno). こむ = byť plný ľudí: でんしゃ が こんで います."
+    items:
+      - key: vocab:shiai
+        text: "しあい"
+        reading: "shiai"
+        meaning: "zápas"
+        kanji: "試合"
+      - key: vocab:chushi
+        text: "ちゅうし"
+        reading: "chūshi"
+        meaning: "zrušenie"
+        kanji: "中止"
+      - key: vocab:nebo
+        text: "ねぼう"
+        reading: "nebō"
+        meaning: "zaspatie (ráno)"
+        kanji: "寝坊"
+      - key: vocab:sagaru
+        text: "さがる"
+        reading: "sagaru"
+        meaning: "klesnúť"
+        kanji: "下がる"
+      - key: vocab:komu
+        text: "こむ"
+        reading: "komu"
+        meaning: "byť preplnený"
+        kanji: "混む"
+      - key: vocab:nureru
+        text: "ぬれる"
+        reading: "nureru"
+        meaning: "zmoknúť, namočiť sa"
+        kanji: "濡れる"
+      - key: vocab:yamu
+        text: "やむ"
+        reading: "yamu"
+        meaning: "prestať (dážď)"
+        kanji: "止む"
+  - id: "adverbs-n3"
+    title: "Príslovky N3"
+    note: "めったに a けっして stoja so záporom: めったに いきません = skoro nikdy nechodím; けっして わすれません = nikdy nezabudnem."
+    items:
+      - key: vocab:tashika
+        text: "たしか"
+        reading: "tashika"
+        meaning: "myslím, že; istý"
+        kanji: "確か"
+      - key: vocab:totsuzen
+        text: "とつぜん"
+        reading: "totsuzen"
+        meaning: "náhle"
+        kanji: "突然"
+      - key: vocab:kesshite
+        text: "けっして"
+        reading: "kesshite"
+        meaning: "nikdy (so záporom)"
+        kanji: "決して"
+      - key: vocab:kanari
+        text: "かなり"
+        reading: "kanari"
+        meaning: "dosť, značne"
+      - key: vocab:zuibun
+        text: "ずいぶん"
+        reading: "zuibun"
+        meaning: "veľmi, poriadne"
+      - key: vocab:taitei
+        text: "たいてい"
+        reading: "taitei"
+        meaning: "väčšinou"
+      - key: vocab:mettani
+        text: "めったに"
+        reading: "metta ni"
+        meaning: "zriedka (so záporom)"
+      - key: vocab:tamani
+        text: "たまに"
+        reading: "tama ni"
+        meaning: "občas"
+      - key: vocab:osoraku
+        text: "おそらく"
+        reading: "osoraku"
+        meaning: "pravdepodobne"
+      - key: vocab:mattaku
+        text: "まったく"
+        reading: "mattaku"
+        meaning: "úplne; (so záporom) vôbec"
+        kanji: "全く"
+      - key: vocab:doshitemo
+        text: "どうしても"
+        reading: "dōshitemo"
+        meaning: "za každú cenu; nijako"
+      - key: vocab:ichiban
+        text: "いちばん"
+        reading: "ichiban"
+        meaning: "najviac; prvý"
+        kanji: "一番"
+  - id: "describing-n3"
+    title: "Opis N3"
+    note: "とくい ↔ にがて = byť dobrý v niečom ↔ nemať rád, nevedieť: りょうり が とくい です. こんな / そんな / あんな = taký (ako toto / to / tamto)."
+    items:
+      - key: vocab:juyo
+        text: "じゅうよう"
+        reading: "jūyō"
+        meaning: "dôležitý"
+        kanji: "重要"
+      - key: vocab:tokui
+        text: "とくい"
+        reading: "tokui"
+        meaning: "byť dobrý v (niečom)"
+        kanji: "得意"
+      - key: vocab:nigate
+        text: "にがて"
+        reading: "nigate"
+        meaning: "slabá stránka, nemať rád"
+        kanji: "苦手"
+      - key: vocab:futsu
+        text: "ふつう"
+        reading: "futsū"
+        meaning: "obyčajný, bežný"
+        kanji: "普通"
+      - key: vocab:konna
+        text: "こんな"
+        reading: "konna"
+        meaning: "taký (ako toto)"
+      - key: vocab:sonna
+        text: "そんな"
+        reading: "sonna"
+        meaning: "taký (ako to)"

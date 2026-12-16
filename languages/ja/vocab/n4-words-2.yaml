@@ -1,0 +1,354 @@
+# Slovíčka smer N4, 2. časť: pocity, príslovky, ukazovacie slová, cestovanie, práca a škola, zdravie, slovesá.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-words-2
+title: "Slovíčka N4 – 2. časť"
+description: "Pocity, príslovky (もう, まだ, よく…), この/その/あの, cestovanie, práca a škola, zdravie a ďalšie slovesá."
+level: N4
+kind: words
+skills: [reading, listening, writing]
+groups:
+  - id: "feelings"
+    title: "Pocity a stavy"
+    items:
+      - key: vocab:ureshii
+        text: "うれしい"
+        reading: "ureshii"
+        meaning: "radostný, rád (že…)"
+        kanji: "嬉しい"
+      - key: vocab:kanashii
+        text: "かなしい"
+        reading: "kanashii"
+        meaning: "smutný"
+        kanji: "悲しい"
+      - key: vocab:sabishii
+        text: "さびしい"
+        reading: "sabishii"
+        meaning: "osamelý, smutno (za niekým)"
+        kanji: "寂しい"
+      - key: vocab:kowai
+        text: "こわい"
+        reading: "kowai"
+        meaning: "strašidelný; mať strach"
+        kanji: "怖い"
+      - key: vocab:hazukashii
+        text: "はずかしい"
+        reading: "hazukashii"
+        meaning: "trápny; hanbiť sa"
+        kanji: "恥ずかしい"
+      - key: vocab:itai
+        text: "いたい"
+        reading: "itai"
+        meaning: "bolestivý (bolí)"
+        kanji: "痛い"
+      - key: vocab:nemui
+        text: "ねむい"
+        reading: "nemui"
+        meaning: "ospalý"
+        kanji: "眠い"
+      - key: vocab:abunai
+        text: "あぶない"
+        reading: "abunai"
+        meaning: "nebezpečný"
+        kanji: "危ない"
+      - key: vocab:daijobu
+        text: "だいじょうぶ"
+        reading: "daijōbu"
+        meaning: "v poriadku"
+        kanji: "大丈夫"
+      - key: vocab:taihen
+        text: "たいへん"
+        reading: "taihen"
+        meaning: "náročný; strašne"
+        kanji: "大変"
+  - id: "adverbs"
+    title: "Príslovky"
+    items:
+      - key: vocab:mo
+        text: "もう"
+        reading: "mō"
+        meaning: "už"
+      - key: vocab:mada
+        text: "まだ"
+        reading: "mada"
+        meaning: "ešte; ešte nie"
+      - key: vocab:yoku
+        text: "よく"
+        reading: "yoku"
+        meaning: "často; dobre"
+      - key: vocab:tokidoki
+        text: "ときどき"
+        reading: "tokidoki"
+        meaning: "niekedy"
+        kanji: "時々"
+      - key: vocab:itsumo
+        text: "いつも"
+        reading: "itsumo"
+        meaning: "vždy"
+      - key: vocab:takusan
+        text: "たくさん"
+        reading: "takusan"
+        meaning: "veľa"
+      - key: vocab:zenbu
+        text: "ぜんぶ"
+        reading: "zenbu"
+        meaning: "všetko"
+        kanji: "全部"
+      - key: vocab:motto
+        text: "もっと"
+        reading: "motto"
+        meaning: "viac"
+      - key: vocab:yukkuri
+        text: "ゆっくり"
+        reading: "yukkuri"
+        meaning: "pomaly; v pokoji"
+      - key: vocab:sugu
+        text: "すぐ"
+        reading: "sugu"
+        meaning: "hneď"
+  - id: "this-that"
+    title: "Tento, ten, aký, prečo"
+    note: "この/その/あの/どの stoja pred podstatným menom: この ほん = táto kniha. Bez podstatného mena sa používa これ/それ/あれ/どれ."
+    items:
+      - key: vocab:kono
+        text: "この"
+        reading: "kono"
+        meaning: "tento (pri mne)"
+      - key: vocab:sono
+        text: "その"
+        reading: "sono"
+        meaning: "ten (pri tebe)"
+      - key: vocab:ano
+        text: "あの"
+        reading: "ano"
+        meaning: "tamten"
+      - key: vocab:dono
+        text: "どの"
+        reading: "dono"
+        meaning: "ktorý"
+      - key: vocab:do
+        text: "どう"
+        reading: "dō"
+        meaning: "ako"
+      - key: vocab:doshite
+        text: "どうして"
+        reading: "dōshite"
+        meaning: "prečo"
+      - key: vocab:donna
+        text: "どんな"
+        reading: "donna"
+        meaning: "aký (druh)"
+      - key: vocab:donokurai
+        text: "どのくらい"
+        reading: "donokurai"
+        meaning: "koľko (času, množstva)"
+  - id: "travel"
+    title: "Cestovanie"
+    items:
+      - key: vocab:ryoko
+        text: "りょこう"
+        reading: "ryokō"
+        meaning: "cesta, výlet"
+        kanji: "旅行"
+      - key: vocab:hoteru
+        text: "ホテル"
+        reading: "hoteru"
+        meaning: "hotel"
+      - key: vocab:kuko
+        text: "くうこう"
+        reading: "kūkō"
+        meaning: "letisko"
+        kanji: "空港"
+      - key: vocab:kippu
+        text: "きっぷ"
+        reading: "kippu"
+        meaning: "lístok"
+        kanji: "切符"
+      - key: vocab:nimotsu
+        text: "にもつ"
+        reading: "nimotsu"
+        meaning: "batožina"
+        kanji: "荷物"
+      - key: vocab:chizu
+        text: "ちず"
+        reading: "chizu"
+        meaning: "mapa"
+        kanji: "地図"
+      - key: vocab:jinja
+        text: "じんじゃ"
+        reading: "jinja"
+        meaning: "šintoistická svätyňa"
+        kanji: "神社"
+      - key: vocab:otera
+        text: "おてら"
+        reading: "otera"
+        meaning: "budhistický chrám"
+        kanji: "お寺"
+      - key: vocab:bijutsukan
+        text: "びじゅつかん"
+        reading: "bijutsukan"
+        meaning: "múzeum umenia, galéria"
+        kanji: "美術館"
+      - key: vocab:hakubutsukan
+        text: "はくぶつかん"
+        reading: "hakubutsukan"
+        meaning: "múzeum"
+        kanji: "博物館"
+  - id: "work-school"
+    title: "Práca a škola"
+    items:
+      - key: vocab:shigoto
+        text: "しごと"
+        reading: "shigoto"
+        meaning: "práca"
+        kanji: "仕事"
+      - key: vocab:kaigi
+        text: "かいぎ"
+        reading: "kaigi"
+        meaning: "porada, schôdza"
+        kanji: "会議"
+      - key: vocab:shukudai
+        text: "しゅくだい"
+        reading: "shukudai"
+        meaning: "domáca úloha"
+        kanji: "宿題"
+      - key: vocab:shiken
+        text: "しけん"
+        reading: "shiken"
+        meaning: "skúška, test"
+        kanji: "試験"
+      - key: vocab:jugyo
+        text: "じゅぎょう"
+        reading: "jugyō"
+        meaning: "vyučovacia hodina"
+        kanji: "授業"
+      - key: vocab:kurasu
+        text: "クラス"
+        reading: "kurasu"
+        meaning: "trieda"
+      - key: vocab:setsumei
+        text: "せつめい"
+        reading: "setsumei"
+        meaning: "vysvetlenie"
+        kanji: "説明"
+      - key: vocab:shitsumon
+        text: "しつもん"
+        reading: "shitsumon"
+        meaning: "otázka"
+        kanji: "質問"
+      - key: vocab:kotae
+        text: "こたえ"
+        reading: "kotae"
+        meaning: "odpoveď"
+        kanji: "答え"
+      - key: vocab:renshu
+        text: "れんしゅう"
+        reading: "renshū"
+        meaning: "cvičenie, tréning"
+        kanji: "練習"
+  - id: "health"
+    title: "Zdravie"
+    note: "Pri chorobe: ねつ が あります = mám horúčku, あたま が いたい です = bolí ma hlava."
+    items:
+      - key: vocab:byoki
+        text: "びょうき"
+        reading: "byōki"
+        meaning: "choroba; chorý"
+        kanji: "病気"
+      - key: vocab:kusuri
+        text: "くすり"
+        reading: "kusuri"
+        meaning: "liek"
+        kanji: "薬"
+      - key: vocab:netsu
+        text: "ねつ"
+        reading: "netsu"
+        meaning: "horúčka"
+        kanji: "熱"
+      - key: vocab:kega
+        text: "けが"
+        reading: "kega"
+        meaning: "zranenie"
+        kanji: "怪我"
+      - key: vocab:isha
+        text: "いしゃ"
+        reading: "isha"
+        meaning: "lekár"
+        kanji: "医者"
+      - key: vocab:haisha
+        text: "はいしゃ"
+        reading: "haisha"
+        meaning: "zubár"
+        kanji: "歯医者"
+      - key: vocab:chusha
+        text: "ちゅうしゃ"
+        reading: "chūsha"
+        meaning: "injekcia"
+        kanji: "注射"
+      - key: vocab:tsukareru
+        text: "つかれる"
+        reading: "tsukareru"
+        meaning: "unaviť sa"
+        kanji: "疲れる"
+      - key: vocab:yasumu
+        text: "やすむ"
+        reading: "yasumu"
+        meaning: "odpočívať; vynechať (školu)"
+        kanji: "休む"
+      - key: vocab:naoru
+        text: "なおる"
+        reading: "naoru"
+        meaning: "uzdraviť sa"
+        kanji: "治る"
+  - id: "verbs-3"
+    title: "Slovesá: začať, skončiť, hľadať"
+    items:
+      - key: vocab:kimeru
+        text: "きめる"
+        reading: "kimeru"
+        meaning: "rozhodnúť (sa)"
+        kanji: "決める"
+      - key: vocab:hajimeru
+        text: "はじめる"
+        reading: "hajimeru"
+        meaning: "začať (niečo)"
+        kanji: "始める"
+      - key: vocab:tsuzukeru
+        text: "つづける"
+        reading: "tsuzukeru"
+        meaning: "pokračovať"
+        kanji: "続ける"
+      - key: vocab:yameru
+        text: "やめる"
+        reading: "yameru"
+        meaning: "prestať, nechať"
+        kanji: "止める"
+      - key: vocab:tetsudau
+        text: "てつだう"
+        reading: "tetsudau"
+        meaning: "pomôcť"
+        kanji: "手伝う"
+      - key: vocab:sagasu
+        text: "さがす"
+        reading: "sagasu"
+        meaning: "hľadať"
+        kanji: "探す"
+      - key: vocab:mitsukeru
+        text: "みつける"
+        reading: "mitsukeru"
+        meaning: "nájsť"
+        kanji: "見つける"
+      - key: vocab:nakusu
+        text: "なくす"
+        reading: "nakusu"
+        meaning: "stratiť"
+        kanji: "無くす"
+      - key: vocab:kowareru
+        text: "こわれる"
+        reading: "kowareru"
+        meaning: "pokaziť sa"
+        kanji: "壊れる"
+      - key: vocab:machigaeru
+        text: "まちがえる"
+        reading: "machigaeru"
+        meaning: "pomýliť sa"
+        kanji: "間違える"

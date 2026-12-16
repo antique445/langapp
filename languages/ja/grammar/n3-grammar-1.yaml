@@ -1,0 +1,232 @@
+# Gramatika N3, 1. časť: ～わけ, ～おかげで / ～せいで, ～ば～ほど, ～ことが ある, ～ようと する, ～ずに, ～にとって, ～について, ～によって, ～だけでなく.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n3-grammar-1
+title: "Gramatika N3 – 1. časť"
+description: "Preto (～わけ), vďaka / kvôli (～おかげで, ～せいで), čím viac (～ば～ほど), niekedy (～ことが ある), chystať sa (～ようと する), bez (～ずに), pre, o, podľa (～にとって, ～について, ～によって) a nielen (～だけでなく)."
+level: N3
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "wake"
+    title: "Preto, nie je možné: ～わけ"
+    pattern: "～わけ です / ～わけ が ありません / ～わけ では ありません"
+    explanation: "わけ = dôvod, logický záver:\n• ～わけ です = preto, to vysvetľuje: じょうず な わけ です = preto je taký dobrý,\n• ～わけ が ありません = nie je možné, vylúčené: わかる わけ が ありません,\n• ～わけ では ありません = nie je to tak, že…: きらい な わけ では ありません = neznamená to, že to nemám rád.\n\nじゅうねん = desať rokov.\n\nNové slová: あまり ＋ zápor = nie veľmi: あまり たべません = veľa nejem."
+    items:
+      - key: grammar:wake-1
+        text: "かれ は にほん に じゅうねん すんで いた から、 にほんご が じょうず な わけ です"
+        reading: "kare wa nihon ni jūnen sunde ita kara, nihongo ga jōzu na wake desu"
+        meaning: "Desať rokov žil v Japonsku, preto hovorí tak dobre po japonsky."
+      - key: grammar:wake-2
+        text: "こんな に むずかしい もんだい が すぐ わかる わけ が ありません"
+        reading: "konna ni muzukashii mondai ga sugu wakaru wake ga arimasen"
+        meaning: "Taký ťažký príklad nie je možné hneď pochopiť."
+      - key: grammar:wake-3
+        text: "にく が きらい な わけ では ありません が、 あまり たべません"
+        reading: "niku ga kirai na wake de wa arimasen ga, amari tabemasen"
+        meaning: "Nie je to tak, že nemám rád mäso, ale veľa ho nejem."
+      - key: grammar:wake-4
+        text: "まいにち れんしゅう して いる から、 じょうず な わけ です"
+        reading: "mainichi renshū shite iru kara, jōzu na wake desu"
+        meaning: "Každý deň cvičí, preto je taký dobrý."
+      - key: grammar:wake-5
+        text: "かれ が うそ を つく わけ が ありません"
+        reading: "kare ga uso o tsuku wake ga arimasen"
+        meaning: "Nie je možné, že by klamal."
+  - id: "okage-sei"
+    title: "Vďaka, kvôli: ～おかげで, ～せいで"
+    pattern: "N の / (neformálny tvar) おかげ で · せい で"
+    explanation: "～おかげ で = vďaka (dobrý výsledok): せんせい の おかげ で = vďaka učiteľovi.\n～せい で = kvôli, vinou (zlý výsledok): あめ の せい で = kvôli dažďu.\n\nPred おかげ a せい stojí N の alebo neformálny tvar: ねぼうした せい で.\n\nうそ を つく = klamať.\n\nNové slová: あなた = ty, vy (v japončine sa používa málo, radšej sa povie meno)."
+    items:
+      - key: grammar:okage-sei-1
+        text: "せんせい の おかげ で、 しけん に うかりました"
+        reading: "sensei no okage de, shiken ni ukarimashita"
+        meaning: "Vďaka učiteľovi som prešiel skúškou."
+      - key: grammar:okage-sei-2
+        text: "あなた の おかげ で、 たすかりました"
+        reading: "anata no okage de, tasukarimashita"
+        meaning: "Vďaka vám ste ma zachránili (veľmi ste mi pomohli)."
+      - key: grammar:okage-sei-3
+        text: "あめ の せい で、 しあい が ちゅうし に なりました"
+        reading: "ame no sei de, shiai ga chūshi ni narimashita"
+        meaning: "Kvôli dažďu zrušili zápas."
+      - key: grammar:okage-sei-4
+        text: "ねぼうした せい で、 でんしゃ に おくれました"
+        reading: "nebō shita sei de, densha ni okuremashita"
+        meaning: "Zaspal som, a preto som zmeškal vlak."
+      - key: grammar:okage-sei-5
+        text: "くすり の おかげ で、 ねつ が さがりました"
+        reading: "kusuri no okage de, netsu ga sagarimashita"
+        meaning: "Vďaka lieku mi klesla horúčka."
+  - id: "ba-hodo"
+    title: "Čím viac, tým: ～ば ～ほど"
+    pattern: "～ば ～る ほど"
+    explanation: "～ば ～ほど = čím viac…, tým…: れんしゅう すれば する ほど、 じょうず に なります.\n\nOpakuje sa to isté slovo: najprv v tvare ～ば, potom v slovníkovom tvare + ほど. Pri -い prídavných menách: あたらしければ あたらしい ほど."
+    items:
+      - key: grammar:ba-hodo-1
+        text: "れんしゅう すれば する ほど、 じょうず に なります"
+        reading: "renshū sureba suru hodo, jōzu ni narimasu"
+        meaning: "Čím viac cvičíš, tým si lepší."
+      - key: grammar:ba-hodo-2
+        text: "かんがえれば かんがえる ほど、 わからなく なります"
+        reading: "kangaereba kangaeru hodo, wakaranaku narimasu"
+        meaning: "Čím viac o tom premýšľam, tým menej tomu rozumiem."
+      - key: grammar:ba-hodo-3
+        text: "やさい は あたらしければ あたらしい ほど おいしい です"
+        reading: "yasai wa atarashikereba atarashii hodo oishii desu"
+        meaning: "Čím je zelenina čerstvejšia, tým je chutnejšia."
+      - key: grammar:ba-hodo-4
+        text: "にほんご は べんきょう すれば する ほど おもしろく なります"
+        reading: "nihongo wa benkyō sureba suru hodo omoshiroku narimasu"
+        meaning: "Čím viac sa učím japončinu, tým je zaujímavejšia."
+  - id: "koto-ga-aru"
+    title: "Niekedy sa stáva: ～ことが ある"
+    pattern: "(slovník. tvar / ～ない) こと が あります"
+    explanation: "Slovníkový tvar + こと が ある = niekedy sa stáva, že…: ときどき あさごはん を たべない こと が あります.\n\nPorovnaj: ～た こと が ある = mať skúsenosť (už som niekedy…).\n\nめったに ～ない = skoro nikdy."
+    items:
+      - key: grammar:koto-ga-aru-1
+        text: "ときどき あさごはん を たべない こと が あります"
+        reading: "tokidoki asagohan o tabenai koto ga arimasu"
+        meaning: "Niekedy neraňajkujem."
+      - key: grammar:koto-ga-aru-2
+        text: "この みち は ゆうがた こむ こと が あります"
+        reading: "kono michi wa yūgata komu koto ga arimasu"
+        meaning: "Táto cesta býva podvečer preplnená."
+      - key: grammar:koto-ga-aru-3
+        text: "たまに うち で しごと を する こと が あります"
+        reading: "tama ni uchi de shigoto o suru koto ga arimasu"
+        meaning: "Občas pracujem z domu."
+      - key: grammar:koto-ga-aru-4
+        text: "かれ は めったに おこる こと が ありません"
+        reading: "kare wa metta ni okoru koto ga arimasen"
+        meaning: "Skoro nikdy sa nenahnevá."
+  - id: "you-to-suru"
+    title: "Chystať sa, snažiť sa: ～ようと する"
+    pattern: "(vôľový tvar) と する"
+    explanation: "Vôľový tvar + と する = práve sa chystať, pokúšať sa: ねよう と した とき = práve keď som chcel ísť spať.\n\n～ようと しましたが、 だめ でした = snažil som sa, ale nešlo to.\n\nNové slová: なまえ = meno."
+    items:
+      - key: grammar:you-to-suru-1
+        text: "ねよう と した とき、 ともだち から でんわ が ありました"
+        reading: "neyō to shita toki, tomodachi kara denwa ga arimashita"
+        meaning: "Práve keď som chcel ísť spať, zavolal mi kamarát."
+      - key: grammar:you-to-suru-2
+        text: "かれ の なまえ を おもいだそう と しました が、 だめ でした"
+        reading: "kare no namae o omoidasō to shimashita ga, dame deshita"
+        meaning: "Snažil som sa spomenúť si na jeho meno, ale nešlo to."
+      - key: grammar:you-to-suru-3
+        text: "こども が ひとり で くつ を はこう と して います"
+        reading: "kodomo ga hitori de kutsu o hakō to shite imasu"
+        meaning: "Dieťa sa snaží samo obuť."
+      - key: grammar:you-to-suru-4
+        text: "でかけよう と した とき、 あめ が ふりはじめました"
+        reading: "dekakeyō to shita toki, ame ga furihajimemashita"
+        meaning: "Práve keď som chcel vyjsť von, začalo pršať."
+  - id: "zuni"
+    title: "Bez toho, aby: ～ずに"
+    pattern: "(tvar ～ない bez ない) ずに"
+    explanation: "～ずに = bez toho, aby (spisovnejšie ～ないで): たべずに = bez jedla, bez toho, aby som jedol.\n\nTvorí sa z tvaru ～ない bez ない: たべない → たべずに, いわない → いわずに. Výnimka: する → せずに.\n\nNové slová: かさ = dáždnik."
+    items:
+      - key: grammar:zuni-1
+        text: "あさごはん を たべずに、 がっこう へ いきました"
+        reading: "asagohan o tabezuni, gakkō e ikimashita"
+        meaning: "Išiel som do školy bez raňajok."
+      - key: grammar:zuni-2
+        text: "じしょ を つかわずに、 この ほん を よみました"
+        reading: "jisho o tsukawazuni, kono hon o yomimashita"
+        meaning: "Túto knihu som prečítal bez slovníka."
+      - key: grammar:zuni-3
+        text: "かさ を もたずに でかけて、 ぬれて しまいました"
+        reading: "kasa o motazuni dekakete, nurete shimaimashita"
+        meaning: "Odišiel som bez dáždnika a zmokol som."
+      - key: grammar:zuni-4
+        text: "なに も いわずに、 かえって しまいました"
+        reading: "nani mo iwazuni, kaette shimaimashita"
+        meaning: "Odišiel domov bez slova."
+      - key: grammar:zuni-5
+        text: "べんきょう せずに しけん を うけました"
+        reading: "benkyō sezuni shiken o ukemashita"
+        meaning: "Išiel som na skúšku bez učenia."
+  - id: "ni-totte"
+    title: "Pre (niekoho): ～にとって"
+    pattern: "N に とって"
+    explanation: "N に とって = pre (z pohľadu niekoho): わたし に とって = pre mňa.\n\nPoužíva sa pri hodnotení (dôležité, ťažké, zvláštne pre niekoho).\n\nNové slová: もの = vec: とくべつ な もの = niečo zvláštne."
+    items:
+      - key: grammar:ni-totte-1
+        text: "わたし に とって、 かぞく が いちばん だいじ です"
+        reading: "watashi ni totte, kazoku ga ichiban daiji desu"
+        meaning: "Pre mňa je najdôležitejšia rodina."
+      - key: grammar:ni-totte-2
+        text: "がいこくじん に とって、 かんじ は むずかしい です"
+        reading: "gaikokujin ni totte, kanji wa muzukashii desu"
+        meaning: "Pre cudzincov je kanji ťažké."
+      - key: grammar:ni-totte-3
+        text: "こども に とって、 この ほん は かんたんすぎます"
+        reading: "kodomo ni totte, kono hon wa kantansugimasu"
+        meaning: "Pre deti je táto kniha príliš jednoduchá."
+      - key: grammar:ni-totte-4
+        text: "この しゃしん は わたし に とって とくべつ な もの です"
+        reading: "kono shashin wa watashi ni totte tokubetsu na mono desu"
+        meaning: "Táto fotka je pre mňa niečo výnimočné."
+  - id: "ni-tsuite"
+    title: "O (niečom): ～について"
+    pattern: "N に ついて"
+    explanation: "N に ついて = o (téme): れきし に ついて しらべる = zisťovať o histórii.\n\nPred podstatným menom: N に ついて の: かんきょう に ついて の ほん = kniha o životnom prostredí."
+    items:
+      - key: grammar:ni-tsuite-1
+        text: "にほん の れきし に ついて しらべて います"
+        reading: "nihon no rekishi ni tsuite shirabete imasu"
+        meaning: "Zisťujem informácie o japonskej histórii."
+      - key: grammar:ni-tsuite-2
+        text: "かんきょう もんだい に ついて はなしあいました"
+        reading: "kankyō mondai ni tsuite hanashiaimashita"
+        meaning: "Diskutovali sme o problémoch životného prostredia."
+      - key: grammar:ni-tsuite-3
+        text: "この こと に ついて、 どう おもいます か"
+        reading: "kono koto ni tsuite, dō omoimasu ka"
+        meaning: "Čo si o tom myslíte?"
+      - key: grammar:ni-tsuite-4
+        text: "しょうらい に ついて りょうしん と そうだん しました"
+        reading: "shōrai ni tsuite ryōshin to sōdan shimashita"
+        meaning: "O budúcnosti som sa radil s rodičmi."
+  - id: "ni-yotte"
+    title: "Podľa, kým: ～によって"
+    pattern: "N に よって"
+    explanation: "N に よって má viac významov:\n• podľa, v závislosti od: ひと に よって ちがう = u každého je to iné,\n• kým (pri trpnom rode): ちち に よって たてられた = postavil ho otec.\n\nかんがえかた = spôsob myslenia; かえる (zmeniť) sa číta rovnako ako かえる (vrátiť sa)."
+    items:
+      - key: grammar:ni-yotte-1
+        text: "ひと に よって、 かんがえかた が ちがいます"
+        reading: "hito ni yotte, kangaekata ga chigaimasu"
+        meaning: "Každý človek rozmýšľa inak."
+      - key: grammar:ni-yotte-2
+        text: "ちいき に よって、 ことば が すこし ちがいます"
+        reading: "chiiki ni yotte, kotoba ga sukoshi chigaimasu"
+        meaning: "Jazyk sa v jednotlivých oblastiach trochu líši."
+      - key: grammar:ni-yotte-3
+        text: "この いえ は ちち に よって たてられました"
+        reading: "kono ie wa chichi ni yotte tateraremashita"
+        meaning: "Tento dom postavil môj otec."
+      - key: grammar:ni-yotte-4
+        text: "てんき に よって、 よてい を かえます"
+        reading: "tenki ni yotte, yotei o kaemasu"
+        meaning: "Plán zmeníme podľa počasia."
+  - id: "dake-de-naku"
+    title: "Nielen, ale aj: ～だけでなく"
+    pattern: "～だけ で なく、 ～も"
+    explanation: "～だけ で なく ～も = nielen…, ale aj: えいご だけ で なく、 にほんご も = nielen po anglicky, ale aj po japonsky.\n\nPri -な prídavných menách: きれい な だけ で なく."
+    items:
+      - key: grammar:dake-de-naku-1
+        text: "かれ は えいご だけ で なく、 にほんご も はなせます"
+        reading: "kare wa eigo dake de naku, nihongo mo hanasemasu"
+        meaning: "Hovorí nielen po anglicky, ale aj po japonsky."
+      - key: grammar:dake-de-naku-2
+        text: "この みせ は やすい だけ で なく、 おいしい です"
+        reading: "kono mise wa yasui dake de naku, oishii desu"
+        meaning: "Tento podnik je nielen lacný, ale aj dobrý."
+      - key: grammar:dake-de-naku-3
+        text: "わかもの だけ で なく、 としより に も にんき が あります"
+        reading: "wakamono dake de naku, toshiyori ni mo ninki ga arimasu"
+        meaning: "Je obľúbený nielen u mladých, ale aj u starších."
+      - key: grammar:dake-de-naku-4
+        text: "にほん は まち だけ で なく、 しぜん も きれい です"
+        reading: "nihon wa machi dake de naku, shizen mo kirei desu"
+        meaning: "V Japonsku sú pekné nielen mestá, ale aj príroda."

@@ -1,0 +1,337 @@
+# Čítanie, 6. časť: texty s gramatikou N3 (1. časť) a kanji N5, N4 (1. až 4. časť).
+# Položky sú vety: `text` s kanji, `kana` celá veta kanou (prepínač „Kana“), `reading` latinkou.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: texts-6
+title: "Čítanie – texty N3, 1. časť"
+description: "Rodné mesto, skúška z japončiny, čajový obrad, menej plastov, telefón vo vlaku a japonské zvyky: texty s gramatikou N3 1. časti."
+level: N3
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "hometown"
+    title: "Moje rodné mesto"
+    note: "Malé mesto v horách (～ために, ～にとって, ～おかげで)."
+    glossary:
+      - { text: "どんどん", reading: "dondon", meaning: "stále viac, rýchlo" }
+      - { text: "引っこす", reading: "hikkosu", meaning: "presťahovať sa" }
+      - { text: "不便", reading: "fuben", meaning: "nepraktický, nepohodlný" }
+      - { text: "生活", reading: "seikatsu", meaning: "život, živobytie" }
+      - { text: "としより", reading: "toshiyori", meaning: "starší ľudia" }
+    questions:
+      - question: "Kde leží mesto?"
+        options: ["v horách", "pri mori", "pri veľkom meste", "na ostrove"]
+        answer: "v horách"
+      - question: "Prečo ubúda obyvateľov?"
+        options: ["mladí odchádzajú za prácou do miest", "je tam málo škôl", "je tam zlé počasie", "bývanie je drahé"]
+        answer: "mladí odchádzajú za prácou do miest"
+      - question: "Kto sa tam sťahuje?"
+        options: ["rodiny, ktoré chcú žiť v prírode", "študenti", "cudzinci za prácou", "nikto"]
+        answer: "rodiny, ktoré chcú žiť v prírode"
+      - question: "Čo hovoria miestni?"
+        options: ["vďaka novým obyvateľom je mesto živšie", "že noví obyvatelia prekážajú", "že chcú odísť", "že obchody sú lepšie"]
+        answer: "vďaka novým obyvateľom je mesto živšie"
+    items:
+      - key: text6:hometown-1
+        text: "私 の 生まれた 町 は 山 の 中 に ある 小さい 町 です。"
+        kana: "わたし の うまれた まち は やま の なか に ある ちいさい まち です。"
+        reading: "Watashi no umareta machi wa yama no naka ni aru chiisai machi desu."
+        meaning: "Mesto, kde som sa narodil, je malé mestečko v horách."
+      - key: text6:hometown-2
+        text: "さいきん、 町 の じんこう が どんどん 減って います。"
+        kana: "さいきん、 まち の じんこう が どんどん へって います。"
+        reading: "Saikin, machi no jinkō ga dondon hette imasu."
+        meaning: "V poslednom čase obyvateľov mesta rýchlo ubúda."
+      - key: text6:hometown-3
+        text: "わかい 人 が 仕事 を 探す ために、 とし へ 行って しまう から です。"
+        kana: "わかい ひと が しごと を さがす ために、 とし へ いって しまう から です。"
+        reading: "Wakai hito ga shigoto o sagasu tame ni, toshi e itte shimau kara desu."
+        meaning: "Mladí totiž odchádzajú za prácou do veľkých miest."
+      - key: text6:hometown-4
+        text: "町 の 店 も 少なく なった ので、 としより に とって は 不便 です。"
+        kana: "まち の みせ も すくなく なった ので、 としより に とって は ふべん です。"
+        reading: "Machi no mise mo sukunaku natta node, toshiyori ni totte wa fuben desu."
+        meaning: "Aj obchodov ubudlo, takže pre starších ľudí je to nepraktické."
+      - key: text6:hometown-5
+        text: "でも、 しぜん の 中 で 生活 したい と 思って、 とし から 引っこして くる 家族 も います。"
+        kana: "でも、 しぜん の なか で せいかつ したい と おもって、 とし から ひっこして くる かぞく も います。"
+        reading: "Demo, shizen no naka de seikatsu shitai to omotte, toshi kara hikkoshite kuru kazoku mo imasu."
+        meaning: "No sú aj rodiny, ktoré sa sem sťahujú z miest, lebo chcú žiť v prírode."
+      - key: text6:hometown-6
+        text: "町 の 人 は 新しい 住民 の おかげ で、 町 が また 明るく なった と 言って います。"
+        kana: "まち の ひと は あたらしい じゅうみん の おかげ で、 まち が また あかるく なった と いって います。"
+        reading: "Machi no hito wa atarashii jūmin no okage de, machi ga mata akaruku natta to itte imasu."
+        meaning: "Miestni hovoria, že vďaka novým obyvateľom je mesto znova živšie."
+  - id: "exam"
+    title: "Skúška z japončiny"
+    note: "Ako to dopadlo (～ば～ほど, ～ようと する, ～ずに, ～おかげで)."
+    glossary:
+      - { text: "気 が する", reading: "ki ga suru", meaning: "mať pocit" }
+      - { text: "何度 も", reading: "nando mo", meaning: "mnohokrát" }
+      - { text: "はげます", reading: "hagemasu", meaning: "povzbudzovať" }
+      - { text: "知らせ", reading: "shirase", meaning: "správa, oznámenie" }
+      - { text: "がんばれた", reading: "ganbareta", meaning: "vydržal som, zvládol som" }
+    questions:
+      - question: "Akú skúšku robil?"
+        options: ["z japončiny", "z angličtiny", "vodičskú", "z matematiky"]
+        answer: "z japončiny"
+      - question: "Kto ho povzbudzoval?"
+        options: ["kamarát", "učiteľ", "rodičia", "nikto"]
+        answer: "kamarát"
+      - question: "Čo sa stalo v deň skúšky?"
+        options: ["zaspal a nenaraňajkoval sa", "zmeškal vlak", "ochorel", "zabudol pero"]
+        answer: "zaspal a nenaraňajkoval sa"
+      - question: "Ako skúška dopadla?"
+        options: ["prešiel", "neprešiel", "ešte nevie", "nešiel na ňu"]
+        answer: "prešiel"
+    items:
+      - key: text6:exam-1
+        text: "去年 の 夏、 私 は 日本語 の 試験 を うけました。"
+        kana: "きょねん の なつ、 わたし は にほんご の しけん を うけました。"
+        reading: "Kyonen no natsu, watashi wa nihongo no shiken o ukemashita."
+        meaning: "Minulé leto som robil skúšku z japončiny."
+      - key: text6:exam-2
+        text: "漢字 は 勉強 すれば する ほど 難しく なる 気 が しました。"
+        kana: "かんじ は べんきょう すれば する ほど むずかしく なる き が しました。"
+        reading: "Kanji wa benkyō sureba suru hodo muzukashiku naru ki ga shimashita."
+        meaning: "Mal som pocit, že čím viac sa kanji učím, tým sú ťažšie."
+      - key: text6:exam-3
+        text: "何度 も あきらめよう と しました が、 友達 が いつも はげまして くれました。"
+        kana: "なんど も あきらめよう と しました が、 ともだち が いつも はげまして くれました。"
+        reading: "Nando mo akirameyō to shimashita ga, tomodachi ga itsumo hagemashite kuremashita."
+        meaning: "Mnohokrát som to chcel vzdať, ale kamarát ma vždy povzbudil."
+      - key: text6:exam-4
+        text: "試験 の 日 は ねぼう して しまい、 朝ご飯 を 食べずに 家 を 出ました。"
+        kana: "しけん の ひ は ねぼう して しまい、 あさごはん を たべずに いえ を でました。"
+        reading: "Shiken no hi wa nebō shite shimai, asagohan o tabezuni ie o demashita."
+        meaning: "V deň skúšky som zaspal a z domu som odišiel bez raňajok."
+      - key: text6:exam-5
+        text: "結果 が 出る まで、 とても 心配 でした。"
+        kana: "けっか が でる まで、 とても しんぱい でした。"
+        reading: "Kekka ga deru made, totemo shinpai deshita."
+        meaning: "Kým neprišli výsledky, veľmi som sa bál."
+      - key: text6:exam-6
+        text: "先月、 うかった と いう 知らせ が 来ました。"
+        kana: "せんげつ、 うかった と いう しらせ が きました。"
+        reading: "Sengetsu, ukatta to iu shirase ga kimashita."
+        meaning: "Minulý mesiac prišla správa, že som prešiel."
+      - key: text6:exam-7
+        text: "友達 の おかげ で、 さいご まで がんばれた と 思います。"
+        kana: "ともだち の おかげ で、 さいご まで がんばれた と おもいます。"
+        reading: "Tomodachi no okage de, saigo made ganbareta to omoimasu."
+        meaning: "Myslím, že vďaka kamarátovi som vydržal až do konca."
+  - id: "tea-ceremony"
+    title: "Čajový obrad"
+    note: "Prvá skúsenosť s tradíciou (～について, ～だけでなく, ～せいで, ～にとって)."
+    glossary:
+      - { text: "クラス", reading: "kurasu", meaning: "hodina, kurz" }
+      - { text: "茶道", reading: "sadō", meaning: "čajový obrad" }
+      - { text: "体験 する", reading: "taiken suru", meaning: "vyskúšať si (na vlastnej koži)" }
+      - { text: "落ちつける", reading: "ochitsukeru", meaning: "upokojiť" }
+      - { text: "動き", reading: "ugoki", meaning: "pohyb" }
+      - { text: "正座", reading: "seiza", meaning: "sedenie na kolenách (japonský spôsob)" }
+      - { text: "経験", reading: "keiken", meaning: "skúsenosť" }
+    questions:
+      - question: "Kde si vyskúšal čajový obrad?"
+        options: ["na hodine o japonských tradíciách", "u kamaráta doma", "v reštaurácii", "v chráme"]
+        answer: "na hodine o japonských tradíciách"
+      - question: "Na čo podľa textu slúži čajový obrad?"
+        options: ["na upokojenie mysle", "na zoznámenie", "na oslavu", "na jedenie"]
+        answer: "na upokojenie mysle"
+      - question: "Prečo ho boleli nohy?"
+        options: ["dlho sedel na kolenách", "veľa chodil", "spadol", "mal nové topánky"]
+        answer: "dlho sedel na kolenách"
+      - question: "Čo platí o Japoncoch?"
+        options: ["mnohí sa čajový obrad nikdy neučili", "všetci ho ovládajú", "nemajú ho radi", "robia ho každý deň"]
+        answer: "mnohí sa čajový obrad nikdy neučili"
+    items:
+      - key: text6:tea-ceremony-1
+        text: "先週、 日本 の でんとう に ついて の クラス で、 茶道 を 体験 しました。"
+        kana: "せんしゅう、 にほん の でんとう に ついて の クラス で、 さどう を たいけん しました。"
+        reading: "Senshū, nihon no dentō ni tsuite no kurasu de, sadō o taiken shimashita."
+        meaning: "Minulý týždeň som si na hodine o japonských tradíciách vyskúšal čajový obrad."
+      - key: text6:tea-ceremony-2
+        text: "茶道 は お茶 を 飲む だけ で なく、 心 を 落ちつける ため の もの だ そう です。"
+        kana: "さどう は おちゃ を のむ だけ で なく、 こころ を おちつける ため の もの だ そう です。"
+        reading: "Sadō wa ocha o nomu dake de naku, kokoro o ochitsukeru tame no mono da sō desu."
+        meaning: "Čajový obrad vraj nie je len o pití čaju, ale aj o upokojení mysle."
+      - key: text6:tea-ceremony-3
+        text: "先生 に よる と、 一つ 一つ の 動き に 意味 が ある そう です。"
+        kana: "せんせい に よる と、 ひとつ ひとつ の うごき に いみ が ある そう です。"
+        reading: "Sensei ni yoru to, hitotsu hitotsu no ugoki ni imi ga aru sō desu."
+        meaning: "Podľa učiteľa má každý jeden pohyb svoj význam."
+      - key: text6:tea-ceremony-4
+        text: "長い 時間 正座 を して いた せい で、 足 が いたく なって しまいました。"
+        kana: "ながい じかん せいざ を して いた せい で、 あし が いたく なって しまいました。"
+        reading: "Nagai jikan seiza o shite ita sei de, ashi ga itaku natte shimaimashita."
+        meaning: "Keďže som dlho sedel na kolenách, rozboleli ma nohy."
+      - key: text6:tea-ceremony-5
+        text: "日本人 でも、 茶道 を 習った こと が ない 人 は 多い そう です。"
+        kana: "にほんじん でも、 さどう を ならった こと が ない ひと は おおい そう です。"
+        reading: "Nihonjin demo, sadō o naratta koto ga nai hito wa ōi sō desu."
+        meaning: "Vraj aj veľa Japoncov sa čajový obrad nikdy neučilo."
+      - key: text6:tea-ceremony-6
+        text: "私 に とって は、 とても いい 経験 に なりました。"
+        kana: "わたし に とって は、 とても いい けいけん に なりました。"
+        reading: "Watashi ni totte wa, totemo ii keiken ni narimashita."
+        meaning: "Pre mňa to bola veľmi dobrá skúsenosť."
+  - id: "plastic"
+    title: "Menej plastov"
+    note: "Životné prostredie (～について, ～ずに, ～ように する, ～ば～ほど)."
+    glossary:
+      - { text: "特に", reading: "toku ni", meaning: "najmä" }
+      - { text: "プラスチック", reading: "purasuchikku", meaning: "plast" }
+      - { text: "ごみ", reading: "gomi", meaning: "odpad" }
+      - { text: "生き物", reading: "ikimono", meaning: "živé tvory" }
+      - { text: "あたえる", reading: "ataeru", meaning: "dať, spôsobiť" }
+      - { text: "ふくろ", reading: "fukuro", meaning: "taška, vrecko" }
+      - { text: "ペットボトル", reading: "pettobotoru", meaning: "PET fľaša" }
+      - { text: "できる だけ", reading: "dekiru dake", meaning: "čo najviac (najmenej)" }
+    questions:
+      - question: "Čo škodí morským živočíchom?"
+        options: ["plastový odpad", "hluk", "lode", "rybári"]
+        answer: "plastový odpad"
+      - question: "Čo robí rodina pri nákupe?"
+        options: ["neberie si tašky, nosí vlastnú", "nakupuje cez internet", "nakupuje menej", "chodí pešo"]
+        answer: "neberie si tašky, nosí vlastnú"
+      - question: "Čo sa snažia kupovať čo najmenej?"
+        options: ["nápoje v PET fľašiach", "mäso", "oblečenie", "noviny"]
+        answer: "nápoje v PET fľašiach"
+    items:
+      - key: text6:plastic-1
+        text: "さいきん、 かんきょう の 問題 に ついて よく 話し合われて います。"
+        kana: "さいきん、 かんきょう の もんだい に ついて よく はなしあわれて います。"
+        reading: "Saikin, kankyō no mondai ni tsuite yoku hanashiawarete imasu."
+        meaning: "V poslednom čase sa veľa hovorí o problémoch životného prostredia."
+      - key: text6:plastic-2
+        text: "特に プラスチック の ごみ は 海 の 生き物 に 大きな えいきょう を あたえて います。"
+        kana: "とくに プラスチック の ごみ は うみ の いきもの に おおきな えいきょう を あたえて います。"
+        reading: "Toku ni purasuchikku no gomi wa umi no ikimono ni ōkina eikyō o ataete imasu."
+        meaning: "Najmä plastový odpad má veľký vplyv na morské živočíchy."
+      - key: text6:plastic-3
+        text: "私 の 家族 は 去年 から、 買い物 に 行く 時 は ふくろ を もらわずに、 自分 の バッグ を 持って 行く こと に して います。"
+        kana: "わたし の かぞく は きょねん から、 かいもの に いく とき は ふくろ を もらわずに、 じぶん の バッグ を もって いく こと に して います。"
+        reading: "Watashi no kazoku wa kyonen kara, kaimono ni iku toki wa fukuro o morawazuni, jibun no baggu o motte iku koto ni shite imasu."
+        meaning: "Naša rodina si od minulého roka pri nákupe neberie tašky a nosí si vlastnú."
+      - key: text6:plastic-4
+        text: "ペットボトル の 飲み物 も できる だけ 買わない ように して います。"
+        kana: "ペットボトル の のみもの も できる だけ かわない ように して います。"
+        reading: "Pettobotoru no nomimono mo dekiru dake kawanai yō ni shite imasu."
+        meaning: "Snažíme sa aj čo najmenej kupovať nápoje v PET fľašiach."
+      - key: text6:plastic-5
+        text: "一人 の 力 は 小さい です が、 する 人 が 多ければ 多い ほど、 かんきょう は よく なる はず です。"
+        kana: "ひとり の ちから は ちいさい です が、 する ひと が おおければ おおい ほど、 かんきょう は よく なる はず です。"
+        reading: "Hitori no chikara wa chiisai desu ga, suru hito ga ōkereba ōi hodo, kankyō wa yoku naru hazu desu."
+        meaning: "Jeden človek toho veľa nezmôže, ale čím viac ľudí sa pridá, tým lepšie by malo byť životné prostredie."
+  - id: "lost-phone"
+    title: "Telefón vo vlaku"
+    note: "Strata a nález (～ようと した とき, ～おかげで, たすかる)."
+    glossary:
+      - { text: "おりる", reading: "oriru", meaning: "vystúpiť (z vlaku)" }
+      - { text: "気 が つく", reading: "ki ga tsuku", meaning: "všimnúť si" }
+      - { text: "あわてて", reading: "awatete", meaning: "v panike, narýchlo" }
+      - { text: "れんらく する", reading: "renraku suru", meaning: "kontaktovať" }
+      - { text: "とどける", reading: "todokeru", meaning: "odovzdať, doniesť" }
+      - { text: "気 を つける", reading: "ki o tsukeru", meaning: "dávať pozor" }
+    questions:
+      - question: "Kedy si všimol, že nemá mobil?"
+        options: ["keď chcel vystúpiť z vlaku", "doma", "v práci", "pri pokladni"]
+        answer: "keď chcel vystúpiť z vlaku"
+      - question: "Čo urobil zamestnanec stanice?"
+        options: ["kontaktoval ďalšiu stanicu", "zavolal políciu", "nič", "dal mu nový telefón"]
+        answer: "kontaktoval ďalšiu stanicu"
+      - question: "Kedy sa mobil našiel?"
+        options: ["o tridsať minút", "na druhý deň", "o týždeň", "nenašiel sa"]
+        answer: "o tridsať minút"
+      - question: "Kto mobil odovzdal?"
+        options: ["niekto, kto ho našiel", "sprievodca", "jeho kamarát", "polícia"]
+        answer: "niekto, kto ho našiel"
+    items:
+      - key: text6:lost-phone-1
+        text: "きのう、 電車 を おりよう と した 時、 スマホ が ない こと に 気 が つきました。"
+        kana: "きのう、 でんしゃ を おりよう と した とき、 スマホ が ない こと に き が つきました。"
+        reading: "Kinō, densha o oriyō to shita toki, sumaho ga nai koto ni ki ga tsukimashita."
+        meaning: "Včera, keď som chcel vystúpiť z vlaku, všimol som si, že nemám mobil."
+      - key: text6:lost-phone-2
+        text: "あわてて 席 の 下 を 探しました が、 見つかりません でした。"
+        kana: "あわてて せき の した を さがしました が、 みつかりません でした。"
+        reading: "Awatete seki no shita o sagashimashita ga, mitsukarimasen deshita."
+        meaning: "V panike som hľadal pod sedadlom, ale nenašiel som ho."
+      - key: text6:lost-phone-3
+        text: "駅 の 人 に 話す と、 すぐ に つぎ の 駅 に れんらく して くれました。"
+        kana: "えき の ひと に はなす と、 すぐ に つぎ の えき に れんらく して くれました。"
+        reading: "Eki no hito ni hanasu to, sugu ni tsugi no eki ni renraku shite kuremashita."
+        meaning: "Keď som to povedal zamestnancovi stanice, hneď kontaktoval ďalšiu stanicu."
+      - key: text6:lost-phone-4
+        text: "三十分 後、 スマホ が 見つかった と いう 電話 が ありました。"
+        kana: "さんじゅっぷん ご、 スマホ が みつかった と いう でんわ が ありました。"
+        reading: "Sanjuppun go, sumaho ga mitsukatta to iu denwa ga arimashita."
+        meaning: "O tridsať minút mi volali, že sa mobil našiel."
+      - key: text6:lost-phone-5
+        text: "だれか が 見つけて、 駅 に とどけて くれた そう です。"
+        kana: "だれか が みつけて、 えき に とどけて くれた そう です。"
+        reading: "Dareka ga mitsukete, eki ni todokete kureta sō desu."
+        meaning: "Vraj ho niekto našiel a odovzdal na stanici."
+      - key: text6:lost-phone-6
+        text: "駅 の 人 の おかげ で、 本当に たすかりました。"
+        kana: "えき の ひと の おかげ で、 ほんとうに たすかりました。"
+        reading: "Eki no hito no okage de, hontō ni tasukarimashita."
+        meaning: "Vďaka zamestnancovi stanice som mal naozaj šťastie."
+      - key: text6:lost-phone-7
+        text: "これから は もっと 気 を つけよう と 思います。"
+        kana: "これから は もっと き を つけよう と おもいます。"
+        reading: "Korekara wa motto ki o tsukeyō to omoimasu."
+        meaning: "Odteraz si budem dávať väčší pozor."
+  - id: "customs"
+    title: "Japonsko a Slovensko"
+    note: "Porovnanie zvykov (くらべる, ～によって, ～だけでなく, ～ば～ほど)."
+    glossary:
+      - { text: "スロバキア", reading: "Surobakia", meaning: "Slovensko" }
+      - { text: "たとえば", reading: "tatoeba", meaning: "napríklad" }
+      - { text: "かならず", reading: "kanarazu", meaning: "vždy, určite" }
+      - { text: "ぬぐ", reading: "nugu", meaning: "vyzuť, vyzliecť" }
+      - { text: "習慣", reading: "shūkan", meaning: "zvyk" }
+      - { text: "大切", reading: "taisetsu", meaning: "dôležitý, vzácny" }
+    questions:
+      - question: "Čo robia Japonci vždy pri vstupe do domu?"
+        options: ["vyzujú sa", "umyjú si ruky", "zazvonia", "uklonia sa"]
+        answer: "vyzujú sa"
+      - question: "Ako je to na Slovensku?"
+        options: ["záleží od domácnosti", "nikto sa nevyzúva", "všetci sa vyzúvajú", "text to nehovorí"]
+        answer: "záleží od domácnosti"
+      - question: "Čo v japonskom vlaku robí málokto?"
+        options: ["telefonuje", "číta", "spí", "počúva hudbu"]
+        answer: "telefonuje"
+      - question: "Čo je podľa textu dôležité okrem jazyka?"
+        options: ["poznať zvyky", "poznať históriu", "veľa cestovať", "mať kamarátov"]
+        answer: "poznať zvyky"
+    items:
+      - key: text6:customs-1
+        text: "日本 と スロバキア を くらべる と、 ちがう ところ が たくさん あります。"
+        kana: "にほん と スロバキア を くらべる と、 ちがう ところ が たくさん あります。"
+        reading: "Nihon to Surobakia o kuraberu to, chigau tokoro ga takusan arimasu."
+        meaning: "Keď porovnáme Japonsko a Slovensko, nájdeme veľa rozdielov."
+      - key: text6:customs-2
+        text: "たとえば、 日本 で は 家 に 入る 時、 かならず くつ を ぬぎます。"
+        kana: "たとえば、 にほん で は いえ に はいる とき、 かならず くつ を ぬぎます。"
+        reading: "Tatoeba, nihon de wa ie ni hairu toki, kanarazu kutsu o nugimasu."
+        meaning: "Napríklad v Japonsku sa pri vstupe do domu vždy vyzujete."
+      - key: text6:customs-3
+        text: "スロバキア でも くつ を ぬぐ 家 は 多い です が、 家 に よって ちがいます。"
+        kana: "スロバキア でも くつ を ぬぐ いえ は おおい です が、 いえ に よって ちがいます。"
+        reading: "Surobakia demo kutsu o nugu ie wa ōi desu ga, ie ni yotte chigaimasu."
+        meaning: "Aj na Slovensku sa v mnohých domácnostiach vyzúva, ale je to všade inak."
+      - key: text6:customs-4
+        text: "また、 日本 で は 電車 の 中 で 電話 で 話す 人 は めったに いません。"
+        kana: "また、 にほん で は でんしゃ の なか で でんわ で はなす ひと は めったに いません。"
+        reading: "Mata, nihon de wa densha no naka de denwa de hanasu hito wa metta ni imasen."
+        meaning: "A v Japonsku vo vlaku máloktorý človek telefonuje."
+      - key: text6:customs-5
+        text: "ことば だけ で なく、 習慣 を 知る こと も 大切 です。"
+        kana: "ことば だけ で なく、 しゅうかん を しる こと も たいせつ です。"
+        reading: "Kotoba dake de naku, shūkan o shiru koto mo taisetsu desu."
+        meaning: "Dôležitý nie je len jazyk, ale aj poznať zvyky."
+      - key: text6:customs-6
+        text: "いろいろ な 国 の 習慣 を 知れば 知る ほど、 世界 が おもしろく なります。"
+        kana: "いろいろ な くに の しゅうかん を しれば しる ほど、 せかい が おもしろく なります。"
+        reading: "Iroiro na kuni no shūkan o shireba shiru hodo, sekai ga omoshiroku narimasu."
+        meaning: "Čím viac zvykov rôznych krajín poznáte, tým je svet zaujímavejší."

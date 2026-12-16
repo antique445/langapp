@@ -1,0 +1,418 @@
+# Počúvanie N3, 1. časť: rozhovory s gramatikou N3 1. časti (～わけ, ～おかげで, ～せいで, ～ずに, ～によって…) a kanji N5–N4.
+# Položky sú repliky: `text` s kanji, `kana` celá veta kanou, `note` = rečník.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n3-listening-1
+title: "Počúvanie N3 – rozhovory, 1. časť"
+description: "Pracovný pohovor, zrušený zápas, v múzeu, hlučný sused, bez raňajok a mesto či vidiek. Najprv len počúvaš, text uvidíš až po otázkach."
+level: N3
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "interview"
+    title: "Pracovný pohovor"
+    note: "Uchádzač na pohovore vo firme. Hovoria zdvorilo (～だけでなく, ～ば～ほど)."
+    glossary:
+      - { text: "えいぎょう", reading: "eigyō", meaning: "obchod, predaj (oddelenie)" }
+      - { text: "力 を 入れる", reading: "chikara o ireru", meaning: "klásť dôraz, venovať sa" }
+      - { text: "お客さん", reading: "okyakusan", meaning: "zákazník" }
+      - { text: "一週間 後", reading: "isshūkan go", meaning: "o týždeň" }
+    questions:
+      - question: "Prečo si vybral túto firmu?"
+        options: ["venuje sa technike aj životnému prostrediu", "je blízko domu", "dobre platí", "pracuje tam kamarát"]
+        answer: "venuje sa technike aj životnému prostrediu"
+      - question: "Čo robil v predchádzajúcej firme?"
+        options: ["predaj", "účtovníctvo", "programovanie", "upratovanie"]
+        answer: "predaj"
+      - question: "Čo mu kedysi nešlo?"
+        options: ["hovoriť pred ľuďmi", "angličtina", "počítače", "vstávať skoro"]
+        answer: "hovoriť pred ľuďmi"
+      - question: "Kedy sa dozvie výsledok?"
+        options: ["o týždeň", "zajtra", "o mesiac", "hneď"]
+        answer: "o týždeň"
+    items:
+      - key: listen5:interview-1
+        text: "では、 この 会社 を えらんだ りゆう を 教えて ください。"
+        kana: "では、 この かいしゃ を えらんだ りゆう を おしえて ください。"
+        reading: "De wa, kono kaisha o eranda riyū o oshiete kudasai."
+        meaning: "Povedzte mi, prečo ste si vybrali práve túto firmu."
+        note: "Personalistka"
+      - key: listen5:interview-2
+        text: "はい。 この 会社 は ぎじゅつ だけ で なく、 かんきょう に も 力 を 入れて いる から です。"
+        kana: "はい。 この かいしゃ は ぎじゅつ だけ で なく、 かんきょう に も ちから を いれて いる から です。"
+        reading: "Hai. Kono kaisha wa gijutsu dake de naku, kankyō ni mo chikara o irete iru kara desu."
+        meaning: "Pretože sa firma venuje nielen technike, ale aj životnému prostrediu."
+        note: "Uchádzač"
+      - key: listen5:interview-3
+        text: "前 の 会社 で は どんな 仕事 を して いました か。"
+        kana: "まえ の かいしゃ で は どんな しごと を して いました か。"
+        reading: "Mae no kaisha de wa donna shigoto o shite imashita ka."
+        meaning: "Akú prácu ste robili v predchádzajúcej firme?"
+        note: "Personalistka"
+      - key: listen5:interview-4
+        text: "えいぎょう を 五年 して いました。 外国 の お客さん と 話す こと が 多かった です。"
+        kana: "えいぎょう を ごねん して いました。 がいこく の おきゃくさん と はなす こと が おおかった です。"
+        reading: "Eigyō o gonen shite imashita. Gaikoku no okyakusan to hanasu koto ga ōkatta desu."
+        meaning: "Päť rokov som robil v predaji. Často som hovoril so zahraničnými zákazníkmi."
+        note: "Uchádzač"
+      - key: listen5:interview-5
+        text: "そう です か。 にがて な こと は 何 です か。"
+        kana: "そう です か。 にがて な こと は なん です か。"
+        reading: "Sō desu ka. Nigate na koto wa nan desu ka."
+        meaning: "Tak. A čo vám nejde?"
+        note: "Personalistka"
+      - key: listen5:interview-6
+        text: "人 の 前 で 話す の が 少し にがて でした が、 練習 すれば する ほど 上手 に なりました。"
+        kana: "ひと の まえ で はなす の が すこし にがて でした が、 れんしゅう すれば する ほど じょうず に なりました。"
+        reading: "Hito no mae de hanasu no ga sukoshi nigate deshita ga, renshū sureba suru hodo jōzu ni narimashita."
+        meaning: "Trochu mi nešlo hovoriť pred ľuďmi, ale čím viac som to cvičil, tým lepšie mi to išlo."
+        note: "Uchádzač"
+      - key: listen5:interview-7
+        text: "分かりました。 結果 は 一週間 後 に れんらく します。"
+        kana: "わかりました。 けっか は いっしゅうかん ご に れんらく します。"
+        reading: "Wakarimashita. Kekka wa isshūkan go ni renraku shimasu."
+        meaning: "Rozumiem. Výsledok vám oznámime o týždeň."
+        note: "Personalistka"
+  - id: "cancelled-match"
+    title: "Zrušený zápas"
+    note: "Yui a Ken sú kamaráti a hovoria neformálne (～せいで, ～らしい, ～のに, ～はず)."
+    glossary:
+      - { text: "しあい", reading: "shiai", meaning: "zápas" }
+      - { text: "ちゅうし", reading: "chūshi", meaning: "zrušenie" }
+      - { text: "台風", reading: "taifū", meaning: "tajfún" }
+      - { text: "せっかく の", reading: "sekkaku no", meaning: "vzácny (keď už raz je)" }
+      - { text: "～ちゃった", reading: "～chatta", meaning: "neformálne ～て しまった" }
+    questions:
+      - question: "Prečo zrušili zápas?"
+        options: ["blíži sa tajfún", "hráč je chorý", "prišlo málo divákov", "sneží"]
+        answer: "blíži sa tajfún"
+      - question: "Aké boli lístky?"
+        options: ["drahé", "zadarmo", "stratené", "ešte ich nekúpil"]
+        answer: "drahé"
+      - question: "Čo hovorí Yui o peniazoch?"
+        options: ["mali by ich vrátiť", "sú stratené", "zaplatí ona", "nič"]
+        answer: "mali by ich vrátiť"
+      - question: "Čo navrhuje Ken na zajtra?"
+        options: ["pozrieť si doma film", "ísť do kina", "ísť nakupovať", "ísť na iný zápas"]
+        answer: "pozrieť si doma film"
+    items:
+      - key: listen5:cancelled-match-1
+        text: "ねえ、 あした の サッカー の しあい、 行く？"
+        kana: "ねえ、 あした の サッカー の しあい、 いく？"
+        reading: "Nē, ashita no sakkā no shiai, iku?"
+        meaning: "Hej, ideš zajtra na futbalový zápas?"
+        note: "Yui"
+      - key: listen5:cancelled-match-2
+        text: "それ が、 ちゅうし に なった んだ。"
+        kana: "それ が、 ちゅうし に なった んだ。"
+        reading: "Sore ga, chūshi ni natta nda."
+        meaning: "No, práve že ho zrušili."
+        note: "Ken"
+      - key: listen5:cancelled-match-3
+        text: "え、 どうして？"
+        kana: "え、 どうして？"
+        reading: "E, dōshite?"
+        meaning: "Čože, prečo?"
+        note: "Yui"
+      - key: listen5:cancelled-match-4
+        text: "台風 が 来る らしい よ。"
+        kana: "たいふう が くる らしい よ。"
+        reading: "Taifū ga kuru rashii yo."
+        meaning: "Vraj príde tajfún."
+        note: "Ken"
+      - key: listen5:cancelled-match-5
+        text: "そう か。 台風 の せい で、 せっかく の 休み が だめ に なっちゃった ね。"
+        kana: "そう か。 たいふう の せい で、 せっかく の やすみ が だめ に なっちゃった ね。"
+        reading: "Sō ka. Taifū no sei de, sekkaku no yasumi ga dame ni natchatta ne."
+        meaning: "Aha. Kvôli tajfúnu je voľný deň pokazený."
+        note: "Yui"
+      - key: listen5:cancelled-match-6
+        text: "うん。 チケット も 高かった のに。"
+        kana: "うん。 チケット も たかかった のに。"
+        reading: "Un. Chiketto mo takakatta noni."
+        meaning: "Hej. A to boli lístky ešte aj drahé."
+        note: "Ken"
+      - key: listen5:cancelled-match-7
+        text: "でも、 お金 は 返して もらえる はず だ よ。"
+        kana: "でも、 おかね は かえして もらえる はず だ よ。"
+        reading: "Demo, okane wa kaeshite moraeru hazu da yo."
+        meaning: "Ale peniaze by ti mali vrátiť."
+        note: "Yui"
+      - key: listen5:cancelled-match-8
+        text: "そう だ ね。 じゃあ、 あした は 家 で 映画 でも 見よう か。"
+        kana: "そう だ ね。 じゃあ、 あした は いえ で えいが でも みよう か。"
+        reading: "Sō da ne. Jā, ashita wa ie de eiga demo miyō ka."
+        meaning: "Pravda. Tak čo keby sme si zajtra doma pozreli trebárs film?"
+        note: "Ken"
+  - id: "museum"
+    title: "V múzeu"
+    note: "Sprievodkyňa ukazuje návštevníkovi starú mapu Kjóta (～によって, ～について, じだい)."
+    glossary:
+      - { text: "地図", reading: "chizu", meaning: "mapa" }
+      - { text: "かたち", reading: "katachi", meaning: "tvar" }
+      - { text: "おてら", reading: "otera", meaning: "budhistický chrám" }
+      - { text: "火事", reading: "kaji", meaning: "požiar" }
+      - { text: "焼ける", reading: "yakeru", meaning: "zhorieť" }
+      - { text: "建てる", reading: "tateru", meaning: "postaviť" }
+    questions:
+      - question: "Čo je na mape?"
+        options: ["Kjóto spred tristo rokov", "dnešné Tokio", "celé Japonsko", "plán múzea"]
+        answer: "Kjóto spred tristo rokov"
+      - question: "Čo sa podľa sprievodkyne menilo v každom období?"
+        options: ["tvar mesta", "počasie", "jazyk", "jedlo"]
+        answer: "tvar mesta"
+      - question: "Čo sa stalo s chrámom?"
+        options: ["dvakrát vyhorel a znova ho postavili", "zbúrali ho", "presťahovali ho", "nikdy sa nezmenil"]
+        answer: "dvakrát vyhorel a znova ho postavili"
+      - question: "Čo je na poschodí?"
+        options: ["predávajú knihy", "kaviareň", "toalety", "výstava fotografií"]
+        answer: "predávajú knihy"
+    items:
+      - key: listen5:museum-1
+        text: "こちら は 三百年 前 の 京都 の 地図 です。"
+        kana: "こちら は さんびゃくねん まえ の きょうと の ちず です。"
+        reading: "Kochira wa sanbyakunen mae no Kyōto no chizu desu."
+        meaning: "Toto je mapa Kjóta spred tristo rokov."
+        note: "Sprievodkyňa"
+      - key: listen5:museum-2
+        text: "今 の 京都 と くらべる と、 道 が かなり ちがいます ね。"
+        kana: "いま の きょうと と くらべる と、 みち が かなり ちがいます ね。"
+        reading: "Ima no Kyōto to kuraberu to, michi ga kanari chigaimasu ne."
+        meaning: "V porovnaní s dnešným Kjótom sú ulice dosť iné."
+        note: "Návštevník"
+      - key: listen5:museum-3
+        text: "ええ。 じだい に よって、 町 の かたち も 大きく 変わりました。"
+        kana: "ええ。 じだい に よって、 まち の かたち も おおきく かわりました。"
+        reading: "Ē. Jidai ni yotte, machi no katachi mo ōkiku kawarimashita."
+        meaning: "Áno. V každom období sa aj tvar mesta veľmi menil."
+        note: "Sprievodkyňa"
+      - key: listen5:museum-4
+        text: "この おてら は 今 も あります か。"
+        kana: "この おてら は いま も あります か。"
+        reading: "Kono otera wa ima mo arimasu ka."
+        meaning: "Tento chrám stojí aj dnes?"
+        note: "Návštevník"
+      - key: listen5:museum-5
+        text: "はい。 火事 で 二回 焼けました が、 町 の 人 に よって また 建てられました。"
+        kana: "はい。 かじ で にかい やけました が、 まち の ひと に よって また たてられました。"
+        reading: "Hai. Kaji de nikai yakemashita ga, machi no hito ni yotte mata tateraremashita."
+        meaning: "Áno. Dvakrát vyhorel, ale obyvatelia mesta ho znova postavili."
+        note: "Sprievodkyňa"
+      - key: listen5:museum-6
+        text: "京都 の れきし に ついて もっと 知りたく なりました。"
+        kana: "きょうと の れきし に ついて もっと しりたく なりました。"
+        reading: "Kyōto no rekishi ni tsuite motto shiritaku narimashita."
+        meaning: "Dostal som chuť dozvedieť sa o histórii Kjóta viac."
+        note: "Návštevník"
+      - key: listen5:museum-7
+        text: "二階 に は 本 も 売って います よ。"
+        kana: "にかい に は ほん も うって います よ。"
+        reading: "Nikai ni wa hon mo utte imasu yo."
+        meaning: "Na poschodí predávajú aj knihy."
+        note: "Sprievodkyňa"
+  - id: "noise"
+    title: "Hlučný sused"
+    note: "Žena z bytu pod ním zazvoní u suseda. Hovoria zdvorilo (～わけ では ない, けっして, ～ように する)."
+    glossary:
+      - { text: "者", reading: "mono", meaning: "(skromne) človek: した の へや の もの = (ja) z bytu pod vami" }
+      - { text: "うるさい", reading: "urusai", meaning: "hlučný" }
+      - { text: "聞こえる", reading: "kikoeru", meaning: "byť počuť" }
+      - { text: "ヘッドホン", reading: "heddohon", meaning: "slúchadlá" }
+      - { text: "こちら こそ", reading: "kochira koso", meaning: "to ja (sa ospravedlňujem)" }
+    questions:
+      - question: "Kde býva žena?"
+        options: ["o poschodie nižšie", "vedľa", "o poschodie vyššie", "v inom dome"]
+        answer: "o poschodie nižšie"
+      - question: "Čo ju ruší?"
+        options: ["hudba neskoro v noci", "pes", "deti", "stavba"]
+        answer: "hudba neskoro v noci"
+      - question: "Do koľkej počuť hudbu?"
+        options: ["do polnoci", "do desiatej", "do rána", "do jedenástej"]
+        answer: "do polnoci"
+      - question: "Čo jej sused sľúbi?"
+        options: ["bude používať slúchadlá", "presťahuje sa", "prestane hrať na gitare", "zavrie okno"]
+        answer: "bude používať slúchadlá"
+    items:
+      - key: listen5:noise-1
+        text: "すみません、 下 の 部屋 の 者 です が…"
+        kana: "すみません、 した の へや の もの です が…"
+        reading: "Sumimasen, shita no heya no mono desu ga…"
+        meaning: "Prepáčte, som z bytu pod vami…"
+        note: "Suseda"
+      - key: listen5:noise-2
+        text: "あ、 はい。 何 か ありました か。"
+        kana: "あ、 はい。 なに か ありました か。"
+        reading: "A, hai. Nani ka arimashita ka."
+        meaning: "Áno? Stalo sa niečo?"
+        note: "Sused"
+      - key: listen5:noise-3
+        text: "夜 おそく まで 音 が うるさくて、 ねむれない ん です。"
+        kana: "よる おそく まで おと が うるさくて、 ねむれない ん です。"
+        reading: "Yoru osoku made oto ga urusakute, nemurenai n desu."
+        meaning: "Do neskorej noci je tu hluk a nemôžem spať."
+        note: "Suseda"
+      - key: listen5:noise-4
+        text: "え、 そう です か。 それ は 知りません でした。"
+        kana: "え、 そう です か。 それ は しりません でした。"
+        reading: "E, sō desu ka. Sore wa shirimasen deshita."
+        meaning: "Naozaj? To som nevedel."
+        note: "Sused"
+      - key: listen5:noise-5
+        text: "毎晩 十二時 すぎ まで、 音楽 が 聞こえる ん です。"
+        kana: "まいばん じゅうにじ すぎ まで、 おんがく が きこえる ん です。"
+        reading: "Maiban jūniji sugi made, ongaku ga kikoeru n desu."
+        meaning: "Každý večer je až do polnoci počuť hudbu."
+        note: "Suseda"
+      - key: listen5:noise-6
+        text: "すみません。 これから は ヘッドホン を 使う ように します。"
+        kana: "すみません。 これから は ヘッドホン を つかう ように します。"
+        reading: "Sumimasen. Korekara wa heddohon o tsukau yō ni shimasu."
+        meaning: "Prepáčte. Odteraz budem používať slúchadlá."
+        note: "Sused"
+      - key: listen5:noise-7
+        text: "ありがとう ございます。 けっして 怒って いる わけ では ない ん です が…"
+        kana: "ありがとう ございます。 けっして おこって いる わけ では ない ん です が…"
+        reading: "Arigatō gozaimasu. Kesshite okotte iru wake de wa nai n desu ga…"
+        meaning: "Ďakujem. Vôbec sa nehnevám, len…"
+        note: "Suseda"
+      - key: listen5:noise-8
+        text: "いいえ、 こちら こそ すみません でした。"
+        kana: "いいえ、 こちら こそ すみません でした。"
+        reading: "Iie, kochira koso sumimasen deshita."
+        meaning: "Nie, to ja sa ospravedlňujem."
+        note: "Sused"
+  - id: "breakfast"
+    title: "Bez raňajok"
+    note: "Mama a syn Júta ráno pred odchodom. Hovoria neformálne (～ずに, ～おかげで, ～にとって)."
+    glossary:
+      - { text: "おにぎり", reading: "onigiri", meaning: "ryžová guľa" }
+      - { text: "～なさい", reading: "～nasai", meaning: "rozkaz (rodičia deťom): もって いき なさい = vezmi si" }
+      - { text: "大切", reading: "taisetsu", meaning: "dôležitý" }
+      - { text: "分かってる", reading: "wakatteru", meaning: "viem (neformálne ～て いる)" }
+    questions:
+      - question: "Čo Júta zase nerobí?"
+        options: ["neraňajkuje", "neupratuje", "nechodí do školy", "nespí"]
+        answer: "neraňajkuje"
+      - question: "Prečo bol dlho hore?"
+        options: ["učil sa na skúšku", "hral hry", "pracoval", "pozeral film"]
+        answer: "učil sa na skúšku"
+      - question: "Čo mu mama dá?"
+        options: ["ryžovú guľu", "peniaze", "dáždnik", "kávu"]
+        answer: "ryžovú guľu"
+      - question: "Čo je podľa mamy najdôležitejšie?"
+        options: ["zdravie", "skúška", "práca", "peniaze"]
+        answer: "zdravie"
+    items:
+      - key: listen5:breakfast-1
+        text: "ゆうた、 また 朝ご飯 を 食べずに 出かける の？"
+        kana: "ゆうた、 また あさごはん を たべずに でかける の？"
+        reading: "Yūta, mata asagohan o tabezuni dekakeru no?"
+        meaning: "Júta, zase odchádzaš bez raňajok?"
+        note: "Mama"
+      - key: listen5:breakfast-2
+        text: "ごめん、 時間 が ない んだ。"
+        kana: "ごめん、 じかん が ない んだ。"
+        reading: "Gomen, jikan ga nai nda."
+        meaning: "Prepáč, nemám čas."
+        note: "Júta"
+      - key: listen5:breakfast-3
+        text: "毎朝 そう 言う けど、 朝ご飯 は じゅうよう よ。"
+        kana: "まいあさ そう いう けど、 あさごはん は じゅうよう よ。"
+        reading: "Maiasa sō iu kedo, asagohan wa jūyō yo."
+        meaning: "To hovoríš každé ráno, ale raňajky sú dôležité."
+        note: "Mama"
+      - key: listen5:breakfast-4
+        text: "分かってる けど、 試験 の 勉強 で おそく まで 起きて いた から…"
+        kana: "わかってる けど、 しけん の べんきょう で おそく まで おきて いた から…"
+        reading: "Wakatteru kedo, shiken no benkyō de osoku made okite ita kara…"
+        meaning: "Viem, ale učil som sa na skúšku a bol som hore dlho…"
+        note: "Júta"
+      - key: listen5:breakfast-5
+        text: "じゃあ、 この おにぎり を 持って 行き なさい。"
+        kana: "じゃあ、 この おにぎり を もって いき なさい。"
+        reading: "Jā, kono onigiri o motte iki nasai."
+        meaning: "Tak si aspoň vezmi túto ryžovú guľu."
+        note: "Mama"
+      - key: listen5:breakfast-6
+        text: "ありがとう。 お母さん の おかげ で、 いつも たすかる よ。"
+        kana: "ありがとう。 おかあさん の おかげ で、 いつも たすかる よ。"
+        reading: "Arigatō. Okāsan no okage de, itsumo tasukaru yo."
+        meaning: "Ďakujem. Vďaka tebe mám vždy vystarané."
+        note: "Júta"
+      - key: listen5:breakfast-7
+        text: "あなた に とって 今 いちばん 大切 な の は けんこう よ。"
+        kana: "あなた に とって いま いちばん たいせつ な の は けんこう よ。"
+        reading: "Anata ni totte ima ichiban taisetsu na no wa kenkō yo."
+        meaning: "Pre teba je teraz najdôležitejšie zdravie."
+        note: "Mama"
+  - id: "city-or-country"
+    title: "Mesto, či vidiek?"
+    note: "Reportérka sa na ulici pýta muža na názor (～ことが ある, ～によって, ～し)."
+    glossary:
+      - { text: "よろしい", reading: "yoroshii", meaning: "v poriadku (zdvorilo): よろしい です か = môžem vás vyrušiť?" }
+      - { text: "いなか", reading: "inaka", meaning: "vidiek" }
+      - { text: "どちら", reading: "dochira", meaning: "ktorý z dvoch" }
+      - { text: "べんり", reading: "benri", meaning: "praktický, pohodlný" }
+      - { text: "空気", reading: "kūki", meaning: "vzduch" }
+    questions:
+      - question: "Na čo sa reportérka pýta?"
+        options: ["na život v meste", "na prácu", "na jedlo", "na šport"]
+        answer: "na život v meste"
+      - question: "Čo muža vo veľkomeste niekedy unavuje?"
+        options: ["priveľa ľudí", "drahé ceny", "hluk áut", "dlhá cesta do práce"]
+        answer: "priveľa ľudí"
+      - question: "Čo je na vidieku ťažké?"
+        options: ["nájsť prácu", "nájsť byt", "nakupovať", "cestovať"]
+        answer: "nájsť prácu"
+      - question: "Čo si muž myslí nakoniec?"
+        options: ["každý odpovie inak", "vidiek je lepší", "mesto je lepšie", "nevie"]
+        answer: "každý odpovie inak"
+    items:
+      - key: listen5:city-or-country-1
+        text: "すみません、 少し よろしい です か。 町 の 生活 に ついて 聞いて います。"
+        kana: "すみません、 すこし よろしい です か。 まち の せいかつ に ついて きいて います。"
+        reading: "Sumimasen, sukoshi yoroshii desu ka. Machi no seikatsu ni tsuite kiite imasu."
+        meaning: "Prepáčte, máte chvíľu? Pýtame sa ľudí na život v meste."
+        note: "Reportérka"
+      - key: listen5:city-or-country-2
+        text: "はい、 いい です よ。"
+        kana: "はい、 いい です よ。"
+        reading: "Hai, ii desu yo."
+        meaning: "Áno, pokojne."
+        note: "Muž"
+      - key: listen5:city-or-country-3
+        text: "とし と いなか、 どちら に 住みたい です か。"
+        kana: "とし と いなか、 どちら に すみたい です か。"
+        reading: "Toshi to inaka, dochira ni sumitai desu ka."
+        meaning: "Kde by ste radšej bývali, vo veľkomeste, alebo na vidieku?"
+        note: "Reportérka"
+      - key: listen5:city-or-country-4
+        text: "そう です ね。 べんり な の は とし です が、 人 が 多すぎて 疲れる こと が あります。"
+        kana: "そう です ね。 べんり な の は とし です が、 ひと が おおすぎて つかれる こと が あります。"
+        reading: "Sō desu ne. Benri na no wa toshi desu ga, hito ga ōsugite tsukareru koto ga arimasu."
+        meaning: "Hm. Praktickejšie je veľkomesto, ale niekedy ma unavuje, že je tam priveľa ľudí."
+        note: "Muž"
+      - key: listen5:city-or-country-5
+        text: "では、 いなか の ほう が いい です か。"
+        kana: "では、 いなか の ほう が いい です か。"
+        reading: "De wa, inaka no hō ga ii desu ka."
+        meaning: "Takže je lepší vidiek?"
+        note: "Reportérka"
+      - key: listen5:city-or-country-6
+        text: "しぜん が 多い し、 空気 も きれい です から ね。 でも 仕事 を 見つける の が 難しい ん です。"
+        kana: "しぜん が おおい し、 くうき も きれい です から ね。 でも しごと を みつける の が むずかしい ん です。"
+        reading: "Shizen ga ōi shi, kūki mo kirei desu kara ne. Demo shigoto o mitsukeru no ga muzukashii n desu."
+        meaning: "Je tam veľa prírody a čistý vzduch. Ale ťažko sa tam hľadá práca."
+        note: "Muž"
+      - key: listen5:city-or-country-7
+        text: "どちら に も いい ところ と 悪い ところ が あります ね。"
+        kana: "どちら に も いい ところ と わるい ところ が あります ね。"
+        reading: "Dochira ni mo ii tokoro to warui tokoro ga arimasu ne."
+        meaning: "Obe majú svoje dobré aj zlé stránky."
+        note: "Reportérka"
+      - key: listen5:city-or-country-8
+        text: "ええ。 人 に よって 答え は ちがう と 思います よ。"
+        kana: "ええ。 ひと に よって こたえ は ちがう と おもいます よ。"
+        reading: "Ē. Hito ni yotte kotae wa chigau to omoimasu yo."
+        meaning: "Áno. Myslím, že každý odpovie inak."
+        note: "Muž"
