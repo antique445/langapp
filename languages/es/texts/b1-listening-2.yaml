@@ -1,0 +1,268 @@
+# Počúvanie B1, 2. časť: rozhovory. Rozhovor najprv len zaznie, potom otázky, až potom prepis.
+# Položky sú repliky v poradí, `note` = rečník. Kľúč položky (key) je trvalý: nemeň ho.
+id: es-b1-listening-2
+title: "Počúvanie B1 – rozhovory, 2. časť"
+description: "Na letisku, lístky do divadla, pracovný pohovor, hluk u susedov a skúška. Najprv len počúvaš, text uvidíš až po otázkach."
+level: B1
+kind: texts
+listening: true
+skills: [reading, listening]
+groups:
+  - id: "airport"
+    title: "Na letisku"
+    note: "Cestujúca podáva batožinu pri odbavení."
+    glossary:
+      - { text: "el mostrador", meaning: "prepážka" }
+      - { text: "la tarjeta de embarque", meaning: "palubný lístok" }
+      - { text: "la maleta de mano", meaning: "príručná batožina" }
+      - { text: "pesa", meaning: "váži" }
+      - { text: "los kilos", meaning: "kilá" }
+      - { text: "la puerta de embarque", meaning: "výstupná brána (gate)" }
+      - { text: "embarcar", meaning: "nastúpiť (do lietadla)" }
+      - { text: "¡vaya!", meaning: "no teda!" }
+      - { text: "saco", meaning: "vyberiem (od sacar)" }
+    questions:
+      - question: "Koľko váži kufor?"
+        options: ["25 kíl", "23 kíl", "30 kíl", "20 kíl"]
+        answer: "25 kíl"
+      - question: "Čo urobí cestujúca, aby neplatila?"
+        options: ["preloží veci do príručnej batožiny", "zaplatí", "nechá kufor doma", "kúpi nový kufor"]
+        answer: "preloží veci do príručnej batožiny"
+      - question: "Aké meškanie má let?"
+        options: ["hodinu", "pol hodiny", "dve hodiny", "nemešká"]
+        answer: "hodinu"
+      - question: "Z ktorej brány odlieta?"
+        options: ["z dvanástej", "z druhej", "z jedenástej", "z tridsiatej"]
+        answer: "z dvanástej"
+    items:
+      - key: "listen-b1b:airport-1"
+        text: "Buenos días. ¿Me deja su pasaporte, por favor?"
+        meaning: "Dobrý deň. Môžete mi dať pas, prosím?"
+        note: "Úradníčka"
+      - key: "listen-b1b:airport-2"
+        text: "Aquí tiene. Quiero facturar esta maleta."
+        meaning: "Nech sa páči. Chcem podať tento kufor."
+        note: "Cestujúca"
+      - key: "listen-b1b:airport-3"
+        text: "Pesa veinticinco kilos. El máximo son veintitrés, así que tiene que pagar treinta euros."
+        meaning: "Váži dvadsaťpäť kíl. Maximum je dvadsaťtri, takže musíte zaplatiť tridsať eur."
+        note: "Úradníčka"
+      - key: "listen-b1b:airport-4"
+        text: "Vaya. ¿Y si saco algunas cosas y las llevo en la maleta de mano?"
+        meaning: "No teda. A keď niečo vyberiem a dám to do príručnej batožiny?"
+        note: "Cestujúca"
+      - key: "listen-b1b:airport-5"
+        text: "Sí, puede hacerlo. Ah, y le informo de que el vuelo tiene un retraso de una hora."
+        meaning: "Áno, môžete. A ešte vás informujem, že let má hodinu meškanie."
+        note: "Úradníčka"
+      - key: "listen-b1b:airport-6"
+        text: "¿A qué hora embarcamos, entonces?"
+        meaning: "O koľkej teda nastupujeme?"
+        note: "Cestujúca"
+      - key: "listen-b1b:airport-7"
+        text: "A las once y media, por la puerta doce. Aquí tiene su tarjeta de embarque."
+        meaning: "O pol dvanástej, cez bránu dvanásť. Tu je váš palubný lístok."
+        note: "Úradníčka"
+  - id: "theatre"
+    title: "Lístky do divadla"
+    note: "Pár sa dohaduje o lístkoch na víkend."
+    glossary:
+      - { text: "agotadas", meaning: "vypredané" }
+      - { text: "la sesión", meaning: "predstavenie (o určitom čase)" }
+      - { text: "la fila", meaning: "rad" }
+      - { text: "el anfiteatro", meaning: "balkón (v divadle)" }
+      - { text: "me da igual", meaning: "je mi to jedno" }
+      - { text: "en línea", meaning: "online" }
+      - { text: "¡qué pena!", meaning: "to je škoda!" }
+      - { text: "madrugo", meaning: "vstávam skoro (od madrugar)" }
+    questions:
+      - question: "Prečo nejdú v sobotu?"
+        options: ["lístky sú vypredané", "Pablo pracuje", "divadlo je zatvorené", "je to drahé"]
+        answer: "lístky sú vypredané"
+      - question: "Na ktoré predstavenie pôjdu?"
+        options: ["v nedeľu o šiestej", "v nedeľu o deviatej", "v sobotu o šiestej", "v pondelok"]
+        answer: "v nedeľu o šiestej"
+      - question: "Prečo chce Pablo skoršie predstavenie?"
+        options: ["v pondelok skoro vstáva", "je unavený", "chce ísť na večeru", "je lacnejšie"]
+        answer: "v pondelok skoro vstáva"
+      - question: "Čo urobí Pablo?"
+        options: ["pozve ju na večeru", "kúpi lístky", "zavolá do divadla", "nič"]
+        answer: "pozve ju na večeru"
+    items:
+      - key: "listen-b1b:theatre-1"
+        text: "Quería comprar entradas para la obra de teatro del sábado, pero ya están agotadas."
+        meaning: "Chcela som kúpiť lístky na divadelnú hru v sobotu, ale už sú vypredané."
+        note: "Marta"
+      - key: "listen-b1b:theatre-2"
+        text: "¡Qué pena! ¿Y el domingo?"
+        meaning: "To je škoda! A v nedeľu?"
+        note: "Pablo"
+      - key: "listen-b1b:theatre-3"
+        text: "El domingo hay dos sesiones, a las seis y a las nueve. Quedan entradas en la fila veinte o en el anfiteatro."
+        meaning: "V nedeľu sú dve predstavenia, o šiestej a o deviatej. Zostali lístky v dvadsiatom rade alebo na balkóne."
+        note: "Marta"
+      - key: "listen-b1b:theatre-4"
+        text: "Me da igual. Pero mejor a las seis, porque el lunes madrugo."
+        meaning: "Je mi to jedno. Ale radšej o šiestej, lebo v pondelok vstávam skoro."
+        note: "Pablo"
+      - key: "listen-b1b:theatre-5"
+        text: "Vale. ¿Las compro en línea ahora mismo para que no se agoten?"
+        meaning: "Dobre. Mám ich kúpiť online hneď teraz, aby sa nevypredali?"
+        note: "Marta"
+      - key: "listen-b1b:theatre-6"
+        text: "Sí, cómpralas. Yo te invito a cenar después."
+        meaning: "Áno, kúp ich. Ja ťa potom pozvem na večeru."
+        note: "Pablo"
+  - id: "interview-2"
+    title: "Pracovný pohovor"
+    note: "Personalistka sa pýta uchádzača o prácu."
+    glossary:
+      - { text: "cuénteme", meaning: "povedzte mi (od contar, zdvorilo)" }
+      - { text: "el puesto", meaning: "pracovné miesto" }
+      - { text: "trabajar en equipo", meaning: "pracovať v tíme" }
+      - { text: "la jornada completa", meaning: "plný úväzok" }
+      - { text: "el teletrabajo", meaning: "práca z domu" }
+      - { text: "nos pondremos en contacto", meaning: "ozveme sa" }
+    questions:
+      - question: "Kde predtým pracoval?"
+        options: ["v cestovnej kancelárii", "v banke", "v škole", "v hoteli"]
+        answer: "v cestovnej kancelárii"
+      - question: "Ako dlho?"
+        options: ["päť rokov", "dva roky", "desať rokov", "rok"]
+        answer: "päť rokov"
+      - question: "Aký je pracovný čas?"
+        options: ["od 9 do 5, dva dni z domu", "od 8 do 4", "na polovičný úväzok", "len z domu"]
+        answer: "od 9 do 5, dva dni z domu"
+      - question: "Kedy sa dozvie výsledok?"
+        options: ["budúci týždeň", "zajtra", "hneď", "o mesiac"]
+        answer: "budúci týždeň"
+    items:
+      - key: "listen-b1b:interview-2-1"
+        text: "Buenos días. Cuénteme un poco sobre su experiencia."
+        meaning: "Dobrý deň. Povedzte mi niečo o svojich skúsenostiach."
+        note: "Personalistka"
+      - key: "listen-b1b:interview-2-2"
+        text: "He trabajado cinco años en una empresa de turismo, sobre todo con clientes extranjeros."
+        meaning: "Päť rokov som pracoval v cestovnej kancelárii, hlavne so zahraničnými klientmi."
+        note: "Uchádzač"
+      - key: "listen-b1b:interview-2-3"
+        text: "¿Por qué le interesa este puesto?"
+        meaning: "Prečo vás zaujíma toto miesto?"
+        note: "Personalistka"
+      - key: "listen-b1b:interview-2-4"
+        text: "Me gusta trabajar en equipo y quiero mejorar mis idiomas. Hablo inglés, español y un poco de japonés."
+        meaning: "Rád pracujem v tíme a chcem sa zlepšiť v jazykoch. Hovorím po anglicky, po španielsky a trochu po japonsky."
+        note: "Uchádzač"
+      - key: "listen-b1b:interview-2-5"
+        text: "Es una jornada completa, de nueve a cinco, con dos días de teletrabajo a la semana."
+        meaning: "Je to plný úväzok, od deviatej do piatej, s dvomi dňami práce z domu týždenne."
+        note: "Personalistka"
+      - key: "listen-b1b:interview-2-6"
+        text: "Me parece perfecto."
+        meaning: "To mi úplne vyhovuje."
+        note: "Uchádzač"
+      - key: "listen-b1b:interview-2-7"
+        text: "Muy bien. Nos pondremos en contacto con usted la semana que viene."
+        meaning: "Výborne. Budúci týždeň sa vám ozveme."
+        note: "Personalistka"
+  - id: "noise"
+    title: "Hluk u susedov"
+    note: "Soňa zazvoní u suseda kvôli hluku."
+    glossary:
+      - { text: "perdone", meaning: "prepáčte (zdvorilo)" }
+      - { text: "la música alta", meaning: "hlasná hudba" }
+      - { text: "madrugar", meaning: "vstávať skoro" }
+      - { text: "bajar", meaning: "stíšiť; ísť dole" }
+      - { text: "no me había dado cuenta", meaning: "neuvedomil som si" }
+      - { text: "las paredes", meaning: "steny" }
+      - { text: "finas", meaning: "tenké" }
+      - { text: "a partir de", meaning: "od (času)" }
+      - { text: "los auriculares", meaning: "slúchadlá" }
+    questions:
+      - question: "Na ktorom poschodí býva Soňa?"
+        options: ["na treťom", "na prvom", "na druhom", "na piatom"]
+        answer: "na treťom"
+      - question: "Dokedy je hudba?"
+        options: ["do druhej", "do polnoci", "do jedenástej", "do rána"]
+        answer: "do druhej"
+      - question: "Prečo to Soni vadí?"
+        options: ["musí skoro vstávať", "je chorá", "učí sa", "má malé dieťa"]
+        answer: "musí skoro vstávať"
+      - question: "Čo sused sľúbi?"
+        options: ["bude používať slúchadlá", "presťahuje sa", "kúpi nové steny", "nič"]
+        answer: "bude používať slúchadlá"
+    items:
+      - key: "listen-b1b:noise-1"
+        text: "Perdone que le moleste. Soy la vecina del tercero."
+        meaning: "Prepáčte, že vás obťažujem. Som suseda z tretieho poschodia."
+        note: "Soňa"
+      - key: "listen-b1b:noise-2"
+        text: "Hola, ¿pasa algo?"
+        meaning: "Dobrý deň, deje sa niečo?"
+        note: "Sused"
+      - key: "listen-b1b:noise-3"
+        text: "Es que todas las noches hay música muy alta hasta las dos, y yo tengo que madrugar."
+        meaning: "Ide o to, že každú noc je do druhej veľmi hlasná hudba a ja musím skoro vstávať."
+        note: "Soňa"
+      - key: "listen-b1b:noise-4"
+        text: "¡Vaya! No me había dado cuenta. Las paredes son muy finas."
+        meaning: "No teda! Neuvedomil som si to. Steny sú veľmi tenké."
+        note: "Sused"
+      - key: "listen-b1b:noise-5"
+        text: "¿Podría bajar la música a partir de las once, para que pueda dormir?"
+        meaning: "Mohli by ste od jedenástej stíšiť hudbu, aby som mohla spať?"
+        note: "Soňa"
+      - key: "listen-b1b:noise-6"
+        text: "Claro, lo siento mucho. A partir de ahora usaré auriculares."
+        meaning: "Samozrejme, veľmi ma to mrzí. Odteraz budem používať slúchadlá."
+        note: "Sused"
+  - id: "exam"
+    title: "Ako dopadla skúška?"
+    note: "Dvaja spolužiaci po skúške."
+    glossary:
+      - { text: "¿qué tal te ha ido?", meaning: "ako ti to išlo?" }
+      - { text: "fatal", meaning: "hrozne" }
+      - { text: "me quedé en blanco", meaning: "úplne som zabudol (vypadlo mi všetko)" }
+      - { text: "la recuperación", meaning: "opravný termín" }
+      - { text: "en septiembre", meaning: "v septembri" }
+      - { text: "repasar", meaning: "opakovať si (učivo)" }
+      - { text: "a lo mejor", meaning: "možno" }
+      - { text: "grave", meaning: "vážny, zlý" }
+    questions:
+      - question: "Z čoho mal Diego skúšku?"
+        options: ["z dejepisu", "z matematiky", "zo španielčiny", "z biológie"]
+        answer: "z dejepisu"
+      - question: "Čo sa mu stalo?"
+        options: ["pri druhej otázke zabudol všetko", "prišiel neskoro", "zabudol pero", "nič, išlo mu to dobre"]
+        answer: "pri druhej otázke zabudol všetko"
+      - question: "Kedy je opravný termín?"
+        options: ["v septembri", "v júli", "o týždeň", "v januári"]
+        answer: "v septembri"
+      - question: "Čo mu Lucía navrhne?"
+        options: ["spolu si zopakovať učivo", "ísť na dovolenku", "hovoriť s učiteľom", "nič"]
+        answer: "spolu si zopakovať učivo"
+    items:
+      - key: "listen-b1b:exam-1"
+        text: "¡Hola, Diego! ¿Qué tal te ha ido el examen de historia?"
+        meaning: "Ahoj, Diego! Ako ti išla skúška z dejepisu?"
+        note: "Lucía"
+      - key: "listen-b1b:exam-2"
+        text: "Fatal. Me quedé en blanco en la segunda pregunta."
+        meaning: "Hrozne. Pri druhej otázke som úplne zabudol všetko."
+        note: "Diego"
+      - key: "listen-b1b:exam-3"
+        text: "Bueno, a lo mejor no es tan grave. Espero que hayas aprobado."
+        meaning: "No, možno to nie je také zlé. Dúfam, že si prešiel."
+        note: "Lucía"
+      - key: "listen-b1b:exam-4"
+        text: "No creo que apruebe. Si suspendo, tendré que hacer la recuperación en septiembre."
+        meaning: "Nemyslím si, že prejdem. Ak neprejdem, budem mať opravný termín v septembri."
+        note: "Diego"
+      - key: "listen-b1b:exam-5"
+        text: "Si quieres, podemos repasar juntos este verano."
+        meaning: "Ak chceš, môžeme si to cez leto spolu zopakovať."
+        note: "Lucía"
+      - key: "listen-b1b:exam-6"
+        text: "Gracias, eres la mejor. Te invito a un café cuando salgan las notas."
+        meaning: "Vďaka, si najlepšia. Pozvem ťa na kávu, keď budú známky."
+        note: "Diego"
