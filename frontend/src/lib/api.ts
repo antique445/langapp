@@ -19,6 +19,12 @@ export interface Language {
 	level_system: string;
 	levels: Level[];
 	speech_locale: string | null;
+	/** Píšu sa slová oddelene medzerami? (japončina nie) */
+	word_spacing: boolean;
+	/** Slovíčka sa píšu ťahmi znakov, alebo na klávesnici. */
+	writing: 'strokes' | 'typing';
+	/** Znaky navyše pri písaní na klávesnici (á, ñ, ¿…). */
+	keyboard: string[];
 }
 
 export interface User {
@@ -106,6 +112,8 @@ export interface Group {
 	glossary: Example[];
 	/** Texty: otázky na porozumenie. */
 	questions: Question[];
+	/** Text na počúvanie: najprv len zvuk a otázky, text až potom. */
+	listening: boolean;
 	items: Item[];
 }
 
