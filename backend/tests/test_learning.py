@@ -192,6 +192,8 @@ def test_second_batch_of_vocabulary_and_grammar():
         "kanji-words-4",
         "texts-4",
         "n4-listening-2",
+        "n4-words-5",
+        "n4-grammar-5",
     ]
     assert sum(len(g.items) for g in language.decks["n5-everyday"].groups) == 50
     assert language.items["vocab:kinyobi"].item.text == "きんようび"
@@ -509,3 +511,16 @@ def test_kanji_n4_third_part_words_and_texts():
         for item in group.items:
             assert item.kana and len(item.text.split()) == len(item.kana.split()), item.key
             assert all(c in known for c in item.text if "\u4e00" <= c <= "\u9fff"), item.key
+
+
+def test_n4_fifth_part():
+    language = LanguageRegistry(get_settings().languages_dir).language("ja")
+    words = [item for group in language.decks["n4-words-5"].groups for item in group.items]
+    assert len(words) == 79 and all(item.char_strokes for item in words)
+    # はる (jar) a はる (nalepiť) sa líšia kľúčom.
+    assert language.items["vocab:haru-stick"].item.kanji == "貼る"
+    grammar = language.decks["n4-grammar-5"]
+    assert len(grammar.groups) == 12
+    assert sum(len(group.items) for group in grammar.groups) == 56
+    reading = language.items["grammar:tame-ni-1"].item.reading
+    assert reading == "nihon de hataraku tame ni, nihongo o benkyō shite imasu"
