@@ -1,0 +1,206 @@
+# Gramatika smer N4, 2. časť: neformálny štýl, ～と おもいます, ～たり, ～ながら, ～ほう が いい, ～たら, から/ので, もう/まだ.
+# Medzery v `text` oddeľujú dieliky pri skladaní vety; v aplikácii sa veta zobrazí bez nich.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: n4-grammar-2
+title: "Gramatika N4 – 2. časť"
+description: "Neformálny štýl, názor (～と おもいます), vymenovanie (～たり), súčasnosť (～ながら), rada (～ほう が いい), podmienka (～たら), dôvod (から, ので) a もう/まだ."
+level: N4
+kind: sentences
+skills: [reading, listening, writing]
+groups:
+  - id: "plain-style"
+    title: "Neformálny štýl (だ, ～た, ～ない)"
+    pattern: "neformálne: ～だ / ～る / ～た / ～ない"
+    explanation: "S priateľmi a rodinou sa hovorí neformálne. Namiesto ～ます a です sa používajú základné tvary:\n• です → だ (minulý čas だった, zápor じゃ ない),\n• ～ます → slovníkový tvar (のむ), ～ました → ～た (のんだ), ～ません → ～ない (のまない),\n• ～て います → ～て いる (zápor ～て いない),\n• -い prídavné mená zostanú bez です: たかい.\n\nTieto tvary sú zároveň základom mnohých ďalších vzorov (～と おもいます, ～たら…)."
+    items:
+      - key: grammar:plain-style-1
+        text: "きょう は にちようび だ"
+        reading: "kyō wa nichiyōbi da"
+        meaning: "Dnes je nedeľa."
+      - key: grammar:plain-style-2
+        text: "これ は わたし の ほん だ"
+        reading: "kore wa watashi no hon da"
+        meaning: "Toto je moja kniha."
+      - key: grammar:plain-style-3
+        text: "きのう えいが を みた"
+        reading: "kinō eiga o mita"
+        meaning: "Včera som videl(a) film."
+      - key: grammar:plain-style-4
+        text: "コーヒー は のまない"
+        reading: "kōhī wa nomanai"
+        meaning: "Kávu nepijem."
+      - key: grammar:plain-style-5
+        text: "しゅくだい は まだ おわって いない"
+        reading: "shukudai wa mada owatte inai"
+        meaning: "Úlohu ešte nemám hotovú."
+      - key: grammar:plain-style-6
+        text: "へや は しずか だった"
+        reading: "heya wa shizuka datta"
+        meaning: "V izbe bolo ticho."
+  - id: "to-omoimasu"
+    title: "Myslím, že…: ～と おもいます"
+    pattern: "(neformálny tvar) と おもいます"
+    explanation: "～と おもいます = myslím si, že…. Pred と stojí veta v neformálnom tvare: あめ が ふる と おもいます = myslím, že bude pršať.\n\nPri -な prídavných menách a podstatných menách sa pridáva だ: げんき だ と おもいます."
+    items:
+      - key: grammar:to-omoimasu-1
+        text: "あした は あめ が ふる と おもいます"
+        reading: "ashita wa ame ga furu to omoimasu"
+        meaning: "Myslím, že zajtra bude pršať."
+      - key: grammar:to-omoimasu-2
+        text: "この えいが は おもしろい と おもいます"
+        reading: "kono eiga wa omoshiroi to omoimasu"
+        meaning: "Myslím, že tento film je zaujímavý."
+      - key: grammar:to-omoimasu-3
+        text: "たなかさん は もう かえった と おもいます"
+        reading: "Tanaka-san wa mō kaetta to omoimasu"
+        meaning: "Myslím, že Tanaka už odišiel domov."
+      - key: grammar:to-omoimasu-4
+        text: "にほんご は むずかしくない と おもいます"
+        reading: "nihongo wa muzukashikunai to omoimasu"
+        meaning: "Myslím, že japončina nie je ťažká."
+      - key: grammar:to-omoimasu-5
+        text: "あの みせ は やすい と おもいます"
+        reading: "ano mise wa yasui to omoimasu"
+        meaning: "Myslím, že tamten obchod je lacný."
+  - id: "tari"
+    title: "Napríklad…: ～たり ～たり します"
+    pattern: "～たり、 ～たり します"
+    explanation: "～たり ～たり します vymenúva príklady činností (nie všetky, nie v poradí): そうじしたり、 せんたくしたり します = upratujem, perem a podobne.\n\nTvorí sa z tvaru ～た + り: よんだ → よんだり, きいた → きいたり."
+    items:
+      - key: grammar:tari-1
+        text: "しゅうまつ は そうじしたり、 せんたくしたり します"
+        reading: "shūmatsu wa sōji shitari, sentaku shitari shimasu"
+        meaning: "Cez víkend upratujem, periem a tak."
+      - key: grammar:tari-2
+        text: "にちようび は ほん を よんだり、 おんがく を きいたり します"
+        reading: "nichiyōbi wa hon o yondari, ongaku o kiitari shimasu"
+        meaning: "V nedeľu si čítam, počúvam hudbu a podobne."
+      - key: grammar:tari-3
+        text: "こうえん で はしったり、 あるいたり します"
+        reading: "kōen de hashittari, aruitari shimasu"
+        meaning: "V parku behám a chodím."
+      - key: grammar:tari-4
+        text: "りょこう で しゃしん を とったり、 りょうり を たべたり しました"
+        reading: "ryokō de shashin o tottari, ryōri o tabetari shimashita"
+        meaning: "Na výlete sme fotili, jedli a tak."
+  - id: "nagara"
+    title: "Zároveň: ～ながら"
+    pattern: "A ながら B"
+    explanation: "～ながら = zároveň s (robiť dve veci naraz). Tvorí sa z tvaru ～ます: ききます → ききながら. Hlavný dej je na konci vety: おんがく を ききながら べんきょうします = učím sa a pri tom počúvam hudbu."
+    items:
+      - key: grammar:nagara-1
+        text: "おんがく を ききながら べんきょうします"
+        reading: "ongaku o kikinagara benkyō shimasu"
+        meaning: "Učím sa pri hudbe."
+      - key: grammar:nagara-2
+        text: "テレビ を みながら ごはん を たべます"
+        reading: "terebi o minagara gohan o tabemasu"
+        meaning: "Jem a pri tom pozerám televíziu."
+      - key: grammar:nagara-3
+        text: "あるきながら でんわ を しないで ください"
+        reading: "arukinagara denwa o shinaide kudasai"
+        meaning: "Netelefonujte, prosím, za chôdze."
+      - key: grammar:nagara-4
+        text: "コーヒー を のみながら はなしましょう"
+        reading: "kōhī o nominagara hanashimashō"
+        meaning: "Porozprávajme sa pri káve."
+  - id: "hou-ga-ii"
+    title: "Rada: ～た ほう が いい"
+    pattern: "～た ほう が いい です / ～ない ほう が いい です"
+    explanation: "Rada (mal by si): tvar ～た + ほう が いい です: くすり を のんだ ほう が いい です = mal by si si vziať liek.\n\nRada nerobiť: tvar ～ない + ほう が いい です: のまない ほう が いい です = radšej nepi."
+    items:
+      - key: grammar:hou-ga-ii-1
+        text: "くすり を のんだ ほう が いい です"
+        reading: "kusuri o nonda hō ga ii desu"
+        meaning: "Mal(a) by si si vziať liek."
+      - key: grammar:hou-ga-ii-2
+        text: "ゆっくり やすんだ ほう が いい です"
+        reading: "yukkuri yasunda hō ga ii desu"
+        meaning: "Mal(a) by si si poriadne oddýchnuť."
+      - key: grammar:hou-ga-ii-3
+        text: "おさけ を のまない ほう が いい です"
+        reading: "osake o nomanai hō ga ii desu"
+        meaning: "Radšej nepi alkohol."
+      - key: grammar:hou-ga-ii-4
+        text: "いしゃ に いった ほう が いい です"
+        reading: "isha ni itta hō ga ii desu"
+        meaning: "Mal(a) by si ísť k lekárovi."
+      - key: grammar:hou-ga-ii-5
+        text: "ねつ が ある とき は、 ふろ に はいらない ほう が いい です"
+        reading: "netsu ga aru toki wa, furo ni hairanai hō ga ii desu"
+        meaning: "Keď máš horúčku, radšej sa nekúp."
+  - id: "tara"
+    title: "Keď / ak: ～たら"
+    pattern: "～たら、 ～"
+    explanation: "～たら = keď (sa stane), ak. Tvorí sa z tvaru ～た + ら: ふった → ふったら, おわった → おわったら, やすかった → やすかったら, ひま だった → ひま だったら.\n\nDruhá časť vety nastane až potom, čo sa splní prvá."
+    items:
+      - key: grammar:tara-1
+        text: "あめ が ふったら、 うち に います"
+        reading: "ame ga futtara, uchi ni imasu"
+        meaning: "Ak bude pršať, budem doma."
+      - key: grammar:tara-2
+        text: "しごと が おわったら、 でんわ します"
+        reading: "shigoto ga owattara, denwa shimasu"
+        meaning: "Keď skončím s prácou, zavolám."
+      - key: grammar:tara-3
+        text: "ひま だったら、 いっしょ に いきませんか"
+        reading: "hima dattara, issho ni ikimasen ka"
+        meaning: "Ak máš čas, nepôjdeš so mnou?"
+      - key: grammar:tara-4
+        text: "にほん に いったら、 おてら を みたい です"
+        reading: "nihon ni ittara, otera o mitai desu"
+        meaning: "Keď pôjdem do Japonska, chcem vidieť chrámy."
+      - key: grammar:tara-5
+        text: "やすかったら、 かいます"
+        reading: "yasukattara, kaimasu"
+        meaning: "Ak to bude lacné, kúpim to."
+  - id: "reason"
+    title: "Dôvod: ～から, ～ので"
+    pattern: "(dôvod) から / ので、 ～"
+    explanation: "Dôvod sa uvádza pred hlavnou vetou: (dôvod) から、 (výsledok). から je bežnejšie a priamejšie, ので znie mäkšie a zdvorilejšie.\n\nPred ので sa pri -な prídavných menách a podstatných menách v prítomnom čase pridáva な: びょうき な ので."
+    items:
+      - key: grammar:reason-1
+        text: "あめ が ふって いる から、 でかけません"
+        reading: "ame ga futte iru kara, dekakemasen"
+        meaning: "Prší, tak nejdem von."
+      - key: grammar:reason-2
+        text: "つかれた ので、 すこし やすみます"
+        reading: "tsukareta node, sukoshi yasumimasu"
+        meaning: "Som unavený(-á), tak si trochu oddýchnem."
+      - key: grammar:reason-3
+        text: "あした は しけん が ある から、 べんきょうします"
+        reading: "ashita wa shiken ga aru kara, benkyō shimasu"
+        meaning: "Zajtra mám skúšku, tak sa učím."
+      - key: grammar:reason-4
+        text: "あたま が いたい ので、 くすり を のみます"
+        reading: "atama ga itai node, kusuri o nomimasu"
+        meaning: "Bolí ma hlava, tak si vezmem liek."
+      - key: grammar:reason-5
+        text: "びょうき だった ので、 がっこう を やすみました"
+        reading: "byōki datta node, gakkō o yasumimashita"
+        meaning: "Bol(a) som chorý(-á), tak som vynechal(a) školu."
+  - id: "mou-mada"
+    title: "Už / ešte nie: もう, まだ"
+    pattern: "もう ～ました / まだ ～て いません"
+    explanation: "もう ～ました = už (som urobil). まだ ～て いません = ešte nie (som urobil): まだ たべて いません = ešte som nejedol.\n\nPozor: na otázku もう ～ました か sa záporne odpovedá いいえ、 まだ です alebo まだ ～て いません, nie ～ませんでした."
+    items:
+      - key: grammar:mou-mada-1
+        text: "もう ひるごはん を たべました か"
+        reading: "mō hirugohan o tabemashita ka"
+        meaning: "Už si obedoval(a)?"
+      - key: grammar:mou-mada-2
+        text: "いいえ、 まだ たべて いません"
+        reading: "iie, mada tabete imasen"
+        meaning: "Nie, ešte som nejedol/nejedla."
+      - key: grammar:mou-mada-3
+        text: "しゅくだい は もう おわりました"
+        reading: "shukudai wa mō owarimashita"
+        meaning: "Úlohu už mám hotovú."
+      - key: grammar:mou-mada-4
+        text: "かいぎ は まだ はじまって いません"
+        reading: "kaigi wa mada hajimatte imasen"
+        meaning: "Porada sa ešte nezačala."
+      - key: grammar:mou-mada-5
+        text: "もう すこし まって ください"
+        reading: "mō sukoshi matte kudasai"
+        meaning: "Počkajte, prosím, ešte chvíľu."
