@@ -1,0 +1,394 @@
+# Čítanie, 2. časť: texty s naučenými kanji (N5 a N4, 1. časť) a novou gramatikou.
+# Položky sú vety: `text` s kanji, `kana` celá veta kanou (prepínač „Kana“), `reading` latinkou.
+# `glossary` = nové slová v texte, `questions` = otázky na porozumenie.
+# Kľúč položky (key) je trvalý: podľa neho sa v databáze ukladá pokrok. Nemeň ho.
+id: texts-2
+title: "Čítanie – texty s kanji"
+description: "Texty a rozhovory s naučenými kanji (s možnosťou zobraziť kanu) k gramatike porovnávania, pozvaní, dovolenia, dávania a tvarov ～て, ～た."
+level: N5
+kind: texts
+skills: [reading, listening]
+groups:
+  - id: "family"
+    title: "Moja rodina"
+    note: "Prvý text s kanji. Ak si nevieš rady, zapni „Kana“."
+    glossary:
+      - { text: "四人", reading: "yonin", meaning: "štyria ľudia" }
+      - { text: "会社員", reading: "kaishain", meaning: "zamestnanec firmy" }
+    questions:
+      - question: "Koľko členov má rodina?"
+        options: ["štyroch", "troch", "piatich", "dvoch"]
+        answer: "štyroch"
+      - question: "Čo robí otec?"
+        options: ["pracuje vo firme", "je učiteľ", "je študent", "varí"]
+        answer: "pracuje vo firme"
+      - question: "V čom je mama šikovná?"
+        options: ["vo varení", "v angličtine", "v plávaní", "v spievaní"]
+        answer: "vo varení"
+    items:
+      - key: text2:family-1
+        text: "わたし の 家族 は 四人 です。"
+        kana: "わたし の かぞく は よにん です。"
+        reading: "Watashi no kazoku wa yonin desu."
+        meaning: "Moja rodina má štyroch členov."
+      - key: text2:family-2
+        text: "父 と 母 と 妹 が います。"
+        kana: "ちち と はは と いもうと が います。"
+        reading: "Chichi to haha to imōto ga imasu."
+        meaning: "Mám otca, mamu a mladšiu sestru."
+      - key: text2:family-3
+        text: "父 は 会社員 です。"
+        kana: "ちち は かいしゃいん です。"
+        reading: "Chichi wa kaishain desu."
+        meaning: "Otec pracuje vo firme."
+      - key: text2:family-4
+        text: "母 は 料理 が 上手 です。"
+        kana: "はは は りょうり が じょうず です。"
+        reading: "Haha wa ryōri ga jōzu desu."
+        meaning: "Mama je šikovná vo varení."
+      - key: text2:family-5
+        text: "妹 は 学生 です。"
+        kana: "いもうと は がくせい です。"
+        reading: "Imōto wa gakusei desu."
+        meaning: "Sestra je študentka."
+      - key: text2:family-6
+        text: "わたし は 母 の 料理 が いちばん すき です。"
+        kana: "わたし は はは の りょうり が いちばん すき です。"
+        reading: "Watashi wa haha no ryōri ga ichiban suki desu."
+        meaning: "Najradšej mám maminu kuchyňu."
+  - id: "seasons"
+    title: "Ročné obdobia"
+    note: "Opis štyroch ročných období v Japonsku."
+    glossary:
+      - { text: "には", reading: "niha", meaning: "v (tu je) – に + zdôraznenie は" }
+      - { text: "食べ物", reading: "tabemono", meaning: "jedlo" }
+      - { text: "が", reading: "ga", meaning: "ale (na konci vety pred čiarkou)" }
+    questions:
+      - question: "Koľko ročných období je v Japonsku?"
+        options: ["štyri", "dve", "tri", "päť"]
+        answer: "štyri"
+      - question: "Ktoré obdobie má autor najradšej?"
+        options: ["jeseň", "jar", "leto", "zimu"]
+        answer: "jeseň"
+      - question: "Aká je jar?"
+        options: ["teplá a s pekným kvetmi", "horúca", "studená a so snehom", "chladná a daždivá"]
+        answer: "teplá a s pekným kvetmi"
+    items:
+      - key: text2:seasons-1
+        text: "日本 には 四つ の きせつ が あります。"
+        kana: "にほん には よっつ の きせつ が あります。"
+        reading: "Nihon ni wa yottsu no kisetsu ga arimasu."
+        meaning: "V Japonsku sú štyri ročné obdobia."
+      - key: text2:seasons-2
+        text: "春 は あたたかくて、 花 が きれい です。"
+        kana: "はる は あたたかくて、 はな が きれい です。"
+        reading: "Haru wa atatakakute, hana ga kirei desu."
+        meaning: "Jar je teplá a kvety sú pekné."
+      - key: text2:seasons-3
+        text: "夏 は 冬 より あつい です。"
+        kana: "なつ は ふゆ より あつい です。"
+        reading: "Natsu wa fuyu yori atsui desu."
+        meaning: "Leto je teplejšie ako zima."
+      - key: text2:seasons-4
+        text: "わたし は 秋 が いちばん すき です。"
+        kana: "わたし は あき が いちばん すき です。"
+        reading: "Watashi wa aki ga ichiban suki desu."
+        meaning: "Najradšej mám jeseň."
+      - key: text2:seasons-5
+        text: "秋 は すずしくて、 食べ物 が おいしい です。"
+        kana: "あき は すずしくて、 たべもの が おいしい です。"
+        reading: "Aki wa suzushikute, tabemono ga oishii desu."
+        meaning: "Na jeseň je príjemne chladno a jedlo je chutné."
+      - key: text2:seasons-6
+        text: "冬 は さむい です が、 雪 が きれい です。"
+        kana: "ふゆ は さむい です が、 ゆき が きれい です。"
+        reading: "Fuyu wa samui desu ga, yuki ga kirei desu."
+        meaning: "V zime je zima, ale sneh je pekný."
+  - id: "invitation"
+    title: "Ideme do kina?"
+    note: "Rozhovor: pozvanie do kina."
+    glossary:
+      - { text: "ね", reading: "ne", meaning: "však, že? (na konci vety)" }
+      - { text: "二時", reading: "niji", meaning: "dve hodiny (14:00)" }
+      - { text: "四時", reading: "yoji", meaning: "štyri hodiny (16:00)" }
+    questions:
+      - question: "Kedy idú do kina?"
+        options: ["v sobotu", "v nedeľu", "v piatok", "dnes"]
+        answer: "v sobotu"
+      - question: "Od koľkej je film?"
+        options: ["od 14:00", "od 16:00", "od 12:00", "od 10:00"]
+        answer: "od 14:00"
+      - question: "Kde sa stretnú?"
+        options: ["pred stanicou", "v kine", "pred školou", "doma"]
+        answer: "pred stanicou"
+    items:
+      - key: text2:invitation-1
+        text: "田中さん、 土曜日 は ひま です か。"
+        kana: "たなかさん、 どようび は ひま です か。"
+        reading: "Tanaka-san, doyōbi wa hima desu ka."
+        meaning: "Tanaka, máš v sobotu čas?"
+        note: "Ja"
+      - key: text2:invitation-2
+        text: "はい、 ひま です。"
+        kana: "はい、 ひま です。"
+        reading: "Hai, hima desu."
+        meaning: "Áno, mám."
+        note: "Tanaka"
+      - key: text2:invitation-3
+        text: "いっしょ に えいが を 見ませんか。"
+        kana: "いっしょ に えいが を みませんか。"
+        reading: "Issho ni eiga o mimasen ka."
+        meaning: "Nepôjdeme spolu do kina?"
+        note: "Ja"
+      - key: text2:invitation-4
+        text: "いい です ね。 何時 から です か。"
+        kana: "いい です ね。 なんじ から です か。"
+        reading: "Ii desu ne. Nanji kara desu ka."
+        meaning: "To znie dobre. Od koľkej?"
+        note: "Tanaka"
+      - key: text2:invitation-5
+        text: "二時 から 四時 まで です。"
+        kana: "にじ から よじ まで です。"
+        reading: "Niji kara yoji made desu."
+        meaning: "Od dvoch do štyroch."
+        note: "Ja"
+      - key: text2:invitation-6
+        text: "じゃ、 駅 の 前 で 会いましょう。"
+        kana: "じゃ、 えき の まえ で あいましょう。"
+        reading: "Ja, eki no mae de aimashō."
+        meaning: "Tak sa stretneme pred stanicou."
+        note: "Tanaka"
+  - id: "library"
+    title: "V knižnici"
+    note: "Pravidlá v knižnici: čo sa smie a čo nie."
+    glossary:
+      - { text: "しずか に して ください", reading: "shizuka ni shite kudasai", meaning: "buďte, prosím, ticho" }
+      - { text: "二週間", reading: "nishūkan", meaning: "dva týždne" }
+      - { text: "持って 帰る", reading: "motte kaeru", meaning: "zobrať domov" }
+    questions:
+      - question: "Smie sa v knižnici jesť?"
+        options: ["nie", "áno", "len ovocie", "len ráno"]
+        answer: "nie"
+      - question: "Smie sa piť voda?"
+        options: ["áno", "nie", "len čaj", "len vonku"]
+        answer: "áno"
+      - question: "Na ako dlho si možno požičať knihu?"
+        options: ["na dva týždne", "na deň", "na mesiac", "na rok"]
+        answer: "na dva týždne"
+    items:
+      - key: text2:library-1
+        text: "図書館 の 中 では しずか に して ください。"
+        kana: "としょかん の なか では しずか に して ください。"
+        reading: "Toshokan no naka de wa shizuka ni shite kudasai."
+        meaning: "V knižnici buďte, prosím, ticho."
+      - key: text2:library-2
+        text: "図書館 で 食べ物 を 食べては いけません。"
+        kana: "としょかん で たべもの を たべては いけません。"
+        reading: "Toshokan de tabemono o tabete wa ikemasen."
+        meaning: "V knižnici sa nesmie jesť."
+      - key: text2:library-3
+        text: "でも、 水 を 飲んでも いい です。"
+        kana: "でも、 みず を のんでも いい です。"
+        reading: "Demo, mizu o nondemo ii desu."
+        meaning: "Ale vodu piť môžete."
+      - key: text2:library-4
+        text: "本 は 二週間 かりる こと が できます。"
+        kana: "ほん は にしゅうかん かりる こと が できます。"
+        reading: "Hon wa nishūkan kariru koto ga dekimasu."
+        meaning: "Knihy si môžete požičať na dva týždne."
+      - key: text2:library-5
+        text: "本 を 家 に 持って 帰っても いい です。"
+        kana: "ほん を いえ に もって かえっても いい です。"
+        reading: "Hon o ie ni motte kaettemo ii desu."
+        meaning: "Knihy si môžete zobrať domov."
+  - id: "presents"
+    title: "Darčeky"
+    note: "Text o narodeninách a darčekoch (あげる, もらう, くれる)."
+    glossary:
+      - { text: "たんじょうび", reading: "tanjōbi", meaning: "narodeniny" }
+      - { text: "ケーキ", reading: "kēki", meaning: "torta" }
+      - { text: "うれしい", reading: "ureshii", meaning: "radostný, šťastný" }
+    questions:
+      - question: "Čo dostal(a) od rodičov?"
+        options: ["hodinky", "knihu", "tortu", "tašku"]
+        answer: "hodinky"
+      - question: "Čo dal(a) brat?"
+        options: ["knihu", "hodinky", "tortu", "kvety"]
+        answer: "knihu"
+      - question: "Od koho bola torta?"
+        options: ["od kamaráta", "od brata", "od mamy", "od učiteľa"]
+        answer: "od kamaráta"
+    items:
+      - key: text2:presents-1
+        text: "先週 は わたし の たんじょうび でした。"
+        kana: "せんしゅう は わたし の たんじょうび でした。"
+        reading: "Senshū wa watashi no tanjōbi deshita."
+        meaning: "Minulý týždeň som mal(a) narodeniny."
+      - key: text2:presents-2
+        text: "父 と 母 に 新しい とけい を もらいました。"
+        kana: "ちち と はは に あたらしい とけい を もらいました。"
+        reading: "Chichi to haha ni atarashii tokei o moraimashita."
+        meaning: "Od otca a mamy som dostal(a) nové hodinky."
+      - key: text2:presents-3
+        text: "兄 は わたし に 本 を くれました。"
+        kana: "あに は わたし に ほん を くれました。"
+        reading: "Ani wa watashi ni hon o kuremashita."
+        meaning: "Brat mi dal knihu."
+      - key: text2:presents-4
+        text: "友だち に ケーキ を もらいました。"
+        kana: "ともだち に ケーキ を もらいました。"
+        reading: "Tomodachi ni kēki o moraimashita."
+        meaning: "Od kamaráta som dostal(a) tortu."
+      - key: text2:presents-5
+        text: "とても うれしかった です。"
+        kana: "とても うれしかった です。"
+        reading: "Totemo ureshikatta desu."
+        meaning: "Mal(a) som veľkú radosť."
+  - id: "my-day-2"
+    title: "Môj deň (s tvarom ～て)"
+    note: "Bežný deň zamestnanca, ktorý sa učí japončinu."
+    glossary:
+      - { text: "六時", reading: "rokuji", meaning: "šesť hodín" }
+      - { text: "コンピューター", reading: "konpyūtā", meaning: "počítač" }
+      - { text: "から", reading: "kara", meaning: "pretože (na konci vety)" }
+    questions:
+      - question: "O koľkej vstáva?"
+        options: ["o šiestej", "o siedmej", "o piatej", "o deviatej"]
+        answer: "o šiestej"
+      - question: "Ako chodí do práce?"
+        options: ["bicyklom", "autobusom", "vlakom", "pešo"]
+        answer: "bicyklom"
+      - question: "Prečo sa učí japončinu?"
+        options: ["chce ísť do Japonska", "kvôli práci", "má japonského kamaráta", "baví ho to v škole"]
+        answer: "chce ísť do Japonska"
+    items:
+      - key: text2:my-day-2-1
+        text: "わたし は 毎朝 六時 に 起きます。"
+        kana: "わたし は まいあさ ろくじ に おきます。"
+        reading: "Watashi wa maiasa rokuji ni okimasu."
+        meaning: "Každé ráno vstávam o šiestej."
+      - key: text2:my-day-2-2
+        text: "起きて、 シャワー を あびて、 朝ご飯 を 食べます。"
+        kana: "おきて、 シャワー を あびて、 あさごはん を たべます。"
+        reading: "Okite, shawā o abite, asagohan o tabemasu."
+        meaning: "Vstanem, osprchujem sa a naraňajkujem sa."
+      - key: text2:my-day-2-3
+        text: "それから 自転車 で 会社 に 行きます。"
+        kana: "それから じてんしゃ で かいしゃ に いきます。"
+        reading: "Sorekara jitensha de kaisha ni ikimasu."
+        meaning: "Potom idem bicyklom do práce."
+      - key: text2:my-day-2-4
+        text: "会社 では コンピューター を 使って います。"
+        kana: "かいしゃ では コンピューター を つかって います。"
+        reading: "Kaisha de wa konpyūtā o tsukatte imasu."
+        meaning: "V práci používam počítač."
+      - key: text2:my-day-2-5
+        text: "夜 は 家 で 日本語 を 勉強して います。"
+        kana: "よる は いえ で にほんご を べんきょうして います。"
+        reading: "Yoru wa ie de nihongo o benkyōshite imasu."
+        meaning: "Večer sa doma učím japončinu."
+      - key: text2:my-day-2-6
+        text: "日本 に 行きたい です から。"
+        kana: "にほん に いきたい です から。"
+        reading: "Nihon ni ikitai desu kara."
+        meaning: "Pretože chcem ísť do Japonska."
+  - id: "experience"
+    title: "Bol si už v Japonsku?"
+    note: "Rozhovor o skúsenostiach (～た こと が あります)."
+    glossary:
+      - { text: "いっかい", reading: "ikkai", meaning: "raz" }
+      - { text: "おてら", reading: "otera", meaning: "budhistický chrám" }
+      - { text: "たくさん", reading: "takusan", meaning: "veľa" }
+      - { text: "また", reading: "mata", meaning: "znova" }
+    questions:
+      - question: "Koľkokrát bol kamarát v Japonsku?"
+        options: ["raz", "dvakrát", "nikdy", "trikrát"]
+        answer: "raz"
+      - question: "Kedy tam bol?"
+        options: ["minulé leto", "minulú zimu", "tento rok na jar", "minulý mesiac"]
+        answer: "minulé leto"
+      - question: "Čo tam videl?"
+        options: ["veľa chrámov", "veľa hôr", "more", "veľa áut"]
+        answer: "veľa chrámov"
+    items:
+      - key: text2:experience-1
+        text: "日本 に 行った こと が あります か。"
+        kana: "にほん に いった こと が あります か。"
+        reading: "Nihon ni itta koto ga arimasu ka."
+        meaning: "Bol(a) si už v Japonsku?"
+        note: "Ja"
+      - key: text2:experience-2
+        text: "はい、 いっかい あります。"
+        kana: "はい、 いっかい あります。"
+        reading: "Hai, ikkai arimasu."
+        meaning: "Áno, raz."
+        note: "Kamarát"
+      - key: text2:experience-3
+        text: "きょねん の 夏 に きょうと に 行きました。"
+        kana: "きょねん の なつ に きょうと に いきました。"
+        reading: "Kyonen no natsu ni Kyōto ni ikimashita."
+        meaning: "Minulé leto som bol(a) v Kjóte."
+        note: "Kamarát"
+      - key: text2:experience-4
+        text: "おてら を たくさん 見ました。"
+        kana: "おてら を たくさん みました。"
+        reading: "Otera o takusan mimashita."
+        meaning: "Videl(a) som veľa chrámov."
+        note: "Kamarát"
+      - key: text2:experience-5
+        text: "日本 の 料理 を 食べた こと が あります か。"
+        kana: "にほん の りょうり を たべた こと が あります か。"
+        reading: "Nihon no ryōri o tabeta koto ga arimasu ka."
+        meaning: "Jedol/jedla si už japonské jedlo?"
+        note: "Ja"
+      - key: text2:experience-6
+        text: "はい。 とても おいしかった です。 また 行きたい です。"
+        kana: "はい。 とても おいしかった です。 また いきたい です。"
+        reading: "Hai. Totemo oishikatta desu. Mata ikitai desu."
+        meaning: "Áno. Bolo veľmi chutné. Chcem ísť znova."
+        note: "Kamarát"
+  - id: "hobbies"
+    title: "Moje koníčky"
+    note: "Text o záľubách (～こと, ～とき)."
+    glossary:
+      - { text: "や", reading: "ya", meaning: "a (pri vymenovaní príkladov)" }
+      - { text: "カメラ", reading: "kamera", meaning: "fotoaparát" }
+      - { text: "一日中", reading: "ichinichijū", meaning: "celý deň" }
+      - { text: "ギター", reading: "gitā", meaning: "gitara" }
+      - { text: "ひく", reading: "hiku", meaning: "hrať (na nástroji)" }
+    questions:
+      - question: "Aký je autorov koníček?"
+        options: ["fotenie", "hudba", "plávanie", "varenie"]
+        answer: "fotenie"
+      - question: "Kam chodí, keď je pekné počasie?"
+        options: ["na hory a k moru", "do kina", "do knižnice", "do obchodu"]
+        answer: "na hory a k moru"
+      - question: "Čo vie brat?"
+        options: ["hrať na gitare", "fotiť", "dobre variť", "plávať"]
+        answer: "hrať na gitare"
+    items:
+      - key: text2:hobbies-1
+        text: "わたし の しゅみ は しゃしん を とる こと です。"
+        kana: "わたし の しゅみ は しゃしん を とる こと です。"
+        reading: "Watashi no shumi wa shashin o toru koto desu."
+        meaning: "Mojím koníčkom je fotenie."
+      - key: text2:hobbies-2
+        text: "天気 が いい とき、 山 や 海 に 行きます。"
+        kana: "てんき が いい とき、 やま や うみ に いきます。"
+        reading: "Tenki ga ii toki, yama ya umi ni ikimasu."
+        meaning: "Keď je pekné počasie, chodím na hory a k moru."
+      - key: text2:hobbies-3
+        text: "カメラ を 持って、 一日中 歩きます。"
+        kana: "カメラ を もって、 いちにちじゅう あるきます。"
+        reading: "Kamera o motte, ichinichijū arukimasu."
+        meaning: "Vezmem fotoaparát a celý deň chodím."
+      - key: text2:hobbies-4
+        text: "兄 の しゅみ は おんがく です。"
+        kana: "あに の しゅみ は おんがく です。"
+        reading: "Ani no shumi wa ongaku desu."
+        meaning: "Bratovým koníčkom je hudba."
+      - key: text2:hobbies-5
+        text: "兄 は ギター を ひく こと が できます。"
+        kana: "あに は ギター を ひく こと が できます。"
+        reading: "Ani wa gitā o hiku koto ga dekimasu."
+        meaning: "Brat vie hrať na gitare."
